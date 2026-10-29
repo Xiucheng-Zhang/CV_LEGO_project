@@ -1,0 +1,463 @@
+set,name,theme,year,file,n_parts,steps_total,parts_per_step,n_submodels,max_depth,technic_share,inline_parts
+5934-1,Dino Explorer,Adventurers > Dino Island,2000,mpd/5934-1/5934-1.mpd,102,27,3.78,7,2,0.0,2
+21037-1,LEGO House,Architecture,2017,mpd/21037-1/21037-1.mpd,771,181,4.26,11,1,0.0,8
+21036-1,Arc de Triomphe,Architecture,2017,mpd/21036-1/21036-1.mpd,386,69,5.59,11,1,0.041,9
+21013-1,Big Ben,Architecture,2012,mpd/21013-1/21013-1.mpd,346,70,4.94,10,1,0.0,0
+21004-1,Solomon R. Guggenheim Museum,Architecture,2009,mpd/21004-1/21004-1.mpd,208,44,4.73,5,1,0.005,0
+21002-1,Empire State Building,Architecture,2009,mpd/21002-1/21002-1.mpd,77,25,3.08,3,1,0.026,0
+10281-1,Bonsai,Botanicals,2021,mpd/10281-1/10281-1_Cherry-Blossoms.mpd,751,103,7.29,24,3,0.027,15
+40431-1,BB-8,Brick Sketches,2020,mpd/40431-1/40431-1.mpd,172,75,2.29,5,3,0.029,0
+40428-1,The Joker,Brick Sketches,2020,mpd/40428-1/40428-1.mpd,170,60,2.83,6,2,0.018,0
+40391-1,First Order Stormtrooper,Brick Sketches,2020,mpd/40391-1/40391-1.mpd,153,53,2.89,5,2,0.02,0
+40457-1,Minnie Mouse,Brick Sketches,2021,mpd/40457-1/40457-1.mpd,140,48,2.92,8,2,0.021,2
+40456-1,Mickey Mouse,Brick Sketches,2021,mpd/40456-1/40456-1.mpd,118,41,2.88,6,2,0.025,0
+40386-1,Batman,Brick Sketches,2020,mpd/40386-1/40386-1.mpd,115,43,2.67,3,2,0.026,0
+40274-1,Mr & Mrs Claus,Brickheadz,2018,mpd/40274-1/40274-1.mpd,341,60,5.68,10,3,0.0,2
+75317-1,The Mandalorian & The Child,Brickheadz,2020,mpd/75317-1/75317-1.mpd,294,130,2.26,28,3,0.007,0
+40353-1,"Reindeer, Elf & Elfie",Brickheadz,2019,mpd/40353-1/40353-1.mpd,280,103,2.72,19,4,0.011,0
+40412-1,Hagrid & Buckbeak,Brickheadz,2020,mpd/40412-1/40412-1.mpd,269,98,2.74,19,3,0.0,0
+40441-1,Shorthair Cat and Kitten,Brickheadz,2021,mpd/40441-1/40441-1.mpd,250,95,2.63,16,2,0.0,0
+40466-1,Chinese New Year Pandas,Brickheadz,2021,mpd/40466-1/40466-1.mpd,249,105,2.37,20,3,0.02,4
+40440-1,German Shepherd and Puppy,Brickheadz,2021,mpd/40440-1/40440-1.mpd,247,107,2.31,18,2,0.0,0
+41621-1,Ron Weasley & Albus Dumbledore,Brickheadz,2018,mpd/41621-1/41621-1.mpd,245,79,3.1,15,2,0.0,0
+41611-1,Marty McFly & Doc Brown,Brickheadz,2018,mpd/41611-1/41611-1.mpd,240,78,3.08,10,2,0.0,0
+41614-1,Owen & Blue,Brickheadz,2018,mpd/41614-1/41614-1.mpd,234,88,2.66,15,2,0.0,0
+40378-1,Goofy and Pluto,Brickheadz,2020,mpd/40378-1/40378-1.mpd,214,82,2.61,16,2,0.0,0
+41627-1,Luke Skywalker & Yoda,Brickheadz,2018,mpd/41627-1/41627-1.mpd,214,76,2.82,12,2,0.0,0
+40380-1,Sheep,Brickheadz,2020,mpd/40380-1/40380-1.mpd,192,63,3.05,13,2,0.0,0
+40425-1,Nutcracker,Brickheadz,2020,mpd/40425-1/40425-1.mpd,180,82,2.2,14,3,0.022,0
+41615-1,Harry Potter & Hedwig,Brickheadz,2018,mpd/41615-1/41615-1.mpd,180,69,2.61,8,2,0.0,0
+40352-1,Scarecrow,Brickheadz,2019,mpd/40352-1/40352-1.mpd,177,65,2.72,9,2,0.0,0
+41612-1,Steve & Creeper,Brickheadz,2018,mpd/41612-1/41612-1.mpd,160,64,2.5,10,2,0.0,0
+41613-1,Mr. Incredible & Frozone,Brickheadz,2018,mpd/41613-1/41613-1.mpd,160,57,2.81,9,2,0.0,0
+40367-1,Lady Liberty,Brickheadz,2019,mpd/40367-1/40367-1.mpd,153,92,1.66,18,2,0.0,0
+40272-1,Witch,Brickheadz,2018,mpd/40272-1/40272-1.mpd,149,72,2.07,10,2,0.0,0
+40348-1,Birthday Clown,Brickheadz,2019,mpd/40348-1/40348-1.mpd,149,75,1.99,16,1,0.04,0
+40379-1,Bear,Brickheadz,2020,mpd/40379-1/40379-1.mpd,149,63,2.37,12,2,0.013,0
+41609-1,Chewbacca,Brickheadz,2018,mpd/41609-1/41609-1.mpd,149,62,2.4,13,1,0.0,0
+40349-1,Puppy,Brickheadz,2019,mpd/40349-1/40349-1.mpd,147,61,2.41,10,2,0.0,0
+41599-1,Wonder Woman,Brickheadz,2018,mpd/41599-1/41599-1.mpd,143,62,2.31,10,1,0.0,0
+41608-1,Han Solo,Brickheadz,2018,mpd/41608-1/41608-1.mpd,141,57,2.47,11,1,0.0,0
+41637-1,Sweet Mayhem,Brickheadz,2019,mpd/41637-1/41637-1.mpd,139,65,2.14,12,2,0.0,0
+40351-1,Ghost,Brickheadz,2019,mpd/40351-1/40351-1.mpd,136,50,2.72,9,2,0.0,0
+41607-1,Gamora,Brickheadz,2018,mpd/41607-1/41607-1.mpd,136,52,2.62,5,1,0.0,0
+41600-1,Aquaman,Brickheadz,2018,mpd/41600-1/41600-1.mpd,135,49,2.76,8,1,0.0,0
+40436-1,Lucky Cat,Brickheadz,2020,mpd/40436-1/40436-1.mpd,134,62,2.16,11,1,0.022,0
+41603-1,Kylo Ren,Brickheadz,2018,mpd/41603-1/41603-1.mpd,130,59,2.2,11,1,0.031,0
+41617-1,Elsa,Brickheadz,2018,mpd/41617-1/41617-1.mpd,130,58,2.24,5,1,0.0,0
+41625-1,Minnie Mouse,Brickheadz,2018,mpd/41625-1/41625-1.mpd,129,50,2.58,7,1,0.023,6
+41616-1,Hermione Granger,Brickheadz,2018,mpd/41616-1/41616-1.mpd,127,47,2.7,6,1,0.0,0
+40271-1,Bunny,Brickheadz,2018,mpd/40271-1/40271-1.mpd,126,45,2.8,8,1,0.024,0
+41620-1,Stormtrooper,Brickheadz,2018,mpd/41620-1/41620-1.mpd,124,47,2.64,8,1,0.0,0
+41598-1,The Flash,Brickheadz,2018,mpd/41598-1/41598-1.mpd,122,41,2.98,5,1,0.0,0
+40350-1,Chick,Brickheadz,2019,mpd/40350-1/40350-1.mpd,120,48,2.5,8,2,0.0,0
+41602-1,Rey,Brickheadz,2018,mpd/41602-1/41602-1.mpd,119,43,2.77,7,2,0.0,0
+40273-1,Turkey,Brickheadz,2018,mpd/40273-1/40273-1.mpd,114,41,2.78,8,1,0.0,0
+41606-1,Star-Lord,Brickheadz,2018,mpd/41606-1/41606-1.mpd,113,50,2.26,9,1,0.0,1
+41634-1,Emmet,Brickheadz,2019,mpd/41634-1/41634-1.mpd,113,40,2.83,5,1,0.0,0
+41624-1,Mickey Mouse,Brickheadz,2018,mpd/41624-1/41624-1.mpd,109,43,2.53,4,1,0.028,0
+41601-1,Cyborg,Brickheadz,2018,mpd/41601-1/41601-1.mpd,108,37,2.92,5,1,0.0,0
+41605-1,Thanos,Brickheadz,2018,mpd/41605-1/41605-1.mpd,105,41,2.56,5,1,0.0,0
+41487-1,Lloyd,Brickheadz,2017,mpd/41487-1/41487-1.mpd,102,35,2.91,6,1,0.0,2
+41604-1,Iron Man MK50,Brickheadz,2018,mpd/41604-1/41604-1.mpd,101,37,2.73,6,1,0.02,1
+40377-1,Donald Duck,Brickheadz,2020,mpd/40377-1/40377-1.mpd,90,41,2.2,7,1,0.0,0
+41488-1,Master Wu,Brickheadz,2017,mpd/41488-1/41488-1.mpd,89,34,2.62,6,1,0.0,0
+7990-1,Cement Mixer,City > Construction,2007,mpd/7990-1/7990-1.mpd,283,42,6.74,3,1,0.12,0
+7246-1,Mini Digger,City > Construction,2005,mpd/7246-1/7246-1.mpd,43,12,3.58,2,1,0.0,0
+4914-1,Fire Chief's Car,City > Fire,2005,mpd/4914-1/4914-1.mpd,31,6,5.17,2,1,0.0,0
+7245-1,"Prisoner Transport, Black Logo",City > Police,2005,mpd/7245-1/7245-1.mpd,106,19,5.58,2,1,0.0,0
+7236-1,Police Car (Black Sticker Version),City > Police,2005,mpd/7236-1/7236-1.mpd,63,10,6.3,2,1,0.0,0
+4432-1,Garbage Truck,City > Traffic,2012,mpd/4432-1/4432-1.mpd,189,98,1.93,14,3,0.048,0
+20015-1,Alligator,Creator,2010,mpd/20015-1/20015-1.mpd,89,41,2.17,4,1,0.0,0
+20011-1,Garbage Truck,Creator,2009,mpd/20011-1/20011-1.mpd,74,30,2.47,2,1,0.0,0
+20014-1,4 x 4 Dynamo,Creator,2010,mpd/20014-1/20014-1.mpd,69,37,1.86,2,1,0.0,0
+30572-1,Race Car,Creator,2019,mpd/30572-1/30572-1.mpd,68,20,3.4,2,1,0.0,0
+7602-1,Jeep,Creator,2006,mpd/7602-1/7602-1.mpd,46,23,2.0,2,1,0.0,0
+30472-1,Parrot,Creator,2016,mpd/30472-1/30472-1.mpd,43,21,2.05,6,2,0.0,0
+7601-1,LEGO Go-Kart Set,Creator,2006,mpd/7601-1/7601-1.mpd,41,24,1.71,2,1,0.0,0
+7875-1,Backhoe,Creator,2007,mpd/7875-1/7875-1.mpd,41,26,1.58,4,2,0.0,0
+7803-1,Jeep,Creator,2009,mpd/7803-1/7803-1.mpd,38,18,2.11,2,1,0.0,0
+7808-1,Yellow Airplane,Creator,2009,mpd/7808-1/7808-1.mpd,34,22,1.55,2,1,0.0,0
+7603-1,Dump Truck,Creator,2006,mpd/7603-1/7603-1.mpd,33,21,1.57,2,1,0.0,0
+6753-1,Highway Transport,Creator > Creator 3-in-1,2009,mpd/6753-1/6753-1_Tow-Truck.mpd,1092,244,4.48,67,3,0.15,1
+5893-1,Offroad Power,Creator > Creator 3-in-1,2010,mpd/5893-1/5893-1.mpd,1050,303,3.47,46,3,0.19,0
+4896-1,Roaring Roadsters,Creator > Creator 3-in-1,2006,mpd/4896-1/4896-1.mpd,924,162,5.7,2,1,0.171,0
+6753-1,Highway Transport,Creator > Creator 3-in-1,2009,mpd/6753-1/6753-1_Crane.mpd,918,175,5.25,48,3,0.142,1
+5893-1,Offroad Power,Creator > Creator 3-in-1,2010,mpd/5893-1/5893-1_Truck.mpd,861,179,4.81,29,2,0.161,0
+7347-1,Highway Pickup,Creator > Creator 3-in-1,2012,mpd/7347-1/7347-1.mpd,800,219,3.65,67,4,0.188,1
+4896-1,Roaring Roadsters,Creator > Creator 3-in-1,2006,mpd/4896-1/4896-1_4WD.mpd,677,162,4.18,29,3,0.189,0
+31070-1,Turbo Track Racer,Creator > Creator 3-in-1,2017,mpd/31070-1/31070-1.mpd,666,212,3.14,11,2,0.2,0
+4993-1,Cool Convertible,Creator > Creator 3-in-1,2008,mpd/4993-1/4993-1.mpd,652,97,6.72,2,1,0.19,0
+4993-1,Cool Convertible,Creator > Creator 3-in-1,2008,mpd/4993-1/4993-1_Truck.mpd,624,191,3.27,29,3,0.186,0
+4955-1,Big Rig,Creator > Creator 3-in-1,2007,mpd/4955-1/4955-1.mpd,548,138,3.97,33,3,0.099,1
+5893-1,Offroad Power,Creator > Creator 3-in-1,2010,mpd/5893-1/5893-1_Buggy.mpd,548,115,4.77,17,3,0.283,0
+5891-1,Apple Tree House,Creator > Creator 3-in-1,2010,mpd/5891-1/5891-1.mpd,539,106,5.08,2,1,0.022,0
+4996-1,Beach House,Creator > Creator 3-in-1,2008,mpd/4996-1/4996-1_Cozy-Cafe.mpd,426,85,5.01,12,2,0.0,0
+4955-1,Big Rig,Creator > Creator 3-in-1,2007,mpd/4955-1/4955-1_Car.mpd,406,81,5.01,16,3,0.079,1
+4996-1,Beach House,Creator > Creator 3-in-1,2008,mpd/4996-1/4996-1_Apartment-Building.mpd,393,57,6.89,6,2,0.0,0
+31039-1,Blue Power Jet,Creator > Creator 3-in-1,2015,mpd/31039-1/31039-1_Helicopter.mpd,390,113,3.45,8,1,0.09,7
+5891-1,Apple Tree House,Creator > Creator 3-in-1,2010,mpd/5891-1/5891-1_Small-House.mpd,390,73,5.34,10,2,0.015,0
+7347-1,Highway Pickup,Creator > Creator 3-in-1,2012,mpd/7347-1/7347-1_Car.mpd,381,108,3.53,26,3,0.22,0
+4993-1,Cool Convertible,Creator > Creator 3-in-1,2008,mpd/4993-1/4993-1_Front-Loader.mpd,371,131,2.83,24,3,0.267,0
+5891-1,Apple Tree House,Creator > Creator 3-in-1,2010,mpd/5891-1/5891-1_Holiday-House.mpd,342,72,4.75,9,2,0.018,0
+4953-1,Fast Flyers,Creator > Creator 3-in-1,2007,mpd/4953-1/4953-1.mpd,305,98,3.11,22,3,0.167,0
+31039-1,Blue Power Jet,Creator > Creator 3-in-1,2015,mpd/31039-1/31039-1_Speedboat.mpd,303,98,3.09,5,1,0.043,1
+4955-1,Big Rig,Creator > Creator 3-in-1,2007,mpd/4955-1/4955-1_Cart.mpd,282,78,3.62,27,3,0.152,1
+4896-1,Roaring Roadsters,Creator > Creator 3-in-1,2006,mpd/4896-1/4896-1_Dragstar.mpd,268,78,3.44,13,3,0.306,0
+6747-1,Race Rider,Creator > Creator 3-in-1,2009,mpd/6747-1/6747-1.mpd,260,103,2.52,2,1,0.312,0
+6747-1,Race Rider,Creator > Creator 3-in-1,2009,mpd/6747-1/6747-1_Chopper.mpd,241,86,2.8,11,3,0.357,0
+6745-1,Propellor Power,Creator > Creator 3-in-1,2009,mpd/6745-1/6745-1.mpd,237,71,3.34,2,1,0.084,0
+31045-1,Ocean Explorer,Creator > Creator 3-in-1,2016,mpd/31045-1/31045-1.mpd,213,74,2.88,7,2,0.033,3
+4953-1,Fast Flyers,Creator > Creator 3-in-1,2007,mpd/4953-1/4953-1_Overcraft.mpd,208,69,3.01,17,3,0.091,0
+4939-1,Cool Cars,Creator > Creator 3-in-1,2007,mpd/4939-1/4939-1.mpd,207,56,3.7,16,3,0.0,0
+6747-1,Race Rider,Creator > Creator 3-in-1,2009,mpd/6747-1/6747-1_Dragster.mpd,199,72,2.76,14,3,0.246,0
+4939-1,Cool Cars,Creator > Creator 3-in-1,2007,mpd/4939-1/4939-1_Truck.mpd,188,54,3.48,14,3,0.0,0
+6745-1,Propellor Power,Creator > Creator 3-in-1,2009,mpd/6745-1/6745-1_Harrier-Jet.mpd,180,68,2.65,13,2,0.106,0
+6745-1,Propellor Power,Creator > Creator 3-in-1,2009,mpd/6745-1/6745-1_Helicopter.mpd,175,57,3.07,10,2,0.063,0
+6743-1,Street Speeder,Creator > Creator 3-in-1,2009,mpd/6743-1/6743-1.mpd,165,47,3.51,2,1,0.0,0
+5866-1,Rotor Rescue,Creator > Creator 3-in-1,2010,mpd/5866-1/5866-1.mpd,149,45,3.31,10,3,0.034,0
+6743-1,Street Speeder,Creator > Creator 3-in-1,2009,mpd/6743-1/6743-1_Hot-Rod.mpd,149,41,3.63,9,2,0.0,0
+31045-1,Ocean Explorer,Creator > Creator 3-in-1,2016,mpd/31045-1/31045-1_Aircraft.mpd,144,53,2.72,6,1,0.021,0
+4953-1,Fast Flyers,Creator > Creator 3-in-1,2007,mpd/4953-1/4953-1_Helicopter.mpd,140,46,3.04,9,3,0.029,0
+31088-1,Deep Sea Creatures,Creator > Creator 3-in-1,2019,mpd/31088-1/31088-1_Squid.mpd,139,49,2.84,6,1,0.014,4
+31088-1,Deep Sea Creatures,Creator > Creator 3-in-1,2019,mpd/31088-1/31088-1_Angler-Fish.mpd,137,59,2.32,4,1,0.0,2
+31088-1,Deep Sea Creatures,Creator > Creator 3-in-1,2019,mpd/31088-1/31088-1_Whale.mpd,135,56,2.41,4,1,0.015,2
+31049-1,Twin Spin Helicopter,Creator > Creator 3-in-1,2016,mpd/31049-1/31049-1_Single-Engine-Airplane.mpd,131,53,2.47,3,1,0.153,0
+4939-1,Cool Cars,Creator > Creator 3-in-1,2007,mpd/4939-1/4939-1_Formula-1.mpd,131,27,4.85,12,2,0.0,0
+6743-1,Street Speeder,Creator > Creator 3-in-1,2009,mpd/6743-1/6743-1_SpeedCar.mpd,130,36,3.61,5,2,0.0,0
+6912-1,Super Soarer,Creator > Creator 3-in-1,2012,mpd/6912-1/6912-1.mpd,127,47,2.7,7,1,0.079,0
+31031-1,Rainforest Animals,Creator > Creator 3-in-1,2015,mpd/31031-1/31031-1_Chameleon.mpd,126,70,1.8,12,2,0.032,0
+5866-1,Rotor Rescue,Creator > Creator 3-in-1,2010,mpd/5866-1/5866-1_Speed-Boat.mpd,118,34,3.47,11,3,0.034,0
+6912-1,Super Soarer,Creator > Creator 3-in-1,2012,mpd/6912-1/6912-1_Helicoptor.mpd,116,55,2.11,11,2,0.086,0
+5866-1,Rotor Rescue,Creator > Creator 3-in-1,2010,mpd/5866-1/5866-1_Plane.mpd,115,35,3.29,7,2,0.026,0
+31072-1,Extreme Engines,Creator > Creator 3-in-1,2018,mpd/31072-1/31072-1.mpd,109,36,3.03,3,1,0.119,0
+31031-1,Rainforest Animals,Creator > Creator 3-in-1,2015,mpd/31031-1/31031-1_Fish.mpd,106,39,2.72,4,2,0.019,0
+31045-1,Ocean Explorer,Creator > Creator 3-in-1,2016,mpd/31045-1/31045-1_Submarine.mpd,106,34,3.12,1,0,0.047,2
+6912-1,Super Soarer,Creator > Creator 3-in-1,2012,mpd/6912-1/6912-1_Speedboat.mpd,96,41,2.34,7,1,0.073,0
+4838-1,Mini Vehicles,Creator > Creator 3-in-1,2008,mpd/4838-1/4838-1.mpd,79,27,2.93,3,1,0.0,0
+4917-1,Mini Robots,Creator > Creator 3-in-1,2007,mpd/4917-1/4917-1_Pliers.mpd,78,24,3.25,2,1,0.026,0
+31072-1,Extreme Engines,Creator > Creator 3-in-1,2018,mpd/31072-1/31072-1_Hot-Rod.mpd,76,33,2.3,3,1,0.145,0
+31092-1,Helicopter Adventure,Creator > Creator 3-in-1,2019,mpd/31092-1/31092-1_Power-Boat.mpd,75,31,2.42,2,1,0.053,0
+4918-1,Mini Flyers,Creator > Creator 3-in-1,2007,mpd/4918-1/4918-1.mpd,75,40,1.88,4,1,0.0,0
+4837-1,Mini Trains,Creator > Creator 3-in-1,2008,mpd/4837-1/4837-1_Steam-Train.mpd,71,26,2.73,4,1,0.056,0
+30542-1,Cute Pug,Creator > Creator 3-in-1,2018,mpd/30542-1/30542-1_Cute-Pug.mpd,68,37,1.84,6,2,0.162,0
+6911-1,Mini Fire Truck,Creator > Creator 3-in-1,2012,mpd/6911-1/6911-1_Ladder-Truck.mpd,68,30,2.27,2,1,0.0,0
+4915-1,Mini Construction,Creator > Creator 3-in-1,2007,mpd/4915-1/4915-1.mpd,67,42,1.6,6,2,0.0,0
+4838-1,Mini Vehicles,Creator > Creator 3-in-1,2008,mpd/4838-1/4838-1_Wrecker.mpd,66,27,2.44,4,1,0.0,0
+31040-1,Desert Racers,Creator > Creator 3-in-1,2016,mpd/31040-1/31040-1.mpd,65,10,6.5,1,0,0.0,4
+4837-1,Mini Trains,Creator > Creator 3-in-1,2008,mpd/4837-1/4837-1_Locomotive.mpd,64,19,3.37,1,0,0.062,0
+4917-1,Mini Robots,Creator > Creator 3-in-1,2007,mpd/4917-1/4917-1_Bird.mpd,64,12,5.33,2,1,0.0,0
+6741-1,Mini Jet,Creator > Creator 3-in-1,2009,mpd/6741-1/6741-1_Jet.mpd,63,29,2.17,2,1,0.0,0
+6742-1,Mini Off-Roader,Creator > Creator 3-in-1,2009,mpd/6742-1/6742-1_Pickup.mpd,63,32,1.97,2,1,0.0,0
+30571-1,Pelican,Creator > Creator 3-in-1,2019,mpd/30571-1/30571-1.mpd,62,42,1.48,10,2,0.065,0
+4918-1,Mini Flyers,Creator > Creator 3-in-1,2007,mpd/4918-1/4918-1_Bi-Plane.mpd,61,36,1.69,5,1,0.0,0
+4918-1,Mini Flyers,Creator > Creator 3-in-1,2007,mpd/4918-1/4918-1_Jet.mpd,61,30,2.03,3,1,0.0,0
+5865-1,Mini Dumper,Creator > Creator 3-in-1,2010,mpd/5865-1/5865-1.mpd,60,17,3.53,2,1,0.0,0
+6911-1,Mini Fire Truck,Creator > Creator 3-in-1,2012,mpd/6911-1/6911-1_Rescue-SUV.mpd,60,27,2.22,2,1,0.0,0
+31072-1,Extreme Engines,Creator > Creator 3-in-1,2018,mpd/31072-1/31072-1_Speedboat.mpd,59,31,1.9,3,1,0.085,0
+4915-1,Mini Construction,Creator > Creator 3-in-1,2007,mpd/4915-1/4915-1_Flat-Bed.mpd,59,37,1.59,3,1,0.0,0
+6742-1,Mini Off-Roader,Creator > Creator 3-in-1,2009,mpd/6742-1/6742-1_Heavy-Forklift.mpd,59,24,2.46,2,1,0.0,0
+4837-1,Mini Trains,Creator > Creator 3-in-1,2008,mpd/4837-1/4837-1_Train.mpd,57,16,3.56,1,0,0.07,0
+6741-1,Mini Jet,Creator > Creator 3-in-1,2009,mpd/6741-1/6741-1_Speedboat.mpd,57,27,2.11,2,1,0.0,0
+6742-1,Mini Off-Roader,Creator > Creator 3-in-1,2009,mpd/6742-1/6742-1_Tractor.mpd,57,26,2.19,2,1,0.0,0
+4838-1,Mini Vehicles,Creator > Creator 3-in-1,2008,mpd/4838-1/4838-1_Car.mpd,56,15,3.73,2,1,0.0,0
+6741-1,Mini Jet,Creator > Creator 3-in-1,2009,mpd/6741-1/6741-1_Shuttle.mpd,56,29,1.93,2,1,0.0,0
+4915-1,Mini Construction,Creator > Creator 3-in-1,2007,mpd/4915-1/4915-1_Fork-Lift.mpd,53,27,1.96,3,1,0.0,0
+31040-1,Desert Racers,Creator > Creator 3-in-1,2016,mpd/31040-1/31040-1_Dune-Buggy.mpd,52,10,5.2,2,1,0.0,4
+5762-1,Mini Plane,Creator > Creator 3-in-1,2011,mpd/5762-1/5762-1_Plane.mpd,52,21,2.48,1,0,0.0,0
+5864-1,Mini Helicopter,Creator > Creator 3-in-1,2010,mpd/5864-1/5864-1_Helicopter.mpd,51,32,1.59,2,1,0.0,0
+31092-1,Helicopter Adventure,Creator > Creator 3-in-1,2019,mpd/31092-1/31092-1_Glider-Plane.mpd,47,25,1.88,4,1,0.043,0
+30542-1,Cute Pug,Creator > Creator 3-in-1,2018,mpd/30542-1/30542-1_Koala.mpd,46,27,1.7,3,1,0.217,0
+5762-1,Mini Plane,Creator > Creator 3-in-1,2011,mpd/5762-1/5762-1_Speedboat.mpd,43,18,2.39,1,0,0.0,0
+5864-1,Mini Helicopter,Creator > Creator 3-in-1,2010,mpd/5864-1/5864-1_Plane.mpd,42,24,1.75,2,1,0.0,0
+5762-1,Mini Plane,Creator > Creator 3-in-1,2011,mpd/5762-1/5762-1_Twin-Tail-Prop.mpd,41,23,1.78,1,0,0.0,0
+5864-1,Mini Helicopter,Creator > Creator 3-in-1,2010,mpd/5864-1/5864-1_Boat.mpd,41,24,1.71,2,1,0.0,0
+6911-1,Mini Fire Truck,Creator > Creator 3-in-1,2012,mpd/6911-1/6911-1_Rescue-Helicopter.mpd,41,26,1.58,2,1,0.0,0
+31040-1,Desert Racers,Creator > Creator 3-in-1,2016,mpd/31040-1/31040-1_Quad.mpd,38,6,6.33,1,0,0.0,4
+10252-1,Volkswagen Beetle,Creator > Creator Expert,2016,mpd/10252-1/10252-1.mpd,1170,361,3.24,74,2,0.069,36
+4883-1,Gear Grinders,Creator > Designer Sets,2005,mpd/4883-1/4883-1_Advanced-Build-Truck-and-Trailer.mpd,202,39,5.18,9,3,0.03,0
+4886-1,Building Bonanza,Creator > Designer Sets,2004,mpd/4886-1/4886-1_Quick-Build.mpd,196,52,3.77,6,1,0.0,0
+4883-1,Gear Grinders,Creator > Designer Sets,2005,mpd/4883-1/4883-1_Advanced-Build-4WD.mpd,124,27,4.59,7,2,0.048,0
+4883-1,Gear Grinders,Creator > Designer Sets,2005,mpd/4883-1/4883-1.mpd,121,28,4.32,5,2,0.017,0
+4096-1,Micro Wheels,Creator > Designer Sets,2003,mpd/4096-1/4096-1_Truck-and-Trailer.mpd,118,30,3.93,6,3,0.0,0
+4883-1,Gear Grinders,Creator > Designer Sets,2005,mpd/4883-1/4883-1_Experienced-Build-Tractor.mpd,104,25,4.16,5,2,0.096,0
+4883-1,Gear Grinders,Creator > Designer Sets,2005,mpd/4883-1/4883-1_Experienced-Build-Truck.mpd,104,28,3.71,6,2,0.01,0
+4883-1,Gear Grinders,Creator > Designer Sets,2005,mpd/4883-1/4883-1_Advanced-Build-Forklift.mpd,103,23,4.48,5,3,0.019,0
+4883-1,Gear Grinders,Creator > Designer Sets,2005,mpd/4883-1/4883-1_Advanced-Build-Formula-1.mpd,92,20,4.6,5,2,0.0,0
+4883-1,Gear Grinders,Creator > Designer Sets,2005,mpd/4883-1/4883-1_Experienced-Build-Car-1.mpd,90,26,3.46,5,2,0.0,0
+4883-1,Gear Grinders,Creator > Designer Sets,2005,mpd/4883-1/4883-1_Experienced-Build-Dozer.mpd,83,24,3.46,7,3,0.024,0
+4883-1,Gear Grinders,Creator > Designer Sets,2005,mpd/4883-1/4883-1_Experienced-Build-Car-with-Trailer.mpd,76,17,4.47,3,2,0.053,0
+4883-1,Gear Grinders,Creator > Designer Sets,2005,mpd/4883-1/4883-1_Experienced-Build-Car-2.mpd,67,10,6.7,2,1,0.03,0
+4096-1,Micro Wheels,Creator > Designer Sets,2003,mpd/4096-1/4096-1_Loader.mpd,59,19,3.11,9,3,0.0,0
+4096-1,Micro Wheels,Creator > Designer Sets,2003,mpd/4096-1/4096-1_Tractor-and-Trailer.mpd,57,17,3.35,5,2,0.0,0
+4096-1,Micro Wheels,Creator > Designer Sets,2003,mpd/4096-1/4096-1_Crane.mpd,55,14,3.93,7,2,0.0,0
+4883-1,Gear Grinders,Creator > Designer Sets,2005,mpd/4883-1/4883-1_Quick-Build-Car-1.mpd,54,15,3.6,4,2,0.0,0
+4883-1,Gear Grinders,Creator > Designer Sets,2005,mpd/4883-1/4883-1_Quick-Build-Car-2.mpd,52,15,3.47,4,2,0.0,0
+4883-1,Gear Grinders,Creator > Designer Sets,2005,mpd/4883-1/4883-1_Quick-Build-Quad.mpd,51,13,3.92,3,2,0.0,0
+4883-1,Gear Grinders,Creator > Designer Sets,2005,mpd/4883-1/4883-1_Quick-Build-Car-5.mpd,49,14,3.5,5,2,0.041,0
+4883-1,Gear Grinders,Creator > Designer Sets,2005,mpd/4883-1/4883-1_Quick-Build-Car-4.mpd,48,11,4.36,3,2,0.0,0
+4096-1,Micro Wheels,Creator > Designer Sets,2003,mpd/4096-1/4096-1_Combine-Harvester.mpd,45,12,3.75,5,2,0.0,0
+4096-1,Micro Wheels,Creator > Designer Sets,2003,mpd/4096-1/4096-1_Forklift.mpd,43,12,3.58,5,2,0.0,0
+4096-1,Micro Wheels,Creator > Designer Sets,2003,mpd/4096-1/4096-1_4WD.mpd,43,10,4.3,3,2,0.0,0
+4096-1,Micro Wheels,Creator > Designer Sets,2003,mpd/4096-1/4096-1_Roadster-1.mpd,38,7,5.43,2,1,0.0,0
+4911-1,Designer Set,Creator > Designer Sets,2005,mpd/4911-1/4911-1.mpd,37,7,5.29,2,1,0.0,0
+4096-1,Micro Wheels,Creator > Designer Sets,2003,mpd/4096-1/4096-1_Roadster-2.mpd,33,6,5.5,2,1,0.0,0
+7223-1,Yellow Truck (Polybag),Creator > Designer Sets,2003,mpd/7223-1/7223-1_Truck.mpd,33,14,2.36,2,1,0.0,0
+4096-1,Micro Wheels,Creator > Designer Sets,2003,mpd/4096-1/4096-1_EB-Truck.mpd,32,11,2.91,4,2,0.0,0
+4883-1,Gear Grinders,Creator > Designer Sets,2005,mpd/4883-1/4883-1_Quick-Build-Car-3.mpd,31,7,4.43,3,2,0.0,0
+4349-1,Wild Pod,Creator > X-Pod,2004,mpd/4349-1/4349-1_Dragon-Fly.mpd,31,21,1.48,5,1,0.0,0
+4349-1,Wild Pod,Creator > X-Pod,2004,mpd/4349-1/4349-1_Bird.mpd,30,24,1.25,4,1,0.0,0
+10183-1,Hobby Train,Factory,2007,mpd/10183-1/10183-1.mpd,566,140,4.04,29,3,0.035,0
+10183-1,Hobby Train,Factory,2007,mpd/10183-1/10183-1_Tram-2.mpd,334,45,7.42,8,1,0.048,0
+10183-1,Hobby Train,Factory,2007,mpd/10183-1/10183-1_Tram.mpd,237,33,7.18,7,1,0.008,0
+10183-1,Hobby Train,Factory,2007,mpd/10183-1/10183-1_Flatcar-with-Truck.mpd,233,40,5.83,10,3,0.0,0
+10183-1,Hobby Train,Factory,2007,mpd/10183-1/10183-1_Small-steam-locomotive.mpd,152,19,8.0,3,1,0.013,0
+10183-1,Hobby Train,Factory,2007,mpd/10183-1/10183-1_Tank-car.mpd,136,24,5.67,4,1,0.0,0
+10183-1,Hobby Train,Factory,2007,mpd/10183-1/10183-1_Flatcar-with-container.mpd,132,17,7.76,3,1,0.015,0
+75980-1,Attack on The Burrow,Harry Potter,2020,mpd/75980-1/75980-1.mpd,1008,262,3.85,4,2,0.011,13
+75966-1,Hogwarts Room of Requirement,Harry Potter,2020,mpd/75966-1/75966-1.mpd,169,59,2.86,6,2,0.089,0
+10298-1,Vespa 125,Icons,2022,mpd/10298-1/10298-1.mpd,1103,208,5.3,35,3,0.078,64
+40199-1,Billund Airport,LEGO Brand Store,2018,mpd/40199-1/40199-1.mpd,286,70,4.09,9,1,0.0,0
+40396-1,Valentine Panda,LEGO Brand Store > Monthly Mini Model Build,2020,mpd/40396-1/40396-1.mpd,53,20,2.65,3,1,0.0,0
+21319-1,Central Perk,LEGO Ideas and CUUSOO,2019,mpd/21319-1/21319-1.mpd,1052,334,3.15,62,2,0.017,3
+21302-1,The Big Bang Theory,LEGO Ideas and CUUSOO,2015,mpd/21302-1/21302-1.mpd,454,164,2.77,28,2,0.022,0
+689-1,Mobile Crane,Legoland > Construction,1974,mpd/689-1/689-1.mpd,50,7,7.14,4,2,0.0,0
+8527-1,Mindstorms NXT,Mindstorms > NXT,2006,mpd/8527-1/8527-1_Tri-bot.mpd,237,99,2.39,22,3,0.852,7
+8527-1,Mindstorms NXT,Mindstorms > NXT,2006,mpd/8527-1/8527-1_Basket-Tri-bot.mpd,182,65,2.8,14,3,0.879,3
+8527-1,Mindstorms NXT,Mindstorms > NXT,2006,mpd/8527-1/8527-1_QuickDraw-Tri-bot.mpd,182,78,2.33,18,3,0.89,3
+8527-1,Mindstorms NXT,Mindstorms > NXT,2006,mpd/8527-1/8527-1_Whacker-Tri-bot.mpd,170,70,2.43,14,3,0.876,3
+8527-1,Mindstorms NXT,Mindstorms > NXT,2006,mpd/8527-1/8527-1_Tri-bot-Base.mpd,100,31,3.23,9,2,0.8,3
+5540-1,Formula 1 Racer,Model Team,1986,mpd/5540-1/5540-1.mpd,446,65,6.86,13,1,0.114,17
+5533-1,Red Fury,Model Team,1999,mpd/5533-1/5533-1_Tractor-Pulling.mpd,355,85,4.18,30,3,0.27,1
+5510-1,Off-Road 4x4,Model Team,1986,mpd/5510-1/5510-1_Tow-Truck.mpd,282,40,7.05,11,2,0.131,4
+40782-1,Tropical Rainforest Diorama,Other,2025,mpd/40782-1/40782-1.mpd,299,98,3.05,10,1,0.0,1
+40783-1,Coral Reef Diorama,Other,2025,mpd/40783-1/40783-1.mpd,260,88,2.95,7,1,0.0,5
+40290-1,60 Years of the LEGO Brick,Promotional,2018,mpd/40290-1/40290-1_Castle.mpd,123,58,2.12,8,1,0.0,0
+40290-1,60 Years of the LEGO Brick,Promotional,2018,mpd/40290-1/40290-1_Airport-Shuttle.mpd,98,35,2.8,8,1,0.0,0
+40290-1,60 Years of the LEGO Brick,Promotional,2018,mpd/40290-1/40290-1_Space.mpd,75,26,2.88,3,1,0.0,0
+40193-1,512 S,Promotional,2014,mpd/40193-1/40193-1.mpd,49,15,3.27,3,2,0.0,0
+40192-1,250 GTO,Promotional,2014,mpd/40192-1/40192-1.mpd,46,12,3.83,3,2,0.0,0
+40191-1,F12berlinetta,Promotional,2014,mpd/40191-1/40191-1.mpd,44,15,2.93,4,2,0.0,0
+40190-1,F138,Promotional,2014,mpd/40190-1/40190-1.mpd,40,13,3.08,3,2,0.0,1
+40143-1,Bricktober Bakery,Promotional > Bricktober,2015,mpd/40143-1/40143-1.mpd,234,54,4.33,2,1,0.017,0
+40141-1,Bricktober Hotel,Promotional > Bricktober,2015,mpd/40141-1/40141-1.mpd,203,51,3.98,2,1,0.03,0
+40183-1,Bricktober Town Hall,Promotional > Bricktober,2014,mpd/40183-1/40183-1.mpd,186,48,3.88,2,1,0.022,0
+40142-1,Bricktober Train Station,Promotional > Bricktober,2015,mpd/40142-1/40142-1.mpd,180,51,3.53,2,1,0.022,0
+40182-1,Bricktober Fire Station,Promotional > Bricktober,2014,mpd/40182-1/40182-1.mpd,175,45,3.89,2,1,0.029,0
+40144-1,Bricktober Toys R Us Store,Promotional > Bricktober,2015,mpd/40144-1/40144-1.mpd,164,42,3.9,2,1,0.024,0
+40180-1,Bricktober Theater,Promotional > Bricktober,2014,mpd/40180-1/40180-1.mpd,164,42,3.9,2,1,0.024,0
+40181-1,Bricktober Pizza Place,Promotional > Bricktober,2014,mpd/40181-1/40181-1.mpd,139,38,3.66,2,1,0.029,0
+8662-1,Blue Renegade,Racers,2006,mpd/8662-1/8662-1_Combination-with-8665.mpd,93,13,7.15,2,1,0.0,0
+8665-1,Highway Enforcer {Box},Racers,2006,mpd/8665-1/8665-1_Combination-with-8662.mpd,93,13,7.15,2,1,0.0,0
+8148-1,EZ-Roadster,Racers,2008,mpd/8148-1/8148-1_Combination-with-8151.mpd,91,15,6.07,2,1,0.0,0
+8149-1,Midnight Streak,Racers,2008,mpd/8149-1/8149-1_Combination-with-8150.mpd,91,17,5.35,2,1,0.0,0
+8150-1,ZX Turbo,Racers,2008,mpd/8150-1/8150-1_Combination-with-8149.mpd,91,17,5.35,2,1,0.0,0
+8151-1,Adrift Sport,Racers,2008,mpd/8151-1/8151-1_Combination-with-8148.mpd,91,15,6.07,2,1,0.0,0
+8661-1,Carbon Star,Racers,2006,mpd/8661-1/8661-1_Combination-with-8666.mpd,90,16,5.62,2,1,0.0,0
+8666-1,TunerX,Racers,2006,mpd/8666-1/8666-1_Combination-with-8661.mpd,90,16,5.62,2,1,0.0,0
+8132-1,Night Driver,Racers,2007,mpd/8132-1/8132-1_Combination-with-8133.mpd,87,16,5.44,2,1,0.0,0
+8133-1,Rally Rider,Racers,2007,mpd/8133-1/8133-1_Combination-with-8132.mpd,87,16,5.44,2,1,0.0,0
+8130-1,Terrain Crusher,Racers,2007,mpd/8130-1/8130-1_Combination-with-8131.mpd,84,12,7.0,2,1,0.0,0
+8131-1,Raceway Rider,Racers,2007,mpd/8131-1/8131-1_Combination-with-8130.mpd,84,12,7.0,2,1,0.0,0
+9094-1,Star Striker,Racers,2012,mpd/9094-1/9094-1.mpd,83,20,4.15,4,1,0.386,0
+9093-1,Bone Cruncher,Racers,2012,mpd/9093-1/9093-1.mpd,82,25,3.28,4,1,0.39,0
+9095-1,Nitro Predator,Racers,2012,mpd/9095-1/9095-1.mpd,82,21,3.9,4,1,0.439,0
+8120-1,Rally Sprinter,Racers,2009,mpd/8120-1/8120-1_Combinaton-with-8121.mpd,81,16,5.06,2,1,0.0,0
+8121-1,Track Marshal,Racers,2009,mpd/8121-1/8121-1_Combination-with-8120.mpd,81,16,5.06,2,1,0.0,0
+8655-1,RX-Sprinter,Racers,2005,mpd/8655-1/8655-1_Combination-with-8658.mpd,81,15,5.4,2,1,0.0,0
+8658-1,Big Bling Wheelie,Racers,2005,mpd/8658-1/8658-1_Combination-with-8655.mpd,81,15,5.4,2,1,0.0,0
+9092-1,Crazy Demon,Racers,2012,mpd/9092-1/9092-1.mpd,80,20,4.0,4,1,0.4,0
+8192-1,Lime Racer,Racers,2010,mpd/8192-1/8192-1_Combination-with-8194.mpd,79,13,6.08,2,1,0.0,0
+8194-1,Nitro Muscle,Racers,2010,mpd/8194-1/8194-1_Combination-with-8192.mpd,79,13,6.08,2,1,0.0,0
+8656-1,F6 Truck,Racers,2005,mpd/8656-1/8656-1_Combination-with-8657.mpd,78,16,4.88,3,1,0.0,0
+8657-1,ATR 4,Racers,2005,mpd/8657-1/8657-1_Combination-with-8656.mpd,78,16,4.88,3,1,0.0,0
+8193-1,Blue Bullet,Racers,2010,mpd/8193-1/8193-1_Combination-with-8195.mpd,77,14,5.5,3,1,0.026,0
+8195-1,Turbo Tow,Racers,2010,mpd/8195-1/8195-1_Combination-with-8193.mpd,77,14,5.5,3,1,0.026,0
+8663-1,Fat Trax,Racers,2006,mpd/8663-1/8663-1_Combination-with-8664.mpd,74,17,4.35,2,1,0.0,0
+8664-1,Road Hero,Racers,2006,mpd/8664-1/8664-1_Combination-with-8663.mpd,74,17,4.35,2,1,0.0,0
+8302-1,Rod Rider,Racers,2011,mpd/8302-1/8302-1_Combination-with-8303.mpd,73,10,7.3,2,1,0.0,0
+8303-1,Demon Destroyer,Racers,2011,mpd/8303-1/8303-1_Combination-with-8302.mpd,73,10,7.3,2,1,0.0,0
+8301-1,Urban Enforcer,Racers,2011,mpd/8301-1/8301-1_Combination-with-8304.mpd,72,11,6.55,2,1,0.0,0
+8304-1,Smokin' Slickster,Racers,2011,mpd/8304-1/8304-1_Combination-with-8301.mpd,72,11,6.55,2,1,0.0,0
+8641-1,Flame Glider,Racers,2005,mpd/8641-1/8641-1_Combination-with-8642.mpd,70,21,3.33,3,1,0.043,0
+8642-1,Monster Crusher,Racers,2005,mpd/8642-1/8642-1_Combination-with-8641.mpd,70,21,3.33,3,1,0.043,0
+8643-1,Power Cruiser,Racers,2005,mpd/8643-1/8643-1_Combination-with-8644.mpd,61,10,6.1,1,0,0.0,0
+8644-1,Street Maniac,Racers,2005,mpd/8644-1/8644-1_Combination-with-8643.mpd,61,10,6.1,2,1,0.0,0
+8119-1,Thunder Racer,Racers,2009,mpd/8119-1/8119-1_Combination-with-8122.mpd,60,14,4.29,2,1,0.0,0
+8122-1,Desert Viper,Racers,2009,mpd/8122-1/8122-1_Combination-with-8119.mpd,60,14,4.29,2,1,0.0,0
+8666-1,TunerX,Racers,2006,mpd/8666-1/8666-1.mpd,59,10,5.9,2,1,0.0,0
+8655-1,RX-Sprinter,Racers,2005,mpd/8655-1/8655-1.mpd,57,13,4.38,2,1,0.0,0
+8150-1,ZX Turbo,Racers,2008,mpd/8150-1/8150-1.mpd,54,10,5.4,2,1,0.0,0
+8664-1,Road Hero,Racers,2006,mpd/8664-1/8664-1.mpd,54,13,4.15,2,1,0.0,0
+8641-1,Flame Glider,Racers,2005,mpd/8641-1/8641-1.mpd,53,12,4.42,2,1,0.0,0
+8665-1,Highway Enforcer {Box},Racers,2006,mpd/8665-1/8665-1.mpd,52,12,4.33,2,1,0.0,0
+8151-1,Adrift Sport,Racers,2008,mpd/8151-1/8151-1.mpd,51,11,4.64,2,1,0.0,0
+8131-1,Raceway Rider,Racers,2007,mpd/8131-1/8131-1.mpd,50,10,5.0,2,1,0.0,0
+8133-1,Rally Rider,Racers,2007,mpd/8133-1/8133-1.mpd,50,11,4.55,2,1,0.0,0
+8303-1,Demon Destroyer,Racers,2011,mpd/8303-1/8303-1.mpd,50,13,3.85,2,1,0.0,0
+8193-1,Blue Bullet,Racers,2010,mpd/8193-1/8193-1.mpd,49,8,6.12,2,1,0.0,0
+8662-1,Blue Renegade,Racers,2006,mpd/8662-1/8662-1.mpd,48,8,6.0,2,1,0.0,0
+8119-1,Thunder Racer,Racers,2009,mpd/8119-1/8119-1.mpd,47,11,4.27,2,1,0.0,0
+8121-1,Track Marshal,Racers,2009,mpd/8121-1/8121-1.mpd,47,13,3.62,2,1,0.0,0
+8302-1,Rod Rider,Racers,2011,mpd/8302-1/8302-1.mpd,47,11,4.27,2,1,0.0,0
+8120-1,Rally Sprinter,Racers,2009,mpd/8120-1/8120-1.mpd,46,12,3.83,2,1,0.0,0
+8194-1,Nitro Muscle,Racers,2010,mpd/8194-1/8194-1.mpd,46,10,4.6,2,1,0.0,0
+8656-1,F6 Truck,Racers,2005,mpd/8656-1/8656-1.mpd,46,12,3.83,3,1,0.0,0
+8643-1,Power Cruiser,Racers,2005,mpd/8643-1/8643-1.mpd,45,9,5.0,2,1,0.0,0
+8148-1,EZ-Roadster,Racers,2008,mpd/8148-1/8148-1.mpd,44,12,3.67,2,1,0.0,0
+8301-1,Urban Enforcer,Racers,2011,mpd/8301-1/8301-1.mpd,44,13,3.38,2,1,0.0,0
+8192-1,Lime Racer,Racers,2010,mpd/8192-1/8192-1.mpd,43,12,3.58,2,1,0.0,0
+8304-1,Smokin' Slickster,Racers,2011,mpd/8304-1/8304-1.mpd,43,8,5.38,2,1,0.0,0
+8661-1,Carbon Star,Racers,2006,mpd/8661-1/8661-1.mpd,43,9,4.78,2,1,0.0,0
+8149-1,Midnight Streak,Racers,2008,mpd/8149-1/8149-1.mpd,42,8,5.25,2,1,0.0,0
+8195-1,Turbo Tow,Racers,2010,mpd/8195-1/8195-1.mpd,42,15,2.8,3,1,0.048,0
+8642-1,Monster Crusher,Racers,2005,mpd/8642-1/8642-1.mpd,42,16,2.62,2,1,0.071,0
+7801-1,Red Racer Polybag,Racers,2009,mpd/7801-1/7801-1.mpd,41,10,4.1,2,1,0.0,0
+8130-1,Terrain Crusher,Racers,2007,mpd/8130-1/8130-1.mpd,41,11,3.73,2,1,0.0,0
+8663-1,Fat Trax,Racers,2006,mpd/8663-1/8663-1.mpd,41,12,3.42,2,1,0.0,0
+30033-1,Racing Truck,Racers,2010,mpd/30033-1/30033-1.mpd,40,12,3.33,2,1,0.0,0
+8122-1,Desert Viper,Racers,2009,mpd/8122-1/8122-1.mpd,40,11,3.64,2,1,0.0,0
+8132-1,Night Driver,Racers,2007,mpd/8132-1/8132-1.mpd,40,9,4.44,2,1,0.0,0
+8657-1,ATR 4,Racers,2005,mpd/8657-1/8657-1.mpd,38,11,3.45,2,1,0.0,0
+7612-1,Muscle Car,Racers,2008,mpd/7612-1/7612-1.mpd,36,9,4.0,2,1,0.0,0
+7611-1,Police Car,Racers,2008,mpd/7611-1/7611-1.mpd,35,8,4.38,2,1,0.0,0
+8644-1,Street Maniac,Racers,2005,mpd/8644-1/8644-1.mpd,35,7,5.0,2,1,0.0,0
+30034-1,Racing Tow Truck,Racers,2010,mpd/30034-1/30034-1.mpd,34,12,2.83,3,1,0.029,0
+7452-1,Lime/Black Racer,Racers,2007,mpd/7452-1/7452-1.mpd,34,7,4.86,2,1,0.0,0
+7613-1,Track Racer,Racers,2008,mpd/7613-1/7613-1.mpd,34,8,4.25,2,1,0.0,0
+4309-1,Blue Racer,Racers,2004,mpd/4309-1/4309-1.mpd,31,8,3.88,2,1,0.0,0
+8658-1,Big Bling Wheelie,Racers,2005,mpd/8658-1/8658-1.mpd,31,11,2.82,2,1,0.0,0
+30035-1,Racing Car,Racers,2010,mpd/30035-1/30035-1.mpd,30,10,3.0,2,1,0.0,0
+30195-1,FXX,Racers > Ferrari,2012,mpd/30195-1/30195-1.mpd,52,13,4.0,2,1,0.0,0
+30192-1,F40,Racers > Ferrari,2012,mpd/30192-1/30192-1.mpd,47,16,2.94,2,1,0.0,0
+30191-1,Scuderia Ferrari Truck,Racers > Ferrari,2012,mpd/30191-1/30191-1.mpd,40,18,2.22,2,1,0.0,0
+30190-1,Ferrari 150° Italia,Racers > Ferrari,2012,mpd/30190-1/30190-1.mpd,32,10,3.2,2,1,0.0,0
+30194-1,458 Italia,Racers > Ferrari,2012,mpd/30194-1/30194-1.mpd,32,10,3.2,2,1,0.0,0
+40011-1,Thanksgiving Turkey,Seasonal > Thanksgiving,2010,mpd/40011-1/40011-1.mpd,54,14,3.86,4,2,0.0,0
+5970-1,Freeze Ray Frenzy,Space > Space Police III,2009,mpd/5970-1/5970-1.mpd,66,29,2.28,6,2,0.076,0
+5981-1,Raid VPR,Space > Space Police III,2010,mpd/5981-1/5981-1.mpd,57,18,3.17,3,1,0.246,0
+5969-1,Squidman Escape,Space > Space Police III,2009,mpd/5969-1/5969-1.mpd,31,13,2.38,3,1,0.097,0
+75893-1,2018 Dodge Challenger SRT Demon and 1970 Dodge Charger R/T,Speed Champions,2019,mpd/75893-1/75893-1.mpd,481,130,3.7,4,1,0.087,19
+8158-1,Speed Racer & Snake Oiler,Speed Racer,2008,mpd/8158-1/8158-1.mpd,233,30,7.77,3,1,0.086,4
+8159-1,Racer X & Taejo Togokhan,Speed Racer,2008,mpd/8159-1/8159-1.mpd,226,31,7.29,3,1,0.093,4
+75053-1,The Ghost,Star Wars,2014,mpd/75053-1/75053-1.mpd,912,263,3.47,49,2,0.155,16
+75102-1,Poe's X-Wing Fighter,Star Wars,2015,mpd/75102-1/75102-1.mpd,714,248,2.88,24,2,0.182,39
+75155-1,Rebel U-Wing Fighter,Star Wars,2016,mpd/75155-1/75155-1.mpd,637,238,2.68,31,2,0.24,20
+75272-1,Sith TIE Fighter,Star Wars,2020,mpd/75272-1/75272-1.mpd,452,139,3.25,12,2,0.007,12
+8099-1,Midi-Scale Imperial Star Destroyer,Star Wars,2010,mpd/8099-1/8099-1.mpd,418,117,3.57,8,1,0.069,0
+7657-1,AT-ST,Star Wars,2007,mpd/7657-1/7657-1.mpd,249,89,2.8,15,3,0.076,2
+20009-1,AT-TE Walker - Mini,Star Wars,2009,mpd/20009-1/20009-1.mpd,100,36,2.78,3,1,0.02,0
+4490-1,Republic Gunship - Mini,Star Wars,2003,mpd/4490-1/4490-1.mpd,90,18,5.0,2,1,0.056,0
+4492-1,Imperial Star Destroyer - Mini,Star Wars,2004,mpd/4492-1/4492-1.mpd,87,26,3.35,3,2,0.011,0
+4494-1,Imperial Shuttle - Mini,Star Wars,2004,mpd/4494-1/4494-1.mpd,84,30,2.8,6,2,0.0,0
+75075-1,AT-AT,Star Wars,2015,mpd/75075-1/75075-1.mpd,83,28,2.96,3,1,0.12,0
+4489-1,AT-AT - Mini,Star Wars,2003,mpd/4489-1/4489-1.mpd,82,20,4.1,3,2,0.098,0
+20021-1,Bounty Hunter Gunship - Mini,Star Wars,2011,mpd/20021-1/20021-1.mpd,81,50,1.62,8,2,0.049,0
+4491-1,Trade Federation MTT - Mini,Star Wars,2003,mpd/4491-1/4491-1.mpd,78,18,4.33,2,1,0.077,0
+20019-1,Slave I,Star Wars,2011,mpd/20019-1/20019-1.mpd,76,47,1.62,8,3,0.105,0
+4495-1,AT-TE - Mini,Star Wars,2004,mpd/4495-1/4495-1.mpd,69,19,3.63,3,2,0.014,0
+4488-1,Millennium Falcon - Mini,Star Wars,2003,mpd/4488-1/4488-1.mpd,66,18,3.67,2,1,0.106,0
+8029-1,Mini Snowspeeder,Star Wars,2008,mpd/8029-1/8029-1.mpd,66,27,2.44,6,3,0.0,0
+8031-1,V-19 Torrent - Mini,Star Wars,2008,mpd/8031-1/8031-1.mpd,66,32,2.06,6,3,0.121,0
+20006-1,Clone Turbo Tank - Mini,Star Wars,2008,mpd/20006-1/20006-1.mpd,65,17,3.82,4,1,0.154,0
+7111-1,Droid Fighter,Star Wars,1999,mpd/7111-1/7111-1.mpd,62,30,2.07,5,1,0.016,0
+30051-1,X-wing Fighter - Mini,Star Wars,2010,mpd/30051-1/30051-1.mpd,61,30,2.03,8,3,0.131,0
+7110-1,Landspeeder,Star Wars,1999,mpd/7110-1/7110-1.mpd,61,20,3.05,4,1,0.033,0
+30050-1,Republic Attack Shuttle - Mini,Star Wars,2010,mpd/30050-1/30050-1.mpd,56,25,2.24,5,2,0.0,0
+30277-1,First Order Star Destroyer,Star Wars,2016,mpd/30277-1/30277-1.mpd,56,16,3.5,2,1,0.0,0
+4493-1,Sith Infiltrator - Mini,Star Wars,2004,mpd/4493-1/4493-1.mpd,55,14,3.93,2,1,0.0,0
+7106-1,Droid Escape,Star Wars,2001,mpd/7106-1/7106-1.mpd,51,15,3.4,3,1,0.0,3
+4487-1,Jedi Starfighter & Slave I - Mini,Star Wars,2003,mpd/4487-1/4487-1.mpd,49,12,4.08,3,1,0.0,0
+30054-1,AT-ST - Mini,Star Wars,2011,mpd/30054-1/30054-1.mpd,47,29,1.62,7,4,0.149,0
+30052-1,AAT - Mini,Star Wars,2011,mpd/30052-1/30052-1.mpd,46,26,1.77,6,4,0.0,0
+8028-1,TIE Fighter - Mini,Star Wars,2008,mpd/8028-1/8028-1.mpd,44,15,2.93,3,2,0.205,0
+8033-1,General Grievous Starfighter - Mini,Star Wars,2009,mpd/8033-1/8033-1.mpd,44,22,2.0,5,2,0.136,0
+6967-1,ARC-170 Starfighter - Mini,Star Wars,2005,mpd/6967-1/6967-1.mpd,43,10,4.3,2,1,0.0,0
+30055-1,Vulture Droid - Mini,Star Wars,2011,mpd/30055-1/30055-1.mpd,42,27,1.56,6,2,0.0,0
+30053-1,Republic Attack Cruiser - Mini,Star Wars,2011,mpd/30053-1/30053-1.mpd,41,7,5.86,2,1,0.0,0
+6966-1,Jedi Starfighter - Mini,Star Wars,2005,mpd/6966-1/6966-1.mpd,39,14,2.79,5,2,0.179,0
+30056-1,Star Destroyer,Star Wars,2012,mpd/30056-1/30056-1.mpd,38,10,3.8,2,1,0.0,0
+6965-1,TIE Interceptor - Mini (Kabaya Box),Star Wars,2004,mpd/6965-1/6965-1.mpd,32,6,5.33,3,1,0.0,0
+10175-1,Vader's TIE Advanced,Star Wars > Ultimate Collector Series,2006,mpd/10175-1/10175-1.mpd,1207,177,6.82,45,3,0.147,10
+40433-1,1989 Batmobile - Limited Edition,Super Heroes DC > Batman,2019,mpd/40433-1/40433-1.mpd,362,96,3.77,6,2,0.086,2
+30300-1,The Batman Tumbler,Super Heroes DC > Batman,2014,mpd/30300-1/30300-1.mpd,57,14,4.07,2,1,0.053,0
+30161-1,Batmobile,Super Heroes DC > Batman,2012,mpd/30161-1/30161-1.mpd,44,8,5.5,2,1,0.0,0
+1210-2,Small Store Set,System > Town Plan,1955,mpd/1210-2/1210-2.mpd,31,6,5.17,1,0,0.0,4
+1210-2,Small Store Set,System > Town Plan,1955,mpd/1210-2/1210-2_ALternate-model.mpd,31,7,4.43,1,0,0.0,4
+42000-1,Grand Prix Racer,Technic,2013,mpd/42000-1/42000-1.mpd,1377,204,6.75,2,1,0.779,0
+9396-1,Helicopter,Technic,2012,mpd/9396-1/9396-1_Twin-Rotor-Helicopter.mpd,885,145,6.1,2,1,0.96,0
+42093-1,Chevrolet Corvette ZR1,Technic,2019,mpd/42093-1/42093-1.mpd,576,80,7.2,21,2,0.915,6
+9394-1,Jet Plane,Technic,2012,mpd/9394-1/9394-1.mpd,568,90,6.31,2,1,0.808,74
+42049-1,Mine Loader,Technic,2016,mpd/42049-1/42049-1.mpd,479,66,7.26,12,2,0.939,7
+8081-1,Extreme Cruiser,Technic,2011,mpd/8081-1/8081-1_Hot-Rod.mpd,471,148,3.18,31,3,0.951,0
+42074-1,Racing Yacht,Technic,2018,mpd/42074-1/42074-1.mpd,330,43,7.67,8,2,0.948,11
+42092-1,Rescue Helicopter,Technic,2019,mpd/42092-1/42092-1.mpd,324,50,6.48,13,2,0.938,3
+8283-1,Telehandler,Technic,2006,mpd/8283-1/8283-1.mpd,323,128,2.52,31,3,0.95,4
+42105-1,Catamaran,Technic,2020,mpd/42105-1/42105-1_Race-Power-Boat.mpd,304,55,5.53,10,2,0.947,4
+8419-1,Excavator,Technic,2005,mpd/8419-1/8419-1.mpd,289,116,2.49,14,3,0.969,0
+42061-1,Telehandler,Technic,2017,mpd/42061-1/42061-1.mpd,261,37,7.05,8,1,0.881,13
+8283-1,Telehandler,Technic,2006,mpd/8283-1/8283-1_Front-End-Loader.mpd,252,100,2.52,26,3,0.948,2
+42004-1,Mini Backhoe Loader,Technic,2013,mpd/42004-1/42004-1.mpd,246,87,2.83,9,2,0.939,0
+8837-1,Pneumatic Excavator,Technic,1992,mpd/8837-1/8837-1_-Crane-Truck.mpd,223,43,5.19,14,5,0.659,0
+8840-1,Rally Shock n' Roll Racer,Technic,1991,mpd/8840-1/8840-1.mpd,220,32,6.88,9,2,0.641,2
+42004-1,Mini Backhoe Loader,Technic,2013,mpd/42004-1/42004-1_Telehandler.mpd,215,78,2.76,7,1,0.944,0
+42057-1,Ultralight Helicopter,Technic,2017,mpd/42057-1/42057-1.mpd,199,31,6.42,7,2,0.915,11
+8261-1,Rally Truck,Technic,2009,mpd/8261-1/8261-1.mpd,198,68,2.91,6,1,0.864,0
+9392-1,Quad Bike,Technic,2012,mpd/9392-1/9392-1.mpd,198,58,3.41,2,1,0.874,0
+8261-1,Rally Truck,Technic,2009,mpd/8261-1/8261-1_Semi-Tractor.mpd,193,55,3.51,5,1,0.86,0
+8824-1,Hovercraft,Technic,1994,mpd/8824-1/8824-1.mpd,191,26,7.35,5,1,0.639,7
+42047-1,Police Interceptor,Technic,2016,mpd/42047-1/42047-1.mpd,183,25,7.32,2,1,0.934,0
+9391-1,Mini Crane,Technic,2012,mpd/9391-1/9391-1_Bulldozer.mpd,172,25,6.88,2,1,0.907,0
+42046-1,Getaway Racer,Technic,2016,mpd/42046-1/42046-1.mpd,168,27,6.22,4,1,0.917,0
+9392-1,Quad Bike,Technic,2012,mpd/9392-1/9392-1_Buggy.mpd,164,44,3.73,2,1,0.823,0
+8841-1,Desert Racer,Technic,1983,mpd/8841-1/8841-1_Tractor.mpd,160,23,6.96,3,1,0.588,2
+42088-1,Cherry Picker,Technic,2019,mpd/42088-1/42088-1.mpd,155,58,2.67,8,2,0.794,1
+42034-1,Quad Bike,Technic,2015,mpd/42034-1/42034-1.mpd,147,52,2.83,8,1,0.905,0
+8256-1,Go-Kart,Technic,2009,mpd/8256-1/8256-1.mpd,143,57,2.51,4,1,0.902,4
+42116-1,Skid Steer Loader,Technic,2021,mpd/42116-1/42116-1.mpd,140,29,4.83,4,1,0.793,15
+42088-1,Cherry Picker,Technic,2019,mpd/42088-1/42088-1_Tow-Truck.mpd,132,49,2.69,6,1,0.758,1
+42116-1,Skid Steer Loader,Technic,2021,mpd/42116-1/42116-1_Hot-Rod.mpd,124,24,5.17,1,0,0.798,14
+8281-1,Mini Tractor,Technic,2006,mpd/8281-1/8281-1.mpd,121,51,2.37,14,3,0.86,0
+42101-1,Buggy,Technic,2020,mpd/42101-1/42101-1.mpd,118,60,1.97,24,2,0.864,7
+8256-1,Go-Kart,Technic,2009,mpd/8256-1/8256-1_Lawn-Mover.mpd,116,36,3.22,4,1,0.897,2
+42044-1,Display Team Jet,Technic,2016,mpd/42044-1/42044-1.mpd,112,16,7.0,2,1,0.911,4
+8825-1,Night Chopper,Technic,1991,mpd/8825-1/8825-1.mpd,110,14,7.86,2,1,0.718,0
+9390-1,Mini Tow Truck,Technic,2012,mpd/9390-1/9390-1_Race-Car.mpd,109,35,3.11,2,1,0.917,0
+8270-1,Rough Terrain Crane,Technic,2007,mpd/8270-1/8270-1.mpd,105,45,2.33,7,2,0.81,2
+8260-1,Tractor,Technic,2009,mpd/8260-1/8260-1.mpd,104,42,2.48,5,1,0.865,0
+8281-1,Mini Tractor,Technic,2006,mpd/8281-1/8281-1_Side-Car.mpd,98,47,2.09,10,2,0.867,0
+8270-1,Rough Terrain Crane,Technic,2007,mpd/8270-1/8270-1_Tower-Crane.mpd,96,41,2.34,7,3,0.802,2
+8808-1,F1 Racer,Technic,1994,mpd/8808-1/8808-1.mpd,92,25,3.68,9,1,0.457,0
+8810-1,Cafe Racer,Technic,1991,mpd/8810-1/8810-1.mpd,82,20,4.1,8,4,0.512,2
+8825-1,Night Chopper,Technic,1991,mpd/8825-1/8825-1_Air-Plane.mpd,80,11,7.27,2,1,0.688,0
+8260-1,Tractor,Technic,2009,mpd/8260-1/8260-1_Motorbike.mpd,74,28,2.64,3,1,0.905,0
+8826-1,ATX Sport Cycle,Technic,1993,mpd/8826-1/8826-1_Race-Car.mpd,67,13,5.15,7,2,0.537,0
+8418-1,Mini Loader,Technic,2005,mpd/8418-1/8418-1.mpd,66,26,2.54,9,2,0.833,0
+8810-1,Cafe Racer,Technic,1991,mpd/8810-1/8810-1_Trike.mpd,60,15,4.0,7,4,0.567,1
+8418-1,Mini Loader,Technic,2005,mpd/8418-1/8418-1_B-Model.mpd,57,24,2.38,6,2,0.807,0
+8202-1,Blast Off Chopper with Bungee Cord Power!,Technic > Competition,1998,mpd/8202-1/8202-1.mpd,70,23,3.04,2,1,0.843,3
+8202-1,Blast Off Chopper with Bungee Cord Power!,Technic > Competition,1998,mpd/8202-1/8202-1_B-Model.mpd,61,21,2.9,2,1,0.852,3
+952-1,Tractor,Technic > Expert Builder,1978,mpd/952-1/952-1.mpd,319,50,6.38,3,1,0.307,2
+8001-1,Battle Droid™ / Star Wars Battle Droid,Technic > Star Wars,2000,mpd/8001-1/8001-1_AT---ST.mpd,224,30,7.47,8,3,0.946,6
+8032-1,Universal Set,Technic > Universal Building Set,1994,mpd/8032-1/8032-1_Tow-Truck.mpd,190,42,4.52,14,2,0.658,6
+8032-1,Universal Set,Technic > Universal Building Set,1994,mpd/8032-1/8032-1_Cabrio.mpd,186,35,5.31,15,1,0.634,7
+8062-1,Universal Set with Storage Case,Technic > Universal Building Set,1994,mpd/8062-1/8062-1.mpd,133,39,3.41,11,3,0.594,4
+8022-1,TECHNIC Starter Set,Technic > Universal Building Set,1993,mpd/8022-1/8022-1_Tow-Truck.mpd,99,20,4.95,7,2,0.758,0
+6679-2,Exxon Tow Truck,Town > Classic Town,1980,mpd/6679-2/6679-2.mpd,82,13,6.31,2,1,0.0,0
+6688-1,Ambulance,Town > Classic Town,1985,mpd/6688-1/6688-1.mpd,79,13,6.08,2,1,0.0,0
+6648-1,Mag Racer,Town > Classic Town,1992,mpd/6648-1/6648-1.mpd,67,16,4.19,3,1,0.0,0
+6647-1,Highway Repair,Town > Classic Town,1980,mpd/6647-1/6647-1.mpd,56,12,4.67,2,1,0.0,0
+6522-1,Highway Patrol,Town > Classic Town,1987,mpd/6522-1/6522-1.mpd,52,8,6.5,3,1,0.0,0
+6650-1,Fire and Rescue Van,Town > Classic Town,1981,mpd/6650-1/6650-1.mpd,51,9,5.67,2,1,0.0,0
+6526-1,Red Line Racer,Town > Classic Town,1989,mpd/6526-1/6526-1.mpd,42,10,4.2,1,0,0.024,0
+1591-1,Danone Truck,Town > Classic Town,1980,mpd/1591-1/1591-1.mpd,40,6,6.67,2,1,0.0,0
+6626-1,Rescue Helicopter,Town > Classic Town,1981,mpd/6626-1/6626-1.mpd,36,5,7.2,2,1,0.0,0
+6612-1,Fire Chief's Car,Town > Classic Town,1986,mpd/6612-1/6612-1.mpd,33,6,5.5,2,1,0.0,0
+622-1,Tipper Truck,Town > Classic Town,1978,mpd/622-1/622-1.mpd,32,6,5.33,2,1,0.062,0
+544-1,Basic Set,Universal Building Set,1981,mpd/544-1/544-1_Ship.mpd,109,14,7.79,4,2,0.0,0
+544-1,Basic Set,Universal Building Set,1981,mpd/544-1/544-1_House.mpd,107,14,7.64,2,1,0.0,0
+555-2,Basic Set,Universal Building Set,1981,mpd/555-2/555-2_Windmill.mpd,94,17,5.53,3,2,0.0,0
+722-1,Universal Building Set,Universal Building Set,1980,mpd/722-1/722-1_Steam-Roller.mpd,94,15,6.27,3,2,0.085,0
+544-1,Basic Set,Universal Building Set,1981,mpd/544-1/544-1_Truck.mpd,44,6,7.33,2,1,0.0,0
+566-1,Basic Set,Universal Building Set,1981,mpd/566-1/566-1_Elephant.mpd,34,6,5.67,2,1,0.0,0
+566-1,Basic Set,Universal Building Set,1981,mpd/566-1/566-1_Seaplane.mpd,33,5,6.6,2,1,0.0,0

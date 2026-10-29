@@ -1,0 +1,15 @@
+# large / regenerable data (see lego_omr/README.md: fetch_omr.py and setup_ldraw.py rebuild these)
+lego_omr/data/mpd/
+lego_omr/data/ldraw/
+lego_omr/data/*.log
+# synthetic pipeline outputs (videos, blend files, frames); keep synth/example_gatehouse
+synth/out*/
+synth/test/
+*.mp4
+*.blend
+*.blend1
+# python / mac
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
