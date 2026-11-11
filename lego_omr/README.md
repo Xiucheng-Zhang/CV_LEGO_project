@@ -13,6 +13,32 @@ with `0 FILE` submodels and `0 STEP` build steps that follow the official instru
 - `data/inventory.csv`  per model: submodels, steps, parts (flattened with multiplicity), parts/step, STEP coverage, Technic share.
 - `data/candidates.csv` 462 model files (313 sets) with STEP in every ≥4-part submodel, ≤8 parts/step, 30–1500 parts.
 
+## Restoring model files after cloning
+
+The repository includes `data/sets.json`, but excludes the large `data/mpd/` folder.
+Run from the repository root:
+
+```bash
+python3 -I lego_omr/fetch_omr.py --limit 1 --workers 1  # restore one incomplete set first
+python3 -I lego_omr/fetch_omr.py                      # restore the remaining sets
+```
+
+The downloader uses URLs already saved in the index. It skips nonempty local files whose
+size matches the recorded byte count, and restores missing, empty, or size-mismatched files.
+For entries without a byte count, a nonempty file is accepted. Sets without model metadata
+still use the OMR set page to discover links. `--limit` counts incomplete sets, not files.
+
+Downloads are written to a temporary file in the destination directory, then atomically
+replaced. A failed request or write leaves the previous file intact; failed sets cause a
+nonzero exit code and can be retried with the same command. Size checks are not checksums
+and cannot detect same-size corruption or guarantee an unchanged upstream model snapshot.
+
+Offline regression tests use temporary directories and mocked responses:
+
+```bash
+python3 -B -m unittest discover -s tests -v
+```
+
 ## Numbers (2026-10-23)
 - 1,470 sets / 1,836 model files / ~750k placed parts.
 - 75% of model files have at least one STEP; 32% have STEP in every submodel of ≥4 parts; 55% are fine-grained (≤8 parts per step).
