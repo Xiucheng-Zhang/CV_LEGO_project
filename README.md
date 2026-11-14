@@ -10,7 +10,7 @@ metric, and an early synthetic Blender pipeline.
 | folder | what |
 |---|---|
 | `lego_omr/` | Data source: LDraw **Official Model Repository** (1,470 official sets as LDraw MPD with official `0 STEP` order). Crawler, inventory, part geometry, dependency-structure metric, and the selected model list. See `lego_omr/README.md`. |
-| `synth/` | Earlier synthetic pipeline: procedural interlocking "gatehouse" built in Blender with per-step visibility / occlusion ground truth, fly-in video, and a Gemini evaluation script. `example_gatehouse/` has one GT file and the step sheet. |
+| `synth/` | Earlier synthetic pipeline: procedural interlocking "gatehouse" built in Blender with per-step visibility / occlusion ground truth, fly-in video, and a Gemini evaluation script. `example_gatehouse/` has one GT file and the step sheet. See [utility usage and dependencies](synth/README.md). |
 | `docs/` | Proposal (en/zh) and the method-design note for video → instruction manual (inventory-constrained order recovery). |
 
 ## Status (2026-10-29)
@@ -30,8 +30,10 @@ python3 -I parse_omr.py        # -> data/inventory.csv, data/summary.md
 python3 -I deps_omr.py --candidates   # -> data/dependency_metrics.csv
 python3 -I deps_omr.py --model data/mpd/345-1/345-1.mpd --verbose   # per-part relations of one model
 ```
-Scripts are stdlib-only Python 3. The Blender scripts in `synth/` run with `blender -b -P <script> -- --out <dir>`;
-`eval_gemini.py` needs `GEMINI_API_KEY` in the environment.
+The `lego_omr/` scripts are stdlib-only Python 3. The Blender scripts in `synth/` run with
+`blender -b -P <script> -- --out <dir>`. Step sheets require Pillow; `eval_gemini.py` requires
+`google-genai` and `GEMINI_API_KEY`. See [synth/README.md](synth/README.md) for commands and
+which example artifacts are included in the repository.
 
 ## Data licences
 OMR models and the LDraw parts library are CCAL 2.0 / CC BY 4.0 (see the `!LICENSE` line in each file). The derived

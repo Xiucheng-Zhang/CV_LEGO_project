@@ -48,3 +48,42 @@ before replacing their destinations. Failed sets now produce a nonzero exit stat
 The complete dataset was not downloaded again. Size checks cannot detect same-size
 corruption, and no content hashes or upstream snapshot pinning were added. This change
 does not validate the model geometry, assembly labels, or existing VLM experiment claims.
+
+## 2026-11-14 — Make the step-sheet utility portable
+
+### Problem and contribution
+
+`synth/make_sheet.py` required a macOS-specific Arial path and executed immediately
+when imported. It also raised tracebacks for missing arguments, absent stills, malformed
+GT, and null visibility values. Using step IDs as tile positions silently placed sparse
+IDs outside the allocated sheet, while duplicate IDs overwrote the same tile.
+
+The utility now has a guarded CLI, optional `--font`, installed-font and embedded-font
+fallbacks, explicit input errors, and `n/a` for unavailable visibility. List order controls
+tile placement; the original IDs still select the image filenames and appear in labels.
+The default four-column layout, tile size, output filename, and JPEG quality are retained.
+The new `synth/README.md` documents dependencies and explains why the committed example
+cannot regenerate a sheet without its separately rendered step images.
+
+### Tooling and verification
+
+- The user requested peripheral maintenance and upload to a separate branch. Codex
+  authored the code, tests, and documentation. This change touches the sheet utility
+  and supporting files; it does not modify rendering, evaluation, GT, or model outputs.
+- The font failure was reproduced by making all installed font files unavailable in a
+  regression test. Other tests reproduced missing-input, metadata, and layout problems
+  before the fix.
+- Pillow 11.3.0 was installed into a temporary Python 3.9.6 environment. All 17 tests
+  passed: the 10 existing downloader tests and 7 new sheet tests. Without Pillow, the
+  sheet tests explicitly skip rather than breaking the stdlib-only downloader suite.
+- A visual smoke check used five temporary crops from the committed example sheet,
+  with sparse IDs and one temporary null visibility value. The sheet was regenerated
+  with installed fonts disabled and visually inspected for labels, tile order, and row
+  wrapping. These were test fixtures; the committed example and GT were not modified.
+
+### Limits
+
+The visual check reused existing thumbnails; Blender scenes and model evaluations were
+not rerun. Missing-system-font behavior was simulated locally, not tested on separate
+Linux and Windows machines. Font choice can change label appearance across platforms.
+Team review of this contribution is not recorded in this entry.
