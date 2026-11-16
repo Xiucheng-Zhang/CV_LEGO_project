@@ -35,6 +35,27 @@ The `lego_omr/` scripts are stdlib-only Python 3. The Blender scripts in `synth/
 `google-genai` and `GEMINI_API_KEY`. See [synth/README.md](synth/README.md) for commands and
 which example artifacts are included in the repository.
 
+## Regression checks
+
+From the repository root, use an environment with the test dependencies installed:
+
+```bash
+python -m pip install -r requirements-test.txt
+python -B -m unittest discover -s tests -v
+```
+
+Use a virtual environment if these packages should be isolated from your existing setup.
+The tests use temporary fixtures and mocked downloads, so they need no Blender, LDraw
+data, or model API credentials. Installing dependencies requires network access; the
+tests themselves are offline. Without Pillow, the seven sheet tests are skipped; CI
+explicitly checks the image dependency so those tests cannot be silently skipped.
+
+GitHub Actions runs the suite on Linux, macOS, and Windows with Python 3.11 for PRs to
+`main`, pushes to `main` and `codex/**`, and manual runs. Check the **Actions** tab or a
+PR's checks before merging. This workflow does not automatically merge changes or make
+the checks required; branch protection remains a repository-owner setting. These are
+maintenance regressions, not validation of the research metrics or model quality.
+
 ## Data licences
 OMR models and the LDraw parts library are CCAL 2.0 / CC BY 4.0 (see the `!LICENSE` line in each file). The derived
 CSV/JSON files in `lego_omr/data/` are ours.

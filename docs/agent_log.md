@@ -87,3 +87,38 @@ The visual check reused existing thumbnails; Blender scenes and model evaluation
 not rerun. Missing-system-font behavior was simulated locally, not tested on separate
 Linux and Windows machines. Font choice can change label appearance across platforms.
 Team review of this contribution is not recorded in this entry.
+
+## 2026-11-15 — Run maintenance regressions in GitHub Actions
+
+### Contribution and scope
+
+The user requested another peripheral contribution. Codex added a workflow that runs
+the existing downloader and sheet tests on Linux, macOS, and Windows with Python 3.11.
+It runs on PRs targeting `main`, pushes to `main` and `codex/**`, and manual dispatch.
+It has read-only repository permissions and a ten-minute timeout per job. Repeated
+runs on the same ref cancel older in-progress runs.
+
+`requirements-test.txt` pins Pillow 11.3.0, and both READMEs document how to run the
+same test suite locally. No production scripts, test assertions, datasets, rendering
+code, or evaluation logic were changed. The workflow does not make checks mandatory
+or merge PRs; those remain repository-owner decisions.
+
+### Verification and failure analysis
+
+- Codex inspected the merged main branch and confirmed the repository had no existing
+  GitHub Actions workflows before adding this one.
+- The sheet tests intentionally skip when Pillow is unavailable. A successful unittest
+  exit alone could therefore conceal missing image tests. CI installs the pinned
+  dependency and checks that `Image` and `ImageFont` import before running the suite.
+- A fresh temporary virtual environment followed the documented pip command. All 17
+  tests passed locally with Python 3.9.6 and Pillow 11.3.0, with no skipped tests.
+- The workflow passed actionlint 1.7.12. The linter archive was checked against its
+  published SHA-256 before use. Official `actions/checkout` and `actions/setup-python`
+  v6 commit references were read from GitHub and pinned in the workflow.
+- Live cross-platform results are recorded in GitHub Actions for the pushed commit;
+  local tests and workflow linting alone do not establish those results.
+
+The test bodies use temporary fixtures and mocked downloads. CI setup needs network
+access to fetch actions, Python, and Pillow, but tests do not download the LEGO dataset
+or call model APIs. This contribution automates maintenance checks; it does not add
+scientific evidence for the project's model-performance claims.

@@ -1,0 +1,2 @@
+# Optional test dependency; OMR scripts still use only the Python standard library.
+Pillow==11.3.0

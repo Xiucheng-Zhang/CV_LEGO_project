@@ -48,10 +48,12 @@ from the Blender command when a video is needed. Evaluation additionally require
 ## Tests
 
 ```bash
-uv run --with pillow python -B -m unittest discover -s tests -v
+uv run --with-requirements requirements-test.txt python -B -m unittest discover -s tests -v
 ```
 
 These tests use temporary fixtures and mocked downloads. They do not need Blender,
 the LDraw library, or model API credentials. Installing Pillow may require network
 access, but the tests themselves are offline. With plain Python and no Pillow, the
-sheet tests are explicitly skipped while the downloader tests still run.
+sheet tests are explicitly skipped while the downloader tests still run. GitHub Actions
+installs the pinned test dependency and runs the complete suite on Linux, macOS, and
+Windows; see the root README for the equivalent pip command.
