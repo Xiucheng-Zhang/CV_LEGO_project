@@ -80,7 +80,9 @@ class FetchOMRTests(unittest.TestCase):
         with patch.object(fetch_omr, "get", side_effect=[page, self.payload]) as get:
             result = fetch_omr.fetch_set(record)
         self.assertEqual(get.call_count, 2)
-        self.assertEqual(result["models"], [self.model])
+        # Newly discovered paths use the host OS separator; cached JSON may use '/'.
+        expected = dict(self.model, file=str(Path(self.model["file"])))
+        self.assertEqual(result["models"], [expected])
         self.assertEqual((self.data / self.model["file"]).read_bytes(), self.payload)
 
     def test_empty_response_is_not_saved_as_completed_download(self):

@@ -99,8 +99,9 @@ It has read-only repository permissions and a ten-minute timeout per job. Repeat
 runs on the same ref cancel older in-progress runs.
 
 `requirements-test.txt` pins Pillow 11.3.0, and both READMEs document how to run the
-same test suite locally. No production scripts, test assertions, datasets, rendering
-code, or evaluation logic were changed. The workflow does not make checks mandatory
+same test suite locally. No production scripts, datasets, rendering code, or evaluation
+logic were changed. One existing test's expected path now uses the native OS separator,
+as described below. The workflow does not make checks mandatory
 or merge PRs; those remain repository-owner decisions.
 
 ### Verification and failure analysis
@@ -117,6 +118,12 @@ or merge PRs; those remain repository-owner decisions.
   v6 commit references were read from GitHub and pinned in the workflow.
 - Live cross-platform results are recorded in GitHub Actions for the pushed commit;
   local tests and workflow linting alone do not establish those results.
+- The [first CI run](https://github.com/Xiucheng-Zhang/CV_LEGO_project/actions/runs/43778521706)
+  passed on Linux and macOS but exposed a Windows-only mistake in the earlier
+  agent-authored download-discovery test: its expected metadata hardcoded `/`, while
+  `os.path.relpath` correctly returned Windows separators. The test now constructs the
+  expected path with `Path`, retaining the exact URL, byte count, and downloaded-content
+  checks. No downloader behavior was changed to make this test pass.
 
 The test bodies use temporary fixtures and mocked downloads. CI setup needs network
 access to fetch actions, Python, and Pillow, but tests do not download the LEGO dataset
