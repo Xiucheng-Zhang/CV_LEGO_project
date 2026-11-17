@@ -6,6 +6,7 @@ with `0 FILE` submodels and `0 STEP` build steps that follow the official instru
 ## Layout
 - `setup_ldraw.py` downloads the LDraw parts library into `data/ldraw/` and generates `parts.lst`.
 - `fetch_omr.py`   crawls library.ldraw.org/omr (listing → set pages → MPD media links) and downloads everything; re-runs resume.
+- `check_downloads.py` reads the index and reports local model-file presence/size without downloading or writing files.
 - `parse_omr.py`   parses every MPD and writes `data/inventory.csv` (one row per model file) and `data/summary.md`.
 - `data/sets.json`      1,470 sets: number, name, theme, year, record_id, model files.
 - `data/mpd/<set>/`     1,836 MPD files (363 MB). Not in git; `fetch_omr.py` re-downloads them.
@@ -38,6 +39,42 @@ Offline regression tests use temporary directories and mocked responses:
 ```bash
 python3 -B -m unittest discover -s tests -v
 ```
+
+## Checking local downloads
+
+Run from the repository root; this command needs only Python's standard library:
+
+```bash
+python3 -I lego_omr/check_downloads.py
+python3 -I lego_omr/check_downloads.py --max-details 3
+python3 -I lego_omr/check_downloads.py --json
+```
+
+The checker reads `sets.json` and filesystem metadata only. It makes no network requests,
+downloads, repairs, or changes to the index. `--data-dir PATH` checks a different directory
+containing `sets.json` and its indexed files; the default is relative to the script, not
+the shell's working directory.
+
+Each unique indexed path is counted as `ok`, `missing`, `empty`, `size_mismatch`,
+`not_file` (for example, a directory), or `unreadable`. Nonempty files without recorded
+sizes are accepted but counted separately as `sizes_not_recorded`. Repeated references
+are counted once per normalized path, while the report retains the total reference count.
+Both slash styles are accepted in index paths. Conflicting recorded sizes for the same
+path are an index error.
+
+Text output shows at most ten problem files by default; `--max-details` changes this
+display limit without limiting the scan. JSON always includes the complete `issues`
+list, aggregate `counts`, and `sets_without_models`. Missing or empty model lists need
+index review; the checker cannot establish whether those sets have downloadable models.
+
+Exit codes: **0** means all indexed files pass presence/size checks and every set has
+model entries; **1** means missing/incomplete files or sets without model entries;
+**2** means an unreadable/invalid index or invalid CLI arguments. In JSON mode, index
+errors produce an `error` object. A fresh clone without `data/mpd/` normally exits 1.
+
+`ready` describes these checks only. File size cannot detect same-size corruption, and
+the checker does not verify MPD content, the LDraw parts library, geometry, STEP labels,
+or the validity of downstream experimental results.
 
 ## Numbers (2026-10-23)
 - 1,470 sets / 1,836 model files / ~750k placed parts.
