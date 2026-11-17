@@ -22,6 +22,12 @@ metric, and an early synthetic Blender pipeline.
 
 ## Reproduce
 
+From the repository root, inspect local model downloads without downloading or changing
+files: `python3 -I lego_omr/check_downloads.py`. It reports missing/empty files and size
+mismatches; an incomplete fresh clone exits with status 1. Use `--json` for a full report.
+See [the data-checker reference](lego_omr/README.md#checking-local-downloads) for exit codes
+and limitations. To restore the data and run the existing pipeline:
+
 ```bash
 cd lego_omr
 python3 -I setup_ldraw.py      # LDraw parts library (~146 MB download)
