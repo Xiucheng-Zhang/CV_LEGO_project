@@ -41,6 +41,11 @@ The `lego_omr/` scripts are stdlib-only Python 3. The Blender scripts in `synth/
 `google-genai` and `GEMINI_API_KEY`. See [synth/README.md](synth/README.md) for commands and
 which example artifacts are included in the repository.
 
+For the synthetic pipeline, [check render artifacts](synth/README.md#check-render-artifacts)
+before selecting media, or [summarize saved evaluations](synth/README.md#summarize-saved-evaluation-results)
+into Markdown, CSV, and a source checksum manifest. Both utilities are offline and
+stdlib-only; the committed Gemini records can be summarized without rerunning a model.
+
 ## Data licences
 OMR models and the LDraw parts library are CCAL 2.0 / CC BY 4.0 (see the `!LICENSE` line in each file). The derived
 CSV/JSON files in `lego_omr/data/` are ours.

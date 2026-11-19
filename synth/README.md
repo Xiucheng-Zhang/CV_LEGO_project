@@ -3,6 +3,41 @@
 `build_video.py` and `build_gatehouse.py` render procedural scenes inside Blender.
 `make_sheet.py` combines existing step stills for inspection; it does not render scenes,
 change ground truth, or run model evaluation. It requires Python and Pillow.
+`check_artifacts.py` and `report_results.py` use only the Python standard library and
+can inspect local artifacts and saved scores without Blender, Pillow, or API credentials.
+
+## Check render artifacts
+
+Before making a sheet or choosing media for an evaluation, check the corresponding
+files from the repository root:
+
+```bash
+python3 synth/check_artifacts.py synth/out_gatehouse --for sheet
+python3 synth/check_artifacts.py synth/out_gatehouse --for video
+python3 synth/check_artifacts.py synth/out_gatehouse --for final_frame
+python3 synth/check_artifacts.py synth/out_gatehouse --for step_stills --json
+```
+
+| `--for` | Files checked, in addition to `gt.json` |
+|---|---|
+| `sheet` (default) | `steps/step_{ID:02d}.jpg` for each GT step, following list order |
+| `video` | `assembly.mp4` |
+| `final_frame` | `steps/step_{N-1:02d}.jpg`, where N is the number of GT steps |
+| `step_stills` | `steps/step_00.jpg` through `steps/step_{N-1:02d}.jpg` |
+
+GT must contain a nonempty `steps` list with unique, nonnegative integer step IDs and
+nonempty `colour` and `part` strings. For sheets, visibility values must be in [0, 1]
+or absent/null. Sheets support sparse IDs; evaluation modes require IDs `0..N-1` in
+list order, matching the current evaluator's assumptions.
+
+Exit codes are **0** for valid basic metadata and all requested files present/nonempty,
+**1** for missing, empty, unreadable, or non-file media paths, and **2** for invalid or
+unreadable GT/arguments. `--json` reports every requested file and its status; GT errors
+produce an `error` field. Argument usage errors are printed by argparse on stderr.
+
+These are file checks: a successful result does not establish that images/video decode,
+that visibility labels are correct, or that a scene supports `eval_gemini.py`'s
+gatehouse-specific questions and role/colour lookups. No media is rendered or repaired.
 
 ## Make a step sheet
 
@@ -45,6 +80,64 @@ into a new output directory as above before creating another sheet. Remove `--no
 from the Blender command when a video is needed. Evaluation additionally requires the
 `google-genai` package and `GEMINI_API_KEY`; sheet creation requires neither.
 
+For example, this command reports the missing video and exits with status 1:
+
+```bash
+python3 synth/check_artifacts.py synth/example_gatehouse --for video
+```
+
+## Summarize saved evaluation results
+
+To review existing scores without making API calls or importing `eval_gemini.py`:
+
+```bash
+# Print a Markdown summary; write no files.
+python3 synth/report_results.py synth/example_gatehouse/gemini_v2
+
+# Export into a NEW directory whose parent already exists.
+python3 synth/report_results.py synth/example_gatehouse/gemini_v2 --out synth/out_report_gatehouse
+```
+
+The committed example contains six records (two models × three conditions), each with
+11 scored questions and only one run. The export contains:
+
+| File | Contents |
+|---|---|
+| `summary.md` | Per-model/condition mean scores, run counts and IDs, and per-source totals |
+| `runs.csv` | One row per record with total score, question count, mean score, and recorded duration |
+| `questions.csv` | One row per record/question with the saved answer as JSON and its saved score |
+| `manifest.json` | Relative source filenames, byte sizes, SHA-256 hashes, and question IDs |
+
+The example produces six data rows in `runs.csv` and 66 in `questions.csv`. Run IDs are
+preserved, including gaps. Answers keep their original values, including lists and nulls.
+The report aggregates stored scores as `sum(scores) / number_of_scored_items`; fractional
+scores remain fractional. It does not infer question categories, recompute correctness,
+or modify the evaluator's original `summary.md`. A single run cannot measure variability.
+
+Point the tool at one result directory (`gemini/` or `gemini_v2/`). It reads every direct
+`*.json` entry as a record and ignores other extensions; it does not recurse. Each record
+must have a nonempty `model` and `condition`, a nonnegative integer `run`, and nonempty
+`scores` with finite numeric values in [0, 1]. `answers` must contain exactly the same
+question IDs as `scores`. Optional `seconds` must be finite and nonnegative, or null.
+
+Malformed files, duplicate JSON keys, repeated `(model, condition, run)` identities, or
+mixed question ID sets cause the entire report to fail, with the offending filename.
+Records with absent answers are rejected for review, even if the evaluator stored a
+score for them. Nothing is silently dropped or counted as zero. Matching question IDs
+still do **not** prove matching prompts, GT, media, or resolved model versions; combine
+only records you know belong to the same experiment configuration. Available records
+do not establish that all planned trials or model/condition combinations are present.
+
+Exit code **0** means the report succeeded; **2** means invalid inputs/arguments or an
+output error. Input validation completes before the output directory is created. An
+existing destination is always refused, including an empty directory: use another name
+for a subsequent export. Default stdout mode does not write anything. `synth/out*/`
+reports are already ignored by Git; commit only a deliberately selected report if needed.
+
+Hashes describe the exact result bytes read during export. They do not reconstruct the
+original model request or certify the original media/GT. Keep the source result files
+alongside any shared export so teammates can inspect and compare those hashes.
+
 ## Tests
 
 ```bash
@@ -55,3 +148,6 @@ These tests use temporary fixtures and mocked downloads. They do not need Blende
 the LDraw library, or model API credentials. Installing Pillow may require network
 access, but the tests themselves are offline. With plain Python and no Pillow, the
 sheet tests are explicitly skipped while the downloader tests still run.
+The artifact checks and result reports also run with plain Python. Their tests cover
+missing/invalid files, per-condition requirements, aggregation, duplicate/mixed records,
+CSV answer round trips, checksums, output preservation, and execution from another directory.
