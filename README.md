@@ -45,6 +45,8 @@ For the synthetic pipeline, [check render artifacts](synth/README.md#check-rende
 before selecting media, or [summarize saved evaluations](synth/README.md#summarize-saved-evaluation-results)
 into Markdown, CSV, and a source checksum manifest. Both utilities are offline and
 stdlib-only; the committed Gemini records can be summarized without rerunning a model.
+Use the [result verifier](synth/README.md#verify-shared-result-files) to check that shared
+source records still match an exported manifest, including missing, changed, or extra files.
 
 ## Data licences
 OMR models and the LDraw parts library are CCAL 2.0 / CC BY 4.0 (see the `!LICENSE` line in each file). The derived
