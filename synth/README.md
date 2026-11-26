@@ -3,8 +3,9 @@
 `build_video.py` and `build_gatehouse.py` render procedural scenes inside Blender.
 `make_sheet.py` combines existing step stills for inspection; it does not render scenes,
 change ground truth, or run model evaluation. It requires Python and Pillow.
-`check_artifacts.py` and `report_results.py` use only the Python standard library and
-can inspect local artifacts and saved scores without Blender, Pillow, or API credentials.
+`check_artifacts.py`, `report_results.py`, and `verify_results.py` use only the Python
+standard library to inspect artifacts, summarize scores, and verify saved result files
+without Blender, Pillow, or API credentials.
 
 ## Check render artifacts
 
@@ -138,6 +139,41 @@ Hashes describe the exact result bytes read during export. They do not reconstru
 original model request or certify the original media/GT. Keep the source result files
 alongside any shared export so teammates can inspect and compare those hashes.
 
+## Verify shared result files
+
+After exporting a report, check that its source JSON files still match the manifest:
+
+```bash
+python3 synth/verify_results.py synth/example_gatehouse/gemini_v2 --manifest synth/out_report_gatehouse/manifest.json
+```
+
+Use `--json` for full expected/actual byte counts and SHA-256 digests, or use the default
+text output for a short summary with one line per issue. The verifier reads files only;
+it does not update results, manifests, reports, or model scores. It also works with a
+copied result directory on a teammate's machine because paths in the manifest are
+relative filenames. Keep the manifest in the separate report directory as exported.
+
+The command checks every manifest entry and reports any additional direct `*.json`
+entries in the result directory. Non-JSON files and nested directories' contents are
+ignored, matching the report exporter's nonrecursive input scope. A same-length edit
+still fails the SHA-256 check, including whitespace-only changes to JSON.
+
+| Exit code | Meaning |
+|---|---|
+| `0` | Every listed file has the expected bytes/hash, and no extra JSON entries exist |
+| `1` | A listed file is missing, unreadable, not a regular file, changed in size/hash, or an extra JSON entry exists |
+| `2` | Invalid/unreadable manifest, invalid/inaccessible result directory, or invalid arguments |
+
+JSON output contains `matches`, per-status `counts`, `files`, and `unexpected_files`.
+Input errors produce an `error` field; argparse usage errors go to stderr. Manifests
+must use schema version 1, contain unique direct `.json` filenames (no path components
+or colons), nonnegative integer byte counts, and 64-character hexadecimal hashes.
+
+This checks the original result-file bytes only. It does not verify the exported
+Markdown/CSV tables, scientific correctness, prompts, media, or the authenticity of
+the supplied manifest. Use the manifest from the report you intend to compare against;
+regenerating it after editing results establishes a new snapshot, not a match to the old one.
+
 ## Tests
 
 ```bash
@@ -151,3 +187,5 @@ sheet tests are explicitly skipped while the downloader tests still run.
 The artifact checks and result reports also run with plain Python. Their tests cover
 missing/invalid files, per-condition requirements, aggregation, duplicate/mixed records,
 CSV answer round trips, checksums, output preservation, and execution from another directory.
+Manifest verification tests additionally cover export/verification round trips, same-size
+edits, missing/extra files, invalid manifest paths/schema, and read-only behavior.
