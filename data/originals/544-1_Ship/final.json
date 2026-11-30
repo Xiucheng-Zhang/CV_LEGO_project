@@ -1,0 +1,76 @@
+{
+ "set_number": "544-1",
+ "name": "Basic Set",
+ "kind": "boat",
+ "n": 109,
+ "stickers_removed": 0,
+ "parts_cut_as_separate": 0,
+ "set": {
+  "3001": {
+   "blue": 5,
+   "yellow": 8,
+   "red": 4,
+   "white": 2
+  },
+  "3002": {
+   "blue": 3,
+   "yellow": 4,
+   "red": 3
+  },
+  "3003": {
+   "yellow": 2,
+   "blue": 4,
+   "white": 2,
+   "red": 1
+  },
+  "3004": {
+   "blue": 4,
+   "yellow": 8,
+   "red": 4,
+   "trans clear": 5
+  },
+  "3005": {
+   "yellow": 2,
+   "red": 6,
+   "blue": 4
+  },
+  "3008": {
+   "red": 2
+  },
+  "3009": {
+   "red": 2
+  },
+  "3010": {
+   "red": 5,
+   "blue": 4,
+   "yellow": 4
+  },
+  "3020": {
+   "red": 2
+  },
+  "3021": {
+   "red": 2
+  },
+  "3022": {
+   "red": 1
+  },
+  "3034": {
+   "red": 2
+  },
+  "3137c05": {
+   "black": 2
+  },
+  "3299": {
+   "red": 1
+  },
+  "3300": {
+   "red": 2
+  },
+  "3853": {
+   "white": 3
+  },
+  "3854": {
+   "white": 6
+  }
+ }
+}

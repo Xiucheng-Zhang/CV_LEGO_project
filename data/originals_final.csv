@@ -1,0 +1,141 @@
+decision,n_orig,n_kinds_orig,file,set,name,theme,kind,verdict,n_set,n_main,n_people,n_loose,share,n_kinds_main,limit_half,limit_quarter,limit_eighth,groups
+cut,100,46,3442-1,3442-1,LEGOLAND California Truck,Town,truck,keep,110,100,10,0,1.0,46,50,25,13,1
+cut,101,47,6695-1,6695-1,Shell Tanker,Town > Classic Town,truck,keep,111,101,10,0,1.0,47,51,26,13,3
+cut,102,46,6670-1,6670-1,Rescue Rig,Town > Classic Town,truck,keep,116,102,10,4,0.962,46,51,26,13,3
+cut,103,55,7630-1,7630-1,Front-End Loader,City > Construction,truck,main,113,103,10,0,1.0,55,52,26,13,1
+whole,103,45,4883-1_Advanced-Build-Forklift,4883-1,Gear Grinders,Creator > Designer Sets,truck,keep,103,102,0,1,0.99,44,52,26,13,1
+cut,104,56,3179-1,3179-1,Repair Truck,City > Traffic,truck,main,128,104,11,13,0.889,56,52,26,13,6
+cut,105,43,3404-1,3404-1,Team Bus (Black),Sports > Soccer,truck,main,166,105,60,1,0.991,43,53,27,14,2
+cut,106,50,4541-1,4541-1,Rail and Road Service Truck,Train > 9V,truck,keep,138,106,20,12,0.898,50,53,27,14,2
+whole,118,52,4096-1_Truck-and-Trailer,4096-1,Micro Wheels,Creator > Designer Sets,truck,keep,118,118,0,0,1.0,52,59,30,15,2
+cut,119,62,6594-1,6594-1,Gas Transit,Town > Classic Town,truck,keep,135,125,10,0,1.0,65,60,30,15,2
+cut,121,54,1952-1,1952-1,Dairy Tanker,Town > Classic Town,truck,keep,133,121,10,2,0.984,54,61,31,16,1
+whole,133,51,107-2,107-2,Canada Post Mail Truck,Town > Classic Town,truck,keep,143,133,10,0,1.0,51,67,34,17,1
+cut,143,69,60017-1,60017-1,Flatbed Truck,City > Traffic,truck,main,222,192,20,10,0.95,91,72,36,18,2
+cut,149,58,7639-1,7639-1,Camper,City > Traffic,truck,main,174,149,20,5,0.968,58,75,38,19,1
+cut,151,65,4431-1,4431-1,Ambulance,City > Hospital,truck,main,212,151,26,35,0.812,65,76,38,19,1
+cut,166,69,7631-1,7631-1,Dump Truck,City > Construction,truck,main,192,166,11,15,0.917,69,83,42,21,1
+cut,174,73,7746-1,7746-1,Single-Drum Roller,City > Construction,truck,main,219,174,21,24,0.879,73,87,44,22,2
+cut,182,76,60059-1,60059-1,Logging Truck,City,truck,main,238,182,21,35,0.839,76,91,46,23,3
+cut,182,74,4434-1,4434-1,Tipper Truck,City > Construction,truck,main,210,182,20,8,0.958,74,91,46,23,1
+cut,185,75,7991-1,7991-1,Recycle Truck,City > Traffic,truck,main,216,191,10,15,0.927,79,93,47,24,3
+whole,188,64,4939-1_Truck,4939-1,Cool Cars,Creator > Creator 3-in-1,truck,keep,188,188,0,0,1.0,64,94,47,24,2
+whole,189,86,4432-1,4432-1,Garbage Truck,City > Traffic,truck,main,189,189,0,0,1.0,86,95,48,24,2
+whole,190,61,722-1_Semi-Truck,722-1,Universal Building Set,Universal Building Set,truck,keep,190,189,0,1,0.995,60,95,48,24,1
+cut,200,87,3180-1,3180-1,Tank Truck,City > Traffic,truck,main,270,200,10,60,0.769,88,100,50,25,5
+whole,202,68,4883-1_Advanced-Build-Truck-and-Trailer,4883-1,Gear Grinders,Creator > Designer Sets,truck,keep,202,202,0,0,1.0,68,101,51,26,3
+cut,208,85,60018-1,60018-1,Cement Mixer,City > Construction,truck,main,234,208,21,5,0.977,85,104,52,26,19
+whole,288,80,733-1_Semi-Truck,733-1,Universal Building Set,Universal Building Set,truck,keep,288,288,0,0,1.0,80,144,72,36,1
+cut,299,88,744-1_Mobile-Crane,744-1,Universal Building Set,Universal Building Set,truck,main,303,299,0,4,0.987,88,150,75,38,5
+cut,102,42,6369-1,6369-1,Garage,Town > Classic Town,building,keep,143,102,10,31,0.767,42,51,26,13,3
+cut,107,36,40181-1,40181-1,Bricktober Pizza Place,Promotional > Bricktober,building,main,139,107,0,32,0.77,36,54,27,14,1
+whole,107,30,544-1_House,544-1,Basic Set,Universal Building Set,building,keep,107,107,0,0,1.0,30,54,27,14,1
+cut,112,38,6355-1,6355-1,Derby Trotter,Town > Classic Town,building,main,144,113,10,21,0.843,39,56,28,14,1
+whole,123,35,40290-1_Castle,40290-1,60 Years of the LEGO Brick,Promotional,building,keep,123,123,0,0,1.0,35,62,31,16,1
+whole,127,54,1854-1,1854-1,House with Roof-Windows ( Velux ),Town > Classic Town,building,keep,147,127,20,0,1.0,54,64,32,16,2
+cut,134,49,40144-1,40144-1,Bricktober Toys R Us Store,Promotional > Bricktober,building,main,164,134,0,30,0.817,49,67,34,17,1
+cut,135,40,40180-1,40180-1,Bricktober Theater,Promotional > Bricktober,building,main,164,135,0,29,0.823,40,68,34,17,1
+cut,145,33,346-2,346-2,House with Car,Legoland > Building,building,main,165,145,0,20,0.879,33,73,37,19,5
+whole,145,49,6365-1,6365-1,Summer Cottage,Town > Classic Town,building,keep,155,140,10,5,0.966,44,73,37,19,16
+cut,146,63,1484-1,1484-1,Weetabix Town House,Town > Classic Town,building,main,207,146,22,39,0.789,63,73,37,19,10
+cut,150,39,40183-1,40183-1,Bricktober Town Hall,Promotional > Bricktober,building,main,186,150,0,36,0.806,40,75,38,19,1
+cut,153,55,40182-1,40182-1,Bricktober Fire Station,Promotional > Bricktober,building,main,175,153,0,22,0.874,55,77,39,20,3
+cut,168,54,40142-1,40142-1,Bricktober Train Station,Promotional > Bricktober,building,main,180,168,0,12,0.933,54,84,42,21,3
+cut,169,58,10037-1,10037-1,Breezeway Cafe,Town,building,main,221,167,51,3,0.982,56,85,43,22,32
+cut,177,48,40141-1,40141-1,Bricktober Hotel,Promotional > Bricktober,building,main,203,177,0,26,0.872,48,89,45,23,1
+cut,181,62,733-1_Laboratory,733-1,Universal Building Set,Universal Building Set,building,keep,212,181,0,31,0.854,62,91,46,23,4
+whole,182,68,31048-1_Small-Cabin,31048-1,Lakeside Lodge,Creator > Creator 3-in-1,building,keep,190,177,8,5,0.973,64,91,46,23,6
+whole,196,49,4886-1_Quick-Build,4886-1,Building Bonanza,Creator > Designer Sets,building,keep,196,195,0,1,0.995,48,98,49,25,3
+cut,206,58,40143-1,40143-1,Bricktober Bakery,Promotional > Bricktober,building,main,234,206,0,28,0.88,58,103,52,26,1
+whole,212,48,376-2,376-2,Town House with Garden,Town > Classic Town,building,keep,232,203,20,9,0.958,46,106,53,27,8
+cut,218,74,6067-1,6067-1,Guarded Inn,Castle > Lion Knights,building,main,271,218,44,9,0.96,74,109,55,28,4
+whole,218,67,6372-1,6372-1,Town House,Town > Classic Town,building,keep,239,213,21,5,0.977,65,109,55,28,22
+whole,270,78,5766-1_Bridge-House,5766-1,Log Cabin,Creator > Creator 3-in-1,building,keep,281,269,11,1,0.996,78,135,68,34,8
+cut,278,75,5766-1,5766-1,Log Cabin,Creator > Creator 3-in-1,building,keep,360,348,11,1,0.997,93,139,70,35,14
+cut,310,90,31025-1_Small-Lodge,31025-1,Mountain Hut,Creator > Creator 3-in-1,building,keep,362,310,8,44,0.876,90,155,78,39,6
+cut,325,89,31048-1,31048-1,Lakeside Lodge,Creator > Creator 3-in-1,building,keep,369,356,8,5,0.986,99,163,82,41,15
+cut,335,95,31025-1_Mountaintop-Lockout,31025-1,Mountain Hut,Creator > Creator 3-in-1,building,keep,370,343,8,19,0.948,97,168,84,42,5
+whole,353,65,4886-1_Experienced-Build,4886-1,Building Bonanza,Creator > Designer Sets,building,keep,353,351,0,2,0.994,63,177,89,45,3
+whole,208,57,10183-1_Pig%27s-nose-train,10183-1,Hobby Train,Factory,train,keep,208,208,0,0,1.0,57,104,52,26,1
+cut,209,68,40138-1,40138-1,Christmas Train,Seasonal > Christmas,train,keep,227,209,0,18,0.921,68,105,53,27,8
+whole,334,69,10183-1_Tram-2,10183-1,Hobby Train,Factory,train,keep,334,332,0,2,0.994,68,167,84,42,1
+cut,109,45,6897-1,6897-1,Rebel Hunter,Space > Space Police II,spaceship,keep,158,109,25,24,0.82,45,55,28,14,6
+whole,113,53,6886-1,6886-1,Galactic Peace Keeper,Space > Space Police I,spaceship,keep,137,113,24,0,1.0,53,57,29,15,2
+cut,114,53,6893-1,6893-1,Orion II Hyperspace,Space > Futuron,spaceship,main,178,114,25,39,0.745,53,57,29,15,1
+cut,129,62,7141-1,7141-1,Naboo Fighter,Star Wars,spaceship,main,185,129,11,45,0.741,62,65,33,17,4
+cut,140,56,924-1,924-1,Space Cruiser,Space > Classic Space,spaceship,main,185,140,24,21,0.87,56,70,35,18,4
+cut,152,67,6894-1,6894-1,Invader,Space > Blacktron I,spaceship,keep,169,152,12,5,0.968,67,76,38,19,1
+cut,173,62,6939-1,6939-1,Saucer Centurion,Space > Spyrius,spaceship,keep,232,173,22,37,0.824,62,87,44,22,4
+cut,184,74,7130-1,7130-1,Snowspeeder,Star Wars,spaceship,main,234,184,33,17,0.915,74,92,46,23,3
+cut,214,86,6781-1,6781-1,SP-Striker,Space > Space Police I,spaceship,keep,242,214,24,4,0.982,86,107,54,27,6
+cut,232,84,6981-1,6981-1,Aerial Intruder,Space > Blacktron II,spaceship,main,278,232,25,21,0.917,84,116,58,29,8
+whole,233,81,6929-1,6929-1,Star Fleet Voyager,Space > Classic Space,spaceship,keep,244,232,11,1,0.996,80,117,59,30,5
+cut,361,122,5984-1,5984-1,Lunar Limo,Space > Space Police III,spaceship,keep,372,361,0,11,0.97,122,181,91,46,5
+whole,105,37,41605-1,41605-1,Thanos,Brickheadz,figure,keep,105,105,0,0,1.0,37,53,27,14,1
+whole,109,51,41624-1,41624-1,Mickey Mouse,Brickheadz,figure,keep,109,108,0,1,0.991,50,55,28,14,4
+whole,114,48,40273-1,40273-1,Turkey,Brickheadz,figure,keep,114,113,0,1,0.991,48,57,29,15,3
+whole,122,47,41598-1,41598-1,The Flash,Brickheadz,figure,keep,122,122,0,0,1.0,47,61,31,16,1
+whole,127,50,41616-1,41616-1,Hermione Granger,Brickheadz,figure,keep,127,127,0,0,1.0,50,64,32,16,2
+whole,134,71,40436-1,40436-1,Lucky Cat,Brickheadz,figure,keep,134,131,0,3,0.978,70,67,34,17,3
+whole,136,51,41607-1,41607-1,Gamora,Brickheadz,figure,keep,136,136,0,0,1.0,51,68,34,17,1
+whole,139,61,41637-1,41637-1,Sweet Mayhem,Brickheadz,figure,keep,139,139,0,0,1.0,61,70,35,18,2
+whole,147,60,40349-1,40349-1,Puppy,Brickheadz,figure,keep,147,147,0,0,1.0,60,74,37,19,13
+whole,149,52,41609-1,41609-1,Chewbacca,Brickheadz,figure,keep,149,148,0,1,0.993,51,75,38,19,1
+whole,153,44,40367-1,40367-1,Lady Liberty,Brickheadz,figure,keep,153,153,0,0,1.0,44,77,39,20,3
+whole,192,57,40380-1,40380-1,Sheep,Brickheadz,figure,keep,192,180,0,12,0.938,53,96,48,24,2
+whole,109,53,31072-1,31072-1,Extreme Engines,Creator > Creator 3-in-1,car,keep,109,109,0,0,1.0,53,55,28,14,1
+whole,110,39,733-1_Formula-1-Racer,733-1,Universal Building Set,Universal Building Set,car,keep,110,110,0,0,1.0,39,55,28,14,7
+whole,124,46,4883-1_Advanced-Build-4WD,4883-1,Gear Grinders,Creator > Designer Sets,car,keep,124,124,0,0,1.0,46,62,31,16,1
+whole,130,62,5763-1,5763-1,Dune Hopper,Creator > Creator 3-in-1,car,keep,130,130,0,0,1.0,62,65,33,17,1
+whole,130,58,6743-1_SpeedCar,6743-1,Street Speeder,Creator > Creator 3-in-1,car,keep,130,130,0,0,1.0,58,65,33,17,1
+whole,131,48,4939-1_Formula-1,4939-1,Cool Cars,Creator > Creator 3-in-1,car,keep,131,131,0,0,1.0,48,66,33,17,1
+whole,165,69,6743-1,6743-1,Street Speeder,Creator > Creator 3-in-1,car,keep,165,165,0,0,1.0,69,83,42,21,1
+whole,180,69,40448-1,40448-1,Vintage Car,LEGO Ideas and CUUSOO,car,keep,200,180,20,0,1.0,69,90,45,23,1
+whole,194,45,392-1,392-1,Formula 1,Hobby Sets,car,keep,194,174,0,20,0.897,44,97,49,25,2
+whole,197,41,390-2,390-2,1913 Cadillac,Hobby Sets,car,keep,197,197,0,0,1.0,41,99,50,25,7
+whole,207,67,4939-1,4939-1,Cool Cars,Creator > Creator 3-in-1,car,keep,207,207,0,0,1.0,67,104,52,26,1
+whole,279,50,395-1,395-1,1909 Rolls-Royce,Hobby Sets,car,keep,279,278,0,1,0.996,50,140,70,35,8
+whole,115,52,5866-1_Plane,5866-1,Rotor Rescue,Creator > Creator 3-in-1,plane,keep,115,114,0,1,0.991,52,58,29,15,1
+whole,127,63,6912-1,6912-1,Super Soarer,Creator > Creator 3-in-1,plane,keep,127,127,0,0,1.0,63,64,32,16,3
+whole,131,53,31049-1_Single-Engine-Airplane,31049-1,Twin Spin Helicopter,Creator > Creator 3-in-1,plane,keep,131,129,0,2,0.985,51,66,33,17,1
+whole,144,52,31045-1_Aircraft,31045-1,Ocean Explorer,Creator > Creator 3-in-1,plane,keep,144,144,0,0,1.0,52,72,36,18,1
+whole,180,79,6745-1_Harrier-Jet,6745-1,Propellor Power,Creator > Creator 3-in-1,plane,keep,180,180,0,0,1.0,79,90,45,23,2
+cut,190,62,5935-1,5935-1,Island Hopper,Adventurers > Dino Island,plane,keep,203,190,10,3,0.984,62,95,48,24,7
+whole,237,97,6745-1,6745-1,Propellor Power,Creator > Creator 3-in-1,plane,keep,237,233,0,4,0.983,97,119,60,30,4
+whole,305,124,4953-1,4953-1,Fast Flyers,Creator > Creator 3-in-1,plane,keep,305,305,0,0,1.0,124,153,77,39,1
+whole,100,40,20009-1,20009-1,AT-TE Walker - Mini,Star Wars,space vehicle,keep,100,100,0,0,1.0,40,50,25,13,3
+whole,111,48,6770-1,6770-1,Lunar Transporter Patroller,Space > Futuron,space vehicle,keep,123,111,12,0,1.0,48,56,28,14,5
+cut,140,66,6895-1,6895-1,Spy-Trak 1,Space > Space Police I,space vehicle,keep,164,140,24,0,1.0,66,70,35,18,4
+cut,143,65,5982-1,5982-1,Smash 'n' Grab,Space > Space Police III,space vehicle,main,176,143,0,33,0.812,65,72,36,18,3
+cut,144,66,6861-2,6861-2,Super Model Building Instruction,Space > Blacktron II,space vehicle,main,195,144,37,14,0.911,66,72,36,18,4
+whole,163,64,6927-1,6927-1,All-Terrain Vehicle,Space > Classic Space,space vehicle,keep,186,163,23,0,1.0,64,82,41,21,3
+cut,169,85,1787-1,1787-1,Crater Cruiser,Space > Unitron,space vehicle,keep,195,169,24,2,0.988,85,85,43,22,3
+whole,198,87,6933-1,6933-1,Spectral Starguider,Space > Blacktron II,space vehicle,keep,224,197,26,1,0.995,87,99,50,25,5
+cut,234,78,6957-1,6957-1,Solar Snooper,Space > Space Police II,space vehicle,keep,271,234,37,0,1.0,78,117,59,30,2
+whole,114,68,31092-1,31092-1,Helicopter Adventure,Creator > Creator 3-in-1,helicopter,keep,114,113,0,1,0.991,67,57,29,15,1
+whole,115,44,722-1_Helicopter,722-1,Universal Building Set,Universal Building Set,helicopter,keep,115,115,0,0,1.0,44,58,29,15,3
+whole,116,60,6912-1_Helicoptor,6912-1,Super Soarer,Creator > Creator 3-in-1,helicopter,keep,116,116,0,0,1.0,60,58,29,15,3
+whole,140,70,4953-1_Helicopter,4953-1,Fast Flyers,Creator > Creator 3-in-1,helicopter,keep,140,140,0,0,1.0,70,70,35,18,1
+whole,149,66,5866-1,5866-1,Rotor Rescue,Creator > Creator 3-in-1,helicopter,keep,149,148,0,1,0.993,66,75,38,19,2
+whole,175,77,6745-1_Helicopter,6745-1,Propellor Power,Creator > Creator 3-in-1,helicopter,keep,175,175,0,0,1.0,77,88,44,22,3
+whole,204,76,733-1_Rescue-Helicopter,733-1,Universal Building Set,Universal Building Set,helicopter,keep,204,203,0,1,0.995,75,102,51,26,5
+whole,208,59,21004-1,21004-1,Solomon R. Guggenheim Museum,Architecture,landmark,keep,208,208,0,0,1.0,59,104,52,26,3
+whole,240,47,21007-1,21007-1,Rockefeller Center,Architecture,landmark,keep,240,240,0,0,1.0,47,120,60,30,1
+whole,270,55,21012-1,21012-1,Sydney Opera House,Architecture,landmark,keep,270,270,0,0,1.0,55,135,68,34,1
+whole,273,35,21022-1,21022-1,Lincoln Memorial,Architecture,landmark,keep,273,273,0,0,1.0,35,137,69,35,2
+whole,325,50,21016-1,21016-1,Sungnyemun,Architecture,landmark,keep,325,325,0,0,1.0,50,163,82,41,3
+whole,341,57,21031-1,21031-1,Burj Khalifa,Architecture,landmark,keep,341,340,0,1,0.997,56,171,86,43,2
+whole,346,34,21013-1,21013-1,Big Ben,Architecture,landmark,keep,346,286,0,60,0.827,27,173,87,44,1
+whole,362,39,21011-1,21011-1,Brandenburg Gate,Architecture,landmark,keep,362,361,0,1,0.997,39,181,91,46,3
+whole,363,40,21015-1,21015-1,The Leaning Tower of Pisa,Architecture,landmark,keep,363,363,0,0,1.0,40,182,91,46,2
+whole,109,32,544-1_Ship,544-1,Basic Set,Universal Building Set,boat,keep,109,109,0,0,1.0,32,55,28,14,2
+whole,118,52,5866-1_Speed-Boat,5866-1,Rotor Rescue,Creator > Creator 3-in-1,boat,keep,118,118,0,0,1.0,52,59,30,15,2
+whole,123,49,40290-1_Black-Seas-Barracuda,40290-1,60 Years of the LEGO Brick,Promotional,boat,keep,123,111,0,12,0.902,49,62,31,16,1
+whole,134,53,4888-1_Experienced-Build---G,4888-1,Ocean Odyssey,Creator > Designer Sets,boat,keep,134,134,0,0,1.0,53,67,34,17,3
+whole,208,99,4953-1_Overcraft,4953-1,Fast Flyers,Creator > Creator 3-in-1,boat,keep,208,208,0,0,1.0,99,104,52,26,1
+whole,395,146,5521-1,5521-1,Sea Jet,Model Team,boat,keep,395,395,0,0,1.0,146,198,99,50,3
+whole,115,54,40386-1,40386-1,Batman,Brick Sketches,portrait,keep,115,115,0,0,1.0,54,58,29,15,1
+whole,118,52,40456-1,40456-1,Mickey Mouse,Brick Sketches,portrait,keep,118,118,0,0,1.0,52,59,30,15,1
+whole,153,56,40391-1,40391-1,First Order Stormtrooper,Brick Sketches,portrait,keep,153,153,0,0,1.0,56,77,39,20,1
+whole,170,71,40428-1,40428-1,The Joker,Brick Sketches,portrait,keep,170,170,0,0,1.0,71,85,43,22,1
+whole,172,69,40431-1,40431-1,BB-8,Brick Sketches,portrait,keep,172,172,0,0,1.0,69,86,43,22,1

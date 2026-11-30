@@ -1,0 +1,109 @@
+{
+ "set_number": "40290-1",
+ "name": "60 Years of the LEGO Brick",
+ "kind": "building",
+ "n": 123,
+ "stickers_removed": 0,
+ "parts_cut_as_separate": 0,
+ "set": {
+  "2335": {
+   "red": 1
+  },
+  "2420": {
+   "yellow": 4
+  },
+  "2429": {
+   "yellow": 4
+  },
+  "2430": {
+   "yellow": 4
+  },
+  "2540": {
+   "green": 1
+  },
+  "3004": {
+   "yellow": 6
+  },
+  "3005": {
+   "yellow": 12
+  },
+  "3020": {
+   "green": 4
+  },
+  "3021": {
+   "yellow": 5
+  },
+  "3023b": {
+   "yellow": 6
+  },
+  "3024": {
+   "yellow": 5
+  },
+  "3030": {
+   "black": 1
+  },
+  "3031": {
+   "green": 2
+  },
+  "3033": {
+   "black": 1
+  },
+  "3034": {
+   "tan": 2
+  },
+  "3062b": {
+   "yellow": 4
+  },
+  "3070b": {
+   "black": 4,
+   "yellow": 2
+  },
+  "32028": {
+   "yellow": 2
+  },
+  "3245a": {
+   "yellow": 4
+  },
+  "34103": {
+   "black": 1
+  },
+  "3623": {
+   "yellow": 1
+  },
+  "3665a": {
+   "yellow": 6
+  },
+  "3710": {
+   "yellow": 1
+  },
+  "3794b": {
+   "black": 4,
+   "yellow": 3
+  },
+  "4070": {
+   "yellow": 10,
+   "red": 2
+  },
+  "4162": {
+   "black": 4
+  },
+  "48336": {
+   "red": 2
+  },
+  "4865a": {
+   "yellow": 1
+  },
+  "54200": {
+   "yellow": 6
+  },
+  "60475b": {
+   "yellow": 2
+  },
+  "6141": {
+   "yellow": 2
+  },
+  "87079": {
+   "reddish brown": 4
+  }
+ }
+}

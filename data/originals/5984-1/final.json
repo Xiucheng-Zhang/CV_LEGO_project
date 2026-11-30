@@ -1,0 +1,328 @@
+{
+ "set_number": "5984-1",
+ "name": "Lunar Limo",
+ "kind": "spaceship",
+ "n": 361,
+ "stickers_removed": 0,
+ "parts_cut_as_separate": 0,
+ "set": {
+  "10247": {
+   "light grey": 4
+  },
+  "2357": {
+   "red": 2
+  },
+  "2412b": {
+   "chrome gold": 9
+  },
+  "2420": {
+   "black": 2
+  },
+  "2431": {
+   "yellow": 1,
+   "black": 2
+  },
+  "2458": {
+   "light grey": 4
+  },
+  "2540": {
+   "light grey": 2
+  },
+  "2569": {
+   "black": 1
+  },
+  "2654a": {
+   "red": 4
+  },
+  "3001": {
+   "red": 2
+  },
+  "3004": {
+   "dark grey": 2
+  },
+  "3008": {
+   "black": 4
+  },
+  "3010": {
+   "light grey": 1
+  },
+  "3020": {
+   "white": 1,
+   "light grey": 1,
+   "yellow": 1,
+   "black": 8
+  },
+  "3021": {
+   "dark blue violet": 3
+  },
+  "3022": {
+   "white": 1,
+   "black": 3,
+   "light grey": 2
+  },
+  "3023b": {
+   "white": 6,
+   "black": 8,
+   "light grey": 1
+  },
+  "3033": {
+   "black": 2
+  },
+  "3036": {
+   "black": 1
+  },
+  "30360": {
+   "black": 2
+  },
+  "30382": {
+   "black": 2
+  },
+  "3040b": {
+   "red": 4,
+   "black": 6
+  },
+  "30413": {
+   "trans yellow": 4
+  },
+  "30414": {
+   "red": 4
+  },
+  "3048b": {
+   "red": 1,
+   "black": 2
+  },
+  "3068b": {
+   "black": 2
+  },
+  "32002": {
+   "dark grey": 4
+  },
+  "32018": {
+   "light grey": 2
+  },
+  "32064a": {
+   "yellow": 2
+  },
+  "32123a": {
+   "yellow": 4
+  },
+  "3460": {
+   "black": 2
+  },
+  "3622": {
+   "black": 2
+  },
+  "3660b": {
+   "light grey": 4
+  },
+  "3666": {
+   "black": 3
+  },
+  "3673": {
+   "black": 8
+  },
+  "3678b": {
+   "red": 1
+  },
+  "3700": {
+   "red": 2
+  },
+  "3701": {
+   "black": 2
+  },
+  "3702": {
+   "light grey": 2
+  },
+  "3707": {
+   "black": 2
+  },
+  "3710": {
+   "light grey": 3,
+   "red": 4,
+   "black": 4,
+   "white": 1
+  },
+  "3749": {
+   "blue": 2
+  },
+  "3794b": {
+   "chrome gold": 1,
+   "black": 1
+  },
+  "3795": {
+   "light grey": 4
+  },
+  "3832": {
+   "light grey": 2
+  },
+  "3937": {
+   "light grey": 6,
+   "black": 1
+  },
+  "3938": {
+   "light grey": 2,
+   "black": 1
+  },
+  "3941": {
+   "black": 8
+  },
+  "3942c": {
+   "dark blue violet": 2
+  },
+  "4032a": {
+   "dark grey": 2,
+   "black": 1
+  },
+  "4081b": {
+   "black": 2
+  },
+  "4150": {
+   "light grey": 2
+  },
+  "4162": {
+   "black": 2
+  },
+  "41769": {
+   "black": 1
+  },
+  "41770": {
+   "black": 1
+  },
+  "42023": {
+   "black": 2
+  },
+  "43719": {
+   "dark grey": 2
+  },
+  "43722": {
+   "black": 1
+  },
+  "43723": {
+   "black": 1
+  },
+  "44126": {
+   "black": 2
+  },
+  "44728": {
+   "black": 2,
+   "light grey": 2
+  },
+  "4477": {
+   "black": 8,
+   "dark blue violet": 8
+  },
+  "45677": {
+   "black": 1
+  },
+  "4589": {
+   "trans red": 4,
+   "chrome gold": 3,
+   "trans neon green": 2
+  },
+  "4733": {
+   "black": 1
+  },
+  "47457": {
+   "chrome gold": 1
+  },
+  "48336": {
+   "black": 2
+  },
+  "4865a": {
+   "black": 2
+  },
+  "50943": {
+   "chrome gold": 1
+  },
+  "52031": {
+   "black": 2
+  },
+  "52107": {
+   "black": 1
+  },
+  "54200": {
+   "dark blue violet": 6,
+   "black": 4
+  },
+  "55981": {
+   "light grey": 2
+  },
+  "57028p01": {
+   "light grey": 1
+  },
+  "60470a": {
+   "black": 4
+  },
+  "60478": {
+   "light grey": 2
+  },
+  "6091": {
+   "red": 2,
+   "black": 2
+  },
+  "6111": {
+   "dark grey": 2
+  },
+  "6112": {
+   "black": 2
+  },
+  "6134": {
+   "black": 4
+  },
+  "61409b": {
+   "black": 2
+  },
+  "6141": {
+   "chrome gold": 25,
+   "trans clear": 4
+  },
+  "61678": {
+   "black": 8
+  },
+  "6180": {
+   "black": 1
+  },
+  "62360": {
+   "trans yellow": 1
+  },
+  "62361": {
+   "black": 6
+  },
+  "6239": {
+   "black": 6
+  },
+  "6269": {
+   "chrome gold": 8
+  },
+  "64727": {
+   "light grey": 2
+  },
+  "6636": {
+   "black": 3
+  },
+  "73587p01": {
+   "light grey": 2
+  },
+  "76100c01": {
+   "black": 1
+  },
+  "85970": {
+   "black": 4
+  },
+  "87079": {
+   "black": 2
+  },
+  "87087": {
+   "black": 4
+  },
+  "88072": {
+   "black": 1
+  },
+  "99784": {
+   "light grey": 2
+  },
+  "u8200": {
+   "black": 2
+  }
+ }
+}

@@ -1,0 +1,133 @@
+{
+ "set_number": "4883-1",
+ "name": "Gear Grinders",
+ "kind": "truck",
+ "n": 103,
+ "stickers_removed": 0,
+ "parts_cut_as_separate": 0,
+ "set": {
+  "2357": {
+   "black": 4
+  },
+  "2412b": {
+   "metallic silver": 5
+  },
+  "2420": {
+   "red": 2
+  },
+  "2431": {
+   "light bluish grey": 1,
+   "red": 1
+  },
+  "2436a": {
+   "red": 4
+  },
+  "2444": {
+   "light bluish grey": 1
+  },
+  "2445": {
+   "black": 1
+  },
+  "2555": {
+   "light bluish grey": 2
+  },
+  "3003": {
+   "red": 2
+  },
+  "3010": {
+   "red": 7
+  },
+  "3020": {
+   "red": 2
+  },
+  "3022": {
+   "black": 1,
+   "red": 1
+  },
+  "3023b": {
+   "light bluish grey": 6,
+   "trans clear": 1
+  },
+  "3024": {
+   "red": 5
+  },
+  "3029": {
+   "black": 1
+  },
+  "3032": {
+   "red": 1
+  },
+  "3035": {
+   "black": 1
+  },
+  "30374": {
+   "black": 1
+  },
+  "30383": {
+   "black": 4
+  },
+  "30391": {
+   "rubber black": 4
+  },
+  "3065": {
+   "trans brown": 2
+  },
+  "3069b": {
+   "tan": 3
+  },
+  "3460": {
+   "red": 4
+  },
+  "3623": {
+   "red": 2
+  },
+  "3660b": {
+   "red": 5
+  },
+  "3710": {
+   "red": 2
+  },
+  "3795": {
+   "light bluish grey": 1,
+   "black": 1
+  },
+  "3894": {
+   "dark bluish grey": 2
+  },
+  "4162": {
+   "red": 1
+  },
+  "41855": {
+   "red": 1
+  },
+  "43723": {
+   "red": 1
+  },
+  "44302a": {
+   "tan": 4
+  },
+  "51377": {
+   "metallic silver": 4
+  },
+  "54200": {
+   "red": 2
+  },
+  "6141": {
+   "metallic silver": 2,
+   "trans neon orange": 1,
+   "trans clear": 2
+  },
+  "6215": {
+   "red": 1
+  },
+  "6232": {
+   "dark bluish grey": 1
+  },
+  "6249": {
+   "dark bluish grey": 2
+  },
+  "u8200": {
+   "red": 1
+  }
+ }
+}

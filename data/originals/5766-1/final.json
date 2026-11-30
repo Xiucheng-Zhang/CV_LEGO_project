@@ -1,0 +1,201 @@
+{
+ "set_number": "5766-1",
+ "name": "Log Cabin",
+ "kind": "building",
+ "n": 278,
+ "stickers_removed": 0,
+ "parts_cut_as_separate": 71,
+ "set": {
+  "2357": {
+   "reddish brown": 5
+  },
+  "2420": {
+   "tan": 1,
+   "reddish brown": 2
+  },
+  "2431": {
+   "light bluish grey": 2
+  },
+  "2542": {
+   "reddish brown": 1
+  },
+  "2780": {
+   "black": 1
+  },
+  "3001": {
+   "tan": 3
+  },
+  "3003": {
+   "tan": 13
+  },
+  "3004": {
+   "light bluish grey": 3,
+   "reddish brown": 12,
+   "tan": 2
+  },
+  "3005": {
+   "light bluish grey": 2,
+   "reddish brown": 12
+  },
+  "3009": {
+   "light bluish grey": 2,
+   "reddish brown": 7
+  },
+  "3010": {
+   "light bluish grey": 4,
+   "reddish brown": 15
+  },
+  "30136": {
+   "dark bluish grey": 2
+  },
+  "3020": {
+   "green": 2
+  },
+  "3023b": {
+   "light bluish grey": 5,
+   "reddish brown": 2
+  },
+  "3024": {
+   "tan": 7
+  },
+  "3027": {
+   "blue": 1
+  },
+  "3037": {
+   "dark red": 12
+  },
+  "3039": {
+   "dark red": 10
+  },
+  "3040b": {
+   "light bluish grey": 4
+  },
+  "3062b": {
+   "black": 4,
+   "trans neon orange": 2
+  },
+  "3068b": {
+   "tan": 1
+  },
+  "3069b": {
+   "light bluish grey": 1,
+   "tan": 5
+  },
+  "3070b": {
+   "tan": 9
+  },
+  "33057": {
+   "dark orange": 2
+  },
+  "3460": {
+   "light bluish grey": 2
+  },
+  "3622": {
+   "reddish brown": 14
+  },
+  "3623": {
+   "tan": 3,
+   "light bluish grey": 2
+  },
+  "3659": {
+   "light bluish grey": 1
+  },
+  "3710": {
+   "tan": 2
+  },
+  "3795": {
+   "reddish brown": 1,
+   "tan": 4,
+   "green": 1
+  },
+  "3830": {
+   "reddish brown": 2
+  },
+  "3831": {
+   "reddish brown": 2
+  },
+  "3832": {
+   "tan": 2
+  },
+  "4032a": {
+   "black": 1
+  },
+  "4081b": {
+   "white": 2
+  },
+  "4162": {
+   "light bluish grey": 1,
+   "tan": 3
+  },
+  "42446": {
+   "dark bluish grey": 1
+  },
+  "4445": {
+   "dark red": 14
+  },
+  "4477": {
+   "tan": 3
+  },
+  "4599b": {
+   "black": 2
+  },
+  "48336": {
+   "light bluish grey": 1
+  },
+  "4865a": {
+   "light bluish grey": 2
+  },
+  "53451": {
+   "white": 2
+  },
+  "54200": {
+   "light bluish grey": 3,
+   "dark bluish grey": 2
+  },
+  "59900": {
+   "green": 3
+  },
+  "60592": {
+   "tan": 1
+  },
+  "60594": {
+   "tan": 5
+  },
+  "60596": {
+   "tan": 1
+  },
+  "60608": {
+   "yellow": 10
+  },
+  "60623": {
+   "yellow": 1
+  },
+  "6141": {
+   "lime": 4,
+   "red": 3,
+   "black": 5,
+   "trans neon orange": 6
+  },
+  "6143": {
+   "reddish brown": 2
+  },
+  "6266": {
+   "black": 2
+  },
+  "63965a": {
+   "black": 1
+  },
+  "6541": {
+   "black": 1
+  },
+  "87087": {
+   "tan": 2
+  },
+  "91405": {
+   "bright green": 1
+  },
+  "92438": {
+   "bright green": 1
+  }
+ }
+}

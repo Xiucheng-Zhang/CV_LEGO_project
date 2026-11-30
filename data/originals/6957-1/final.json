@@ -1,0 +1,230 @@
+{
+ "set_number": "6957-1",
+ "name": "Solar Snooper",
+ "kind": "space vehicle",
+ "n": 234,
+ "stickers_removed": 0,
+ "parts_cut_as_separate": 0,
+ "set": {
+  "2357": {
+   "red": 4
+  },
+  "2412b": {
+   "light grey": 2,
+   "black": 6,
+   "red": 2
+  },
+  "2420": {
+   "black": 4
+  },
+  "2431": {
+   "black": 2
+  },
+  "2434": {
+   "light grey": 1
+  },
+  "2450": {
+   "black": 4
+  },
+  "2463": {
+   "trans green": 2
+  },
+  "2466": {
+   "trans green": 2
+  },
+  "2483p50": {
+   "trans green": 1
+  },
+  "2507": {
+   "trans green": 2
+  },
+  "2569": {
+   "red": 2
+  },
+  "2593": {
+   "black": 12
+  },
+  "3004": {
+   "light grey": 5,
+   "black": 2
+  },
+  "3005": {
+   "light grey": 6
+  },
+  "3006": {
+   "light grey": 2
+  },
+  "3008": {
+   "red": 2,
+   "black": 1
+  },
+  "3009": {
+   "red": 5
+  },
+  "3010": {
+   "red": 2
+  },
+  "3021": {
+   "light grey": 4
+  },
+  "3022": {
+   "black": 3
+  },
+  "3023b": {
+   "black": 8,
+   "light grey": 6
+  },
+  "3024": {
+   "black": 2
+  },
+  "3032": {
+   "black": 1
+  },
+  "3034": {
+   "light grey": 1,
+   "black": 1
+  },
+  "3035": {
+   "black": 1
+  },
+  "3039pc3": {
+   "light grey": 1
+  },
+  "3068bp69": {
+   "black": 1
+  },
+  "3069bp15": {
+   "black": 4
+  },
+  "3069bp25": {
+   "light grey": 3
+  },
+  "3298p69": {
+   "black": 4
+  },
+  "3455": {
+   "light grey": 1
+  },
+  "3460": {
+   "light grey": 1
+  },
+  "3475a": {
+   "black": 4
+  },
+  "3659": {
+   "light grey": 2
+  },
+  "3665a": {
+   "black": 4
+  },
+  "3710": {
+   "light grey": 1,
+   "black": 7
+  },
+  "3730": {
+   "black": 1
+  },
+  "3731": {
+   "black": 1
+  },
+  "3830": {
+   "black": 6
+  },
+  "3831": {
+   "black": 6
+  },
+  "3832": {
+   "black": 10
+  },
+  "3839b": {
+   "black": 3
+  },
+  "3900": {
+   "black": 2
+  },
+  "3933": {
+   "black": 1
+  },
+  "3934": {
+   "black": 1
+  },
+  "3937": {
+   "light grey": 2
+  },
+  "3938": {
+   "black": 2
+  },
+  "3956": {
+   "black": 1
+  },
+  "3957a": {
+   "red": 2
+  },
+  "3958": {
+   "black": 2
+  },
+  "4032a": {
+   "black": 10
+  },
+  "4070": {
+   "light grey": 4
+  },
+  "4081b": {
+   "black": 2
+  },
+  "4151a": {
+   "black": 1
+  },
+  "4215a": {
+   "trans green": 1
+  },
+  "4229": {
+   "black": 2
+  },
+  "4275b": {
+   "black": 4
+  },
+  "4286": {
+   "light grey": 4
+  },
+  "4315": {
+   "black": 2
+  },
+  "4477": {
+   "black": 2
+  },
+  "4531": {
+   "black": 4
+  },
+  "4591": {
+   "black": 1
+  },
+  "4595": {
+   "black": 2
+  },
+  "4625": {
+   "black": 1
+  },
+  "4730": {
+   "light grey": 12
+  },
+  "4859": {
+   "black": 2
+  },
+  "4864a": {
+   "black": 1
+  },
+  "6019": {
+   "black": 2
+  },
+  "6058": {
+   "light grey": 1
+  },
+  "6061b": {
+   "light grey": 3
+  },
+  "6087": {
+   "light grey": 2
+  }
+ }
+}

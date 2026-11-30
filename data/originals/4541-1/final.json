@@ -1,0 +1,156 @@
+{
+ "set_number": "4541-1",
+ "name": "Rail and Road Service Truck",
+ "kind": "truck",
+ "n": 106,
+ "stickers_removed": 0,
+ "parts_cut_as_separate": 0,
+ "set": {
+  "2348b": {
+   "trans medium blue": 1
+  },
+  "2349a": {
+   "black": 1
+  },
+  "2420": {
+   "black": 2
+  },
+  "2444": {
+   "yellow": 2
+  },
+  "2780": {
+   "black": 6
+  },
+  "2926": {
+   "black": 2
+  },
+  "2927": {
+   "black": 4
+  },
+  "3010": {
+   "black": 2,
+   "yellow": 3
+  },
+  "30194": {
+   "dark grey": 1
+  },
+  "3020": {
+   "red": 2,
+   "black": 1
+  },
+  "30228": {
+   "dark grey": 1
+  },
+  "3023b": {
+   "yellow": 2
+  },
+  "3029": {
+   "yellow": 1
+  },
+  "3032": {
+   "black": 1
+  },
+  "3068b": {
+   "white": 1
+  },
+  "3069bp50": {
+   "white": 1
+  },
+  "3069bp52": {
+   "white": 1
+  },
+  "32065": {
+   "yellow": 4
+  },
+  "3460": {
+   "black": 2
+  },
+  "3622": {
+   "yellow": 2
+  },
+  "3623": {
+   "black": 2
+  },
+  "3633": {
+   "black": 2
+  },
+  "3710": {
+   "black": 1
+  },
+  "3795": {
+   "red": 1
+  },
+  "3823": {
+   "trans medium blue": 1
+  },
+  "3829c01": {
+   "white": 1
+  },
+  "3832": {
+   "black": 2
+  },
+  "3937": {
+   "light grey": 4
+  },
+  "4022": {
+   "black": 1
+  },
+  "4084": {
+   "black": 4
+  },
+  "4085c": {
+   "black": 12
+  },
+  "4214": {
+   "black": 1
+  },
+  "4349": {
+   "red": 2
+  },
+  "4488": {
+   "light grey": 4
+  },
+  "4592": {
+   "yellow": 1
+  },
+  "4593": {
+   "black": 1
+  },
+  "4624": {
+   "yellow": 4
+  },
+  "4865a": {
+   "yellow": 4
+  },
+  "55295": {
+   "dark grey": 1
+  },
+  "55296": {
+   "dark grey": 1
+  },
+  "55297": {
+   "dark grey": 1
+  },
+  "55298": {
+   "dark grey": 1
+  },
+  "55299": {
+   "dark grey": 1
+  },
+  "55300": {
+   "dark grey": 1
+  },
+  "6016": {
+   "black": 1
+  },
+  "6134": {
+   "red": 4
+  },
+  "6541": {
+   "yellow": 2
+  },
+  "6583": {
+   "yellow": 2
+  }
+ }
+}

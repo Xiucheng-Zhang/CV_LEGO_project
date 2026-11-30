@@ -1,0 +1,263 @@
+{
+ "set_number": "6745-1",
+ "name": "Propellor Power",
+ "kind": "plane",
+ "n": 237,
+ "stickers_removed": 0,
+ "parts_cut_as_separate": 0,
+ "set": {
+  "2412b": {
+   "light bluish grey": 5
+  },
+  "2431": {
+   "black": 11
+  },
+  "2444": {
+   "light bluish grey": 2
+  },
+  "2445": {
+   "light bluish grey": 1,
+   "black": 2
+  },
+  "2508": {
+   "black": 1
+  },
+  "2780": {
+   "black": 2
+  },
+  "2877": {
+   "dark bluish grey": 2
+  },
+  "3001": {
+   "yellow": 2
+  },
+  "30033": {
+   "white": 1
+  },
+  "3004": {
+   "white": 1
+  },
+  "3005": {
+   "light bluish grey": 2,
+   "black": 1
+  },
+  "3010": {
+   "yellow": 2
+  },
+  "3020": {
+   "black": 7,
+   "white": 2
+  },
+  "3022": {
+   "black": 7,
+   "light bluish grey": 3,
+   "yellow": 3
+  },
+  "3023b": {
+   "black": 6,
+   "yellow": 2
+  },
+  "3024": {
+   "white": 5,
+   "trans yellow": 2
+  },
+  "3030": {
+   "black": 1
+  },
+  "3034": {
+   "yellow": 2
+  },
+  "3035": {
+   "yellow": 2
+  },
+  "30367a": {
+   "red": 1
+  },
+  "3037": {
+   "yellow": 4
+  },
+  "3039": {
+   "yellow": 2,
+   "white": 2
+  },
+  "3040b": {
+   "yellow": 4,
+   "black": 4
+  },
+  "30602": {
+   "trans brown": 2
+  },
+  "3062b": {
+   "dark bluish grey": 2
+  },
+  "3065": {
+   "trans brown": 1
+  },
+  "3068b": {
+   "white": 1
+  },
+  "3069b": {
+   "white": 2
+  },
+  "3070b": {
+   "black": 2
+  },
+  "3176": {
+   "yellow": 1
+  },
+  "32000": {
+   "light bluish grey": 2
+  },
+  "32013": {
+   "light bluish grey": 4
+  },
+  "32062": {
+   "red": 2
+  },
+  "32123a": {
+   "light bluish grey": 1
+  },
+  "32125": {
+   "light bluish grey": 1
+  },
+  "3298": {
+   "yellow": 6
+  },
+  "3622": {
+   "black": 1
+  },
+  "3623": {
+   "light bluish grey": 2,
+   "black": 5,
+   "yellow": 1
+  },
+  "3660b": {
+   "light bluish grey": 2,
+   "white": 4
+  },
+  "3665a": {
+   "white": 2,
+   "yellow": 1
+  },
+  "3666": {
+   "black": 2,
+   "yellow": 1
+  },
+  "3673": {
+   "light bluish grey": 2
+  },
+  "3700": {
+   "yellow": 2
+  },
+  "3710": {
+   "light bluish grey": 2,
+   "yellow": 2
+  },
+  "3747a": {
+   "yellow": 1
+  },
+  "3794a": {
+   "yellow": 4
+  },
+  "3795": {
+   "black": 2
+  },
+  "3832": {
+   "white": 1
+  },
+  "4032a": {
+   "light bluish grey": 1
+  },
+  "4081b": {
+   "dark bluish grey": 2
+  },
+  "41531": {
+   "white": 1
+  },
+  "41764": {
+   "white": 1
+  },
+  "41765": {
+   "white": 1
+  },
+  "41769": {
+   "yellow": 2
+  },
+  "41770": {
+   "yellow": 2
+  },
+  "42610": {
+   "light bluish grey": 2
+  },
+  "4287a": {
+   "light bluish grey": 4
+  },
+  "4477": {
+   "black": 2
+  },
+  "4589": {
+   "light bluish grey": 4
+  },
+  "4599a": {
+   "light bluish grey": 2
+  },
+  "4865a": {
+   "light bluish grey": 2
+  },
+  "50304": {
+   "yellow": 1
+  },
+  "50305": {
+   "yellow": 1
+  },
+  "51011": {
+   "rubber black": 2
+  },
+  "51739": {
+   "yellow": 1
+  },
+  "52107": {
+   "black": 2
+  },
+  "54200": {
+   "black": 1,
+   "trans red": 1,
+   "trans orange": 2
+  },
+  "55013": {
+   "dark bluish grey": 1
+  },
+  "6019": {
+   "black": 10,
+   "light bluish grey": 2
+  },
+  "60478": {
+   "dark bluish grey": 2
+  },
+  "60479": {
+   "light bluish grey": 2
+  },
+  "61409b": {
+   "dark bluish grey": 2
+  },
+  "6141": {
+   "dark bluish grey": 2,
+   "light bluish grey": 16
+  },
+  "6143": {
+   "light bluish grey": 1
+  },
+  "6541": {
+   "yellow": 1
+  },
+  "6558": {
+   "blue": 1
+  },
+  "6564": {
+   "yellow": 1
+  },
+  "6565": {
+   "yellow": 1
+  }
+ }
+}

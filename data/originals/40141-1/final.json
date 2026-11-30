@@ -1,0 +1,114 @@
+{
+ "set_number": "40141-1",
+ "name": "Bricktober Hotel",
+ "kind": "building",
+ "n": 177,
+ "stickers_removed": 0,
+ "parts_cut_as_separate": 0,
+ "set": {
+  "15573": {
+   "tan": 2
+  },
+  "2412b": {
+   "reddish brown": 1
+  },
+  "2780": {
+   "black": 4
+  },
+  "3004": {
+   "white": 7
+  },
+  "3005": {
+   "trans clear": 6,
+   "white": 2,
+   "trans light blue": 24
+  },
+  "3020": {
+   "light bluish grey": 3,
+   "tan": 7
+  },
+  "3021": {
+   "tan": 5
+  },
+  "3023b": {
+   "green": 4,
+   "tan": 2,
+   "trans clear": 1
+  },
+  "3024": {
+   "green": 2,
+   "tan": 8,
+   "dark bluish grey": 3,
+   "white": 3
+  },
+  "3035": {
+   "black": 2
+  },
+  "3062b": {
+   "dark red": 4
+  },
+  "3069b": {
+   "dark tan": 1
+  },
+  "3070b": {
+   "trans light blue": 3,
+   "light bluish grey": 4,
+   "tan": 2,
+   "white": 2
+  },
+  "32000": {
+   "white": 2
+  },
+  "32028": {
+   "tan": 5,
+   "white": 2
+  },
+  "33291": {
+   "bright green": 9,
+   "magenta": 2
+  },
+  "3623": {
+   "tan": 5
+  },
+  "3666": {
+   "light bluish grey": 1
+  },
+  "3710": {
+   "dark bluish grey": 3,
+   "tan": 4
+  },
+  "4865b": {
+   "trans clear": 6,
+   "white": 1
+  },
+  "54200": {
+   "light bluish grey": 2
+  },
+  "59900": {
+   "reddish brown": 2
+  },
+  "6141": {
+   "medium azure": 2,
+   "lime": 3,
+   "trans light blue": 2
+  },
+  "63864": {
+   "dark bluish grey": 2,
+   "white": 2
+  },
+  "64644": {
+   "tan": 4,
+   "dark brown": 1
+  },
+  "87079": {
+   "light bluish grey": 1
+  },
+  "89522": {
+   "sand green": 1
+  },
+  "98283": {
+   "dark bluish grey": 1,
+   "light bluish grey": 12
+  }
+ }
+}

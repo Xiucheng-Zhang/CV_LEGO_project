@@ -1,0 +1,108 @@
+{
+ "set_number": "40180-1",
+ "name": "Bricktober Theater",
+ "kind": "building",
+ "n": 135,
+ "stickers_removed": 0,
+ "parts_cut_as_separate": 0,
+ "set": {
+  "2412b": {
+   "white": 4
+  },
+  "2420": {
+   "dark bluish grey": 2
+  },
+  "2431": {
+   "light bluish grey": 1
+  },
+  "2780": {
+   "black": 2
+  },
+  "3004": {
+   "medium blue": 6
+  },
+  "3005": {
+   "trans clear": 4
+  },
+  "3020": {
+   "light bluish grey": 4
+  },
+  "3023b": {
+   "light bluish grey": 3,
+   "green": 2,
+   "dark tan": 13
+  },
+  "3024": {
+   "trans clear": 12,
+   "dark tan": 4,
+   "white": 2
+  },
+  "3036": {
+   "black": 1
+  },
+  "3065": {
+   "trans clear": 6
+  },
+  "3068b": {
+   "dark blue": 1
+  },
+  "3069b": {
+   "red": 2
+  },
+  "3070b": {
+   "light bluish grey": 10,
+   "white": 2
+  },
+  "32000": {
+   "dark bluish grey": 2
+  },
+  "33291": {
+   "bright green": 2
+  },
+  "3622": {
+   "dark bluish grey": 2
+  },
+  "3666": {
+   "light bluish grey": 1,
+   "dark blue": 1
+  },
+  "3710": {
+   "light bluish grey": 3,
+   "dark bluish grey": 3,
+   "dark blue": 2,
+   "white": 3
+  },
+  "3794b": {
+   "medium blue": 2
+  },
+  "4070": {
+   "tan": 4
+  },
+  "4599b": {
+   "black": 2
+  },
+  "6019": {
+   "black": 1
+  },
+  "6091": {
+   "white": 1
+  },
+  "6141": {
+   "dark purple": 2,
+   "trans clear": 2,
+   "trans yellow": 4
+  },
+  "64644": {
+   "black": 1
+  },
+  "87079": {
+   "dark blue": 3
+  },
+  "87087": {
+   "white": 2
+  },
+  "98283": {
+   "dark tan": 11
+  }
+ }
+}

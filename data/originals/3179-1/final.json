@@ -1,0 +1,168 @@
+{
+ "set_number": "3179-1",
+ "name": "Repair Truck",
+ "kind": "truck",
+ "n": 104,
+ "stickers_removed": 0,
+ "parts_cut_as_separate": 0,
+ "set": {
+  "2412b": {
+   "dark bluish grey": 5
+  },
+  "2431": {
+   "dark bluish grey": 2
+  },
+  "2445": {
+   "dark bluish grey": 1
+  },
+  "2877": {
+   "dark bluish grey": 2
+  },
+  "3002": {
+   "light bluish grey": 1
+  },
+  "3003": {
+   "yellow": 1
+  },
+  "3004": {
+   "yellow": 2
+  },
+  "3005": {
+   "dark bluish grey": 2
+  },
+  "3010": {
+   "yellow": 2
+  },
+  "3020": {
+   "light bluish grey": 1
+  },
+  "3022": {
+   "red": 2
+  },
+  "3023b": {
+   "white": 2,
+   "trans yellow": 2
+  },
+  "3029": {
+   "light bluish grey": 1
+  },
+  "3033": {
+   "dark bluish grey": 1
+  },
+  "30386": {
+   "light bluish grey": 1
+  },
+  "30388": {
+   "light bluish grey": 1
+  },
+  "3039": {
+   "yellow": 3
+  },
+  "30413": {
+   "trans brown": 1
+  },
+  "30414": {
+   "black": 2
+  },
+  "3069b": {
+   "yellow": 2,
+   "trans orange": 2
+  },
+  "3070b": {
+   "trans red": 2
+  },
+  "3176": {
+   "yellow": 2
+  },
+  "3245a": {
+   "yellow": 2
+  },
+  "3666": {
+   "yellow": 1,
+   "white": 1
+  },
+  "3710": {
+   "dark bluish grey": 2
+  },
+  "3795": {
+   "yellow": 2
+  },
+  "3821": {
+   "yellow": 1
+  },
+  "3822": {
+   "yellow": 1
+  },
+  "3829c01": {
+   "blue": 1
+  },
+  "4083": {
+   "white": 1
+  },
+  "41532": {
+   "black": 1
+  },
+  "4176": {
+   "trans brown": 1
+  },
+  "4488": {
+   "black": 4
+  },
+  "4532": {
+   "light bluish grey": 2
+  },
+  "4533": {
+   "white": 2
+  },
+  "47457": {
+   "light bluish grey": 2
+  },
+  "50745": {
+   "dark bluish grey": 4
+  },
+  "51858": {
+   "white": 1
+  },
+  "52031": {
+   "yellow": 1
+  },
+  "52501": {
+   "yellow": 4
+  },
+  "54200": {
+   "dark bluish grey": 2,
+   "trans clear": 2
+  },
+  "55295": {
+   "black": 1
+  },
+  "55296": {
+   "black": 1
+  },
+  "55297": {
+   "black": 1
+  },
+  "55299": {
+   "black": 1
+  },
+  "55300": {
+   "black": 1
+  },
+  "6014a": {
+   "light bluish grey": 4
+  },
+  "6015": {
+   "rubber black": 4
+  },
+  "60475a": {
+   "light bluish grey": 3
+  },
+  "6141": {
+   "trans orange": 4
+  },
+  "6636": {
+   "dark bluish grey": 1,
+   "yellow": 2
+  }
+ }
+}

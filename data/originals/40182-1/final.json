@@ -1,0 +1,129 @@
+{
+ "set_number": "40182-1",
+ "name": "Bricktober Fire Station",
+ "kind": "building",
+ "n": 153,
+ "stickers_removed": 0,
+ "parts_cut_as_separate": 0,
+ "set": {
+  "11212": {
+   "dark bluish grey": 2
+  },
+  "2431": {
+   "dark bluish grey": 4
+  },
+  "2780": {
+   "black": 2
+  },
+  "3005": {
+   "red": 10,
+   "trans clear": 1,
+   "light bluish grey": 2
+  },
+  "3020": {
+   "red": 3
+  },
+  "3022": {
+   "black": 1
+  },
+  "3023b": {
+   "dark bluish grey": 4,
+   "yellow": 1,
+   "trans light blue": 4,
+   "white": 3,
+   "trans clear": 8,
+   "red": 4
+  },
+  "3024": {
+   "dark bluish grey": 5,
+   "green": 3,
+   "trans clear": 11,
+   "white": 6,
+   "red": 4
+  },
+  "3036": {
+   "black": 1
+  },
+  "3048b": {
+   "black": 2
+  },
+  "3069b": {
+   "yellow": 2
+  },
+  "3070b": {
+   "tan": 1,
+   "light bluish grey": 12,
+   "dark bluish grey": 2,
+   "black": 2,
+   "white": 1
+  },
+  "32000": {
+   "red": 2
+  },
+  "32028": {
+   "dark bluish grey": 3
+  },
+  "3622": {
+   "red": 2
+  },
+  "3623": {
+   "green": 1,
+   "white": 3,
+   "black": 2
+  },
+  "3659": {
+   "light bluish grey": 1
+  },
+  "3666": {
+   "dark bluish grey": 2
+  },
+  "3710": {
+   "light bluish grey": 4,
+   "dark bluish grey": 2
+  },
+  "3794b": {
+   "light bluish grey": 1
+  },
+  "4085c": {
+   "black": 2
+  },
+  "4274": {
+   "blue": 1
+  },
+  "4490": {
+   "light bluish grey": 1
+  },
+  "4733": {
+   "white": 1
+  },
+  "49668": {
+   "white": 2
+  },
+  "54200": {
+   "black": 3,
+   "trans dark blue": 1,
+   "red": 1
+  },
+  "58176": {
+   "trans yellow": 2
+  },
+  "59900": {
+   "green": 1,
+   "yellow": 1,
+   "white": 4
+  },
+  "6141": {
+   "reddish brown": 1,
+   "white": 4
+  },
+  "63864": {
+   "black": 2
+  },
+  "64644": {
+   "black": 1
+  },
+  "87079": {
+   "white": 1
+  }
+ }
+}

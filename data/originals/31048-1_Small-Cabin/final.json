@@ -1,0 +1,186 @@
+{
+ "set_number": "31048-1",
+ "name": "Lakeside Lodge",
+ "kind": "building",
+ "n": 182,
+ "stickers_removed": 0,
+ "parts_cut_as_separate": 0,
+ "set": {
+  "11610": {
+   "black": 1
+  },
+  "18674": {
+   "dark bluish grey": 1,
+   "reddish brown": 1
+  },
+  "20482": {
+   "trans clear": 1
+  },
+  "2335": {
+   "yellow": 1
+  },
+  "2420": {
+   "tan": 3
+  },
+  "2449": {
+   "reddish brown": 2
+  },
+  "2540": {
+   "yellow": 1
+  },
+  "2877": {
+   "light bluish grey": 3
+  },
+  "3004": {
+   "black": 2,
+   "dark tan": 3,
+   "reddish brown": 7
+  },
+  "3005": {
+   "reddish brown": 7
+  },
+  "3008": {
+   "reddish brown": 3
+  },
+  "3010": {
+   "reddish brown": 10
+  },
+  "30126": {
+   "dark bluish grey": 1
+  },
+  "30136": {
+   "dark bluish grey": 4
+  },
+  "30137": {
+   "light bluish grey": 7
+  },
+  "3020": {
+   "green": 1,
+   "reddish brown": 1
+  },
+  "3022": {
+   "yellow": 1
+  },
+  "3023b": {
+   "tan": 3,
+   "yellow": 1
+  },
+  "3032": {
+   "tan": 1
+  },
+  "30503": {
+   "blue": 2,
+   "tan": 2
+  },
+  "30565": {
+   "green": 1
+  },
+  "3062b": {
+   "dark bluish grey": 7,
+   "reddish brown": 4
+  },
+  "3069bp0c": {
+   "white": 1
+  },
+  "3297": {
+   "red": 8
+  },
+  "3298": {
+   "red": 1
+  },
+  "33320": {
+   "green": 1
+  },
+  "3622": {
+   "dark bluish grey": 2,
+   "reddish brown": 5
+  },
+  "3623": {
+   "tan": 1
+  },
+  "3660b": {
+   "reddish brown": 1
+  },
+  "3710": {
+   "reddish brown": 3,
+   "tan": 6
+  },
+  "3830": {
+   "light bluish grey": 2
+  },
+  "3831": {
+   "light bluish grey": 2
+  },
+  "3899": {
+   "red": 1
+  },
+  "4032a": {
+   "black": 1
+  },
+  "4070": {
+   "reddish brown": 7
+  },
+  "41770": {
+   "green": 3
+  },
+  "48729b": {
+   "dark bluish grey": 1
+  },
+  "50305": {
+   "dark tan": 1
+  },
+  "60481a": {
+   "light bluish grey": 3
+  },
+  "60593c01": {
+   "tan": 3
+  },
+  "60594": {
+   "tan": 1
+  },
+  "60596": {
+   "tan": 1
+  },
+  "60608": {
+   "green": 2
+  },
+  "60623": {
+   "green": 1
+  },
+  "6112": {
+   "reddish brown": 1
+  },
+  "6141": {
+   "reddish brown": 9,
+   "light bluish grey": 7,
+   "black": 1,
+   "lime": 3,
+   "trans orange": 2
+  },
+  "64648": {
+   "pearl silver": 1
+  },
+  "87079": {
+   "reddish brown": 1
+  },
+  "87994": {
+   "reddish brown": 1
+  },
+  "92438": {
+   "bright green": 2
+  },
+  "92950": {
+   "reddish brown": 2
+  },
+  "95343": {
+   "red": 1
+  },
+  "95344": {
+   "pearl gold": 1
+  },
+  "98138": {
+   "medium nougat": 9,
+   "trans yellow": 1
+  }
+ }
+}

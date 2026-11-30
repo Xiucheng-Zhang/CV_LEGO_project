@@ -1,0 +1,237 @@
+{
+ "set_number": "60018-1",
+ "name": "Cement Mixer",
+ "kind": "truck",
+ "n": 208,
+ "stickers_removed": 0,
+ "parts_cut_as_separate": 0,
+ "set": {
+  "11211": {
+   "light bluish grey": 1
+  },
+  "11458": {
+   "dark bluish grey": 2
+  },
+  "2412b": {
+   "light bluish grey": 1
+  },
+  "2429": {
+   "yellow": 2
+  },
+  "2430": {
+   "yellow": 2
+  },
+  "2431": {
+   "yellow": 4,
+   "light bluish grey": 2
+  },
+  "2440": {
+   "dark bluish grey": 1
+  },
+  "2540": {
+   "red": 2
+  },
+  "2780": {
+   "black": 5
+  },
+  "3001": {
+   "light bluish grey": 2
+  },
+  "3004": {
+   "yellow": 1
+  },
+  "3020": {
+   "light bluish grey": 1
+  },
+  "3021": {
+   "red": 3
+  },
+  "3022": {
+   "yellow": 3
+  },
+  "3023b": {
+   "white": 10
+  },
+  "3024": {
+   "trans orange": 2,
+   "trans clear": 4
+  },
+  "3031": {
+   "black": 1
+  },
+  "3068b": {
+   "light bluish grey": 1
+  },
+  "3069b": {
+   "trans orange": 3,
+   "white": 1,
+   "trans clear": 2
+  },
+  "3176": {
+   "yellow": 2
+  },
+  "32028": {
+   "black": 3
+  },
+  "32530": {
+   "dark bluish grey": 1
+  },
+  "3475b": {
+   "black": 1
+  },
+  "3666": {
+   "black": 1,
+   "white": 1,
+   "light bluish grey": 2,
+   "yellow": 1
+  },
+  "3680": {
+   "red": 1
+  },
+  "3710": {
+   "dark bluish grey": 6
+  },
+  "3794a": {
+   "red": 3
+  },
+  "3795": {
+   "yellow": 2
+  },
+  "3821": {
+   "yellow": 1
+  },
+  "3822": {
+   "yellow": 1
+  },
+  "3829c01": {
+   "blue": 1
+  },
+  "3899": {
+   "red": 1
+  },
+  "3956": {
+   "light bluish grey": 2
+  },
+  "4032a": {
+   "red": 1
+  },
+  "40620": {
+   "light bluish grey": 1
+  },
+  "4150": {
+   "light bluish grey": 1
+  },
+  "4176": {
+   "trans clear": 1
+  },
+  "4282": {
+   "light bluish grey": 1
+  },
+  "43722": {
+   "yellow": 1
+  },
+  "43723": {
+   "yellow": 1
+  },
+  "44728": {
+   "yellow": 4
+  },
+  "4488": {
+   "black": 8
+  },
+  "4519": {
+   "light bluish grey": 1
+  },
+  "47457": {
+   "light bluish grey": 1
+  },
+  "48336": {
+   "yellow": 4
+  },
+  "50745": {
+   "black": 6,
+   "yellow": 2
+  },
+  "52031": {
+   "yellow": 1
+  },
+  "52107": {
+   "red": 1
+  },
+  "54200": {
+   "light bluish grey": 2
+  },
+  "57792": {
+   "light bluish grey": 2
+  },
+  "6014a": {
+   "light bluish grey": 8
+  },
+  "60478": {
+   "black": 4
+  },
+  "6112": {
+   "dark bluish grey": 2
+  },
+  "61252": {
+   "black": 8
+  },
+  "6134": {
+   "light bluish grey": 1
+  },
+  "6141": {
+   "dark bluish grey": 18,
+   "trans red": 2,
+   "trans orange": 2
+  },
+  "6143": {
+   "light bluish grey": 1
+  },
+  "6585": {
+   "black": 1
+  },
+  "6589": {
+   "tan": 2
+  },
+  "6636": {
+   "dark bluish grey": 2
+  },
+  "85984": {
+   "dark bluish grey": 2,
+   "yellow": 2,
+   "black": 1
+  },
+  "87079": {
+   "yellow": 1,
+   "light bluish grey": 1,
+   "dark bluish grey": 1
+  },
+  "87083": {
+   "dark bluish grey": 1
+  },
+  "87609": {
+   "yellow": 2
+  },
+  "87697": {
+   "rubber black": 8
+  },
+  "92280": {
+   "light bluish grey": 2
+  },
+  "93273": {
+   "dark bluish grey": 3
+  },
+  "93274": {
+   "yellow": 1
+  },
+  "98138": {
+   "light bluish grey": 2
+  },
+  "98280": {
+   "yellow": 1
+  },
+  "99207": {
+   "light bluish grey": 4
+  }
+ }
+}

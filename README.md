@@ -1,53 +1,59 @@
-# CV_LEGO_project
+# Part-budget redesign
 
-NYU CV (Fall 2026) team project. Research question: can video / vision-language models track the **structured hidden
-state** of an assembly — which bricks are buried, what must come before what — rather than just recognise the final
-shape? LEGO builds are the probe. The repo currently holds the data pipeline, a rule-based "is this build logical"
-metric, and an early synthetic Blender pipeline.
+Give an agent an official LEGO model and a part limit. Using only the model's own parts, the agent redesigns a
+smaller version that should look as much like the original as possible. Limits: 3/4, 1/2, 1/4, 1/8 of the part count.
+
+The agent builds with [BrickAgent](https://github.com/kulits/BrickAgent): it writes one `build.py`, checks it with
+`validate` and looks at it with `render`. A design counts only if it stays within the limit, uses only the original's
+parts, is one connected object and passes BrickAgent's check (exact joins, no collisions, stable).
 
 ## Layout
 
-| folder | what |
-|---|---|
-| `lego_omr/` | Data source: LDraw **Official Model Repository** (1,470 official sets as LDraw MPD with official `0 STEP` order). Crawler, inventory, part geometry, dependency-structure metric, and the selected model list. See `lego_omr/README.md`. |
-| `synth/` | Earlier synthetic pipeline: procedural interlocking "gatehouse" built in Blender with per-step visibility / occlusion ground truth, fly-in video, and a Gemini evaluation script. `example_gatehouse/` has one GT file and the step sheet. See [utility usage and dependencies](synth/README.md). |
-| `docs/` | Proposal (en/zh) and the method-design note for video → instruction manual (inventory-constrained order recovery). |
+| Path | What it is |
+| --- | --- |
+| `data/originals_final.csv` | the 140 originals (LDraw OMR models, 100-400 parts, 12 kinds) |
+| `data/originals/<file>/final.ldr`, `final.json` | each original and its part inventory |
+| `budget/run_pilot.py` | runs the agent (Codex CLI in its sandbox), judges, renders, writes a results page |
+| `budget/task.py` | the workspace and the prompt |
+| `budget/checks.py` | the checks, shared by the agent's `validate` and the judging |
+| `budget/agent_tools/` | the agent's commands: `validate`, `render` |
+| `budget/outside.py`, `client.py`, `viewer_client.py` | rendering and record keeping outside the sandbox |
+| `budget/parts_boxes.py` | current method: the original merged into N one-colour boxes, given as a reference picture |
+| `budget/blocks3d.py`, `coarse.py`, `look.py`, `parts_merge.py`, `blur_*.py` | earlier versions of the method, kept for the record |
+| `budget/show_runs.py`, `compare_runs.py` | side-by-side pictures of two or more sets of runs |
+| `budget/brickagent_scripts/` | BrickAgent's prompt and validator, copied unchanged (MIT, see its LICENSE) |
+| `render_omr.py` and `ldraw_*.py`, `deps_omr.py` | Blender renderer used for the result pictures |
 
-## Status (2026-10-29)
-
-- OMR crawled: 1,470 sets / 1,836 model files (not in git, 363 MB; `fetch_omr.py` re-downloads them).
-- Filter 1 (instruction quality: STEP in every ≥4-part submodel, ≤8 parts/step, 30–1500 parts) → `lego_omr/data/candidates.csv`, 462 files.
-- Filter 2 (structural logic from part bounding boxes: support, slot, bridging, cover-lock, precedence DAG) → `lego_omr/data/selected.csv`, **116 files / 90 sets**.
-- Known gap: only stud connections are modelled, so Technic pin/axle and SNOT-heavy builds are excluded for now.
-
-## Reproduce
-
-From the repository root, inspect local model downloads without downloading or changing
-files: `python3 -I lego_omr/check_downloads.py`. It reports missing/empty files and size
-mismatches; an incomplete fresh clone exits with status 1. Use `--json` for a full report.
-See [the data-checker reference](lego_omr/README.md#checking-local-downloads) for exit codes
-and limitations. To restore the data and run the existing pipeline:
+## Setup (macOS)
 
 ```bash
-cd lego_omr
-python3 -I setup_ldraw.py      # LDraw parts library (~146 MB download)
-python3 -I fetch_omr.py        # all OMR models (~360 MB, resumable)
-python3 -I parse_omr.py        # -> data/inventory.csv, data/summary.md
-python3 -I deps_omr.py --candidates   # -> data/dependency_metrics.csv
-python3 -I deps_omr.py --model data/mpd/345-1/345-1.mpd --verbose   # per-part relations of one model
+uv venv .venv-brick --python 3.12
+CFLAGS="-Dfdopen=fdopen" uv pip install --python .venv-brick/bin/python brickagent pillow
+.venv-brick/bin/python -m bricknet fetch-meshes
+npm ci --prefix "$(.venv-brick/bin/python -c 'from importlib.resources import files; print(files("brickagent") / "viewer")')"
 ```
-The `lego_omr/` scripts are stdlib-only Python 3. The Blender scripts in `synth/` run with
-`blender -b -P <script> -- --out <dir>`. Step sheets require Pillow; `eval_gemini.py` requires
-`google-genai` and `GEMINI_API_KEY`. See [synth/README.md](synth/README.md) for commands and
-which example artifacts are included in the repository.
 
-For the synthetic pipeline, [check render artifacts](synth/README.md#check-render-artifacts)
-before selecting media, or [summarize saved evaluations](synth/README.md#summarize-saved-evaluation-results)
-into Markdown, CSV, and a source checksum manifest. Both utilities are offline and
-stdlib-only; the committed Gemini records can be summarized without rerunning a model.
-Use the [result verifier](synth/README.md#verify-shared-result-files) to check that shared
-source records still match an exported manifest, including missing, changed, or extra files.
+The LDraw parts library goes to `data/ldraw/ldraw` (see BrickAgent's README for the snapshot it uses).
+Versions used: brickagent 0.1.0, bricknet 0.1.1, numpy 2.5.5, scipy 1.18.1, pybullet 3.2.7, pillow 13.0.0,
+Node 22, Blender, Codex CLI 0.163.
 
-## Data licences
-OMR models and the LDraw parts library are CCAL 2.0 / CC BY 4.0 (see the `!LICENSE` line in each file). The derived
-CSV/JSON files in `lego_omr/data/` are ours.
+## Run
+
+```bash
+cd budget
+# workspaces and prompts only, no model call
+../.venv-brick/bin/python run_pilot.py --tag plain --originals 6695-1 --levels quarter,eighth --prepare
+# the plain task
+../.venv-brick/bin/python run_pilot.py --tag plain --originals 6695-1 --levels quarter,eighth --jobs 2
+# the same with the reference picture (parts_boxes.py)
+../.venv-brick/bin/python run_pilot.py --tag guided --originals 6695-1 --levels quarter,eighth --guide boxes --jobs 2
+# one picture per level: original, plain, guided
+../.venv-brick/bin/python show_runs.py quarter,eighth plain=plain guided=guided
+```
+
+Results go to `data/budget_runs/<tag>/` (not in the repository).
+
+## Sources
+
+The originals are cut from files of the [LDraw Official Model Repository](https://omr.ldraw.org/); each `final.ldr`
+names its source in its header. LEGO is a trademark of the LEGO Group, which does not sponsor or endorse this work.

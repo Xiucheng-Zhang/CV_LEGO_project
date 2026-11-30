@@ -1,0 +1,128 @@
+{
+ "set_number": "40142-1",
+ "name": "Bricktober Train Station",
+ "kind": "building",
+ "n": 168,
+ "stickers_removed": 0,
+ "parts_cut_as_separate": 0,
+ "set": {
+  "11211": {
+   "tan": 1
+  },
+  "11253": {
+   "black": 4
+  },
+  "11477": {
+   "dark green": 2
+  },
+  "15068": {
+   "dark green": 2
+  },
+  "2412b": {
+   "pearl silver": 4
+  },
+  "2431": {
+   "light bluish grey": 1
+  },
+  "2780": {
+   "black": 2
+  },
+  "3004": {
+   "reddish brown": 9
+  },
+  "3005": {
+   "reddish brown": 8,
+   "trans clear": 10
+  },
+  "3020": {
+   "tan": 3,
+   "dark tan": 4,
+   "dark green": 1
+  },
+  "3021": {
+   "reddish brown": 2,
+   "tan": 8
+  },
+  "3023b": {
+   "yellow": 1,
+   "dark tan": 3,
+   "green": 3,
+   "reddish brown": 2,
+   "dark green": 3,
+   "trans clear": 1
+  },
+  "3024": {
+   "light bluish grey": 2,
+   "trans clear": 22,
+   "dark tan": 6
+  },
+  "3035": {
+   "black": 1
+  },
+  "3036": {
+   "black": 1
+  },
+  "3062b": {
+   "trans clear": 2
+  },
+  "3065": {
+   "trans clear": 2
+  },
+  "3069b": {
+   "red": 1
+  },
+  "3070b": {
+   "light bluish grey": 4
+  },
+  "32000": {
+   "tan": 2
+  },
+  "33291": {
+   "bright green": 7
+  },
+  "3622": {
+   "reddish brown": 2
+  },
+  "3623": {
+   "dark bluish grey": 4,
+   "tan": 2,
+   "red": 2
+  },
+  "3666": {
+   "dark bluish grey": 1,
+   "light bluish grey": 2,
+   "reddish brown": 1
+  },
+  "3710": {
+   "dark bluish grey": 1,
+   "green": 1,
+   "light bluish grey": 3
+  },
+  "4150p03": {
+   "white": 1
+  },
+  "54200": {
+   "light bluish grey": 2,
+   "black": 1,
+   "trans clear": 1
+  },
+  "61252": {
+   "white": 2
+  },
+  "6141": {
+   "orange": 2,
+   "yellow": 2
+  },
+  "63864": {
+   "white": 1,
+   "dark green": 6,
+   "red": 1
+  },
+  "64644": {
+   "dark brown": 4
+  },
+  "88930": {
+   "dark green": 2
+  }
+ }
+}

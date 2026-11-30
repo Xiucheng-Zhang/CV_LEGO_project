@@ -1,0 +1,103 @@
+{
+ "set_number": "21022-1",
+ "name": "Lincoln Memorial",
+ "kind": "landmark",
+ "n": 273,
+ "stickers_removed": 0,
+ "parts_cut_as_separate": 0,
+ "set": {
+  "15573": {
+   "light bluish grey": 2
+  },
+  "2431": {
+   "black": 8
+  },
+  "2445": {
+   "black": 4
+  },
+  "3010": {
+   "white": 6
+  },
+  "3020": {
+   "white": 2
+  },
+  "3021": {
+   "white": 1
+  },
+  "3023b": {
+   "white": 6,
+   "trans clear": 6
+  },
+  "3034": {
+   "white": 4
+  },
+  "3036": {
+   "white": 2
+  },
+  "30413": {
+   "white": 2
+  },
+  "30414": {
+   "white": 2
+  },
+  "3069b": {
+   "black": 2,
+   "white": 10,
+   "dark tan": 4
+  },
+  "3070b": {
+   "white": 3
+  },
+  "3460": {
+   "white": 4
+  },
+  "3623": {
+   "white": 13
+  },
+  "3710": {
+   "white": 14
+  },
+  "3832": {
+   "black": 4
+  },
+  "4162": {
+   "black": 1,
+   "dark bluish grey": 2
+  },
+  "4162p0x": {
+   "black": 1
+  },
+  "54200": {
+   "trans clear": 12
+  },
+  "6111": {
+   "white": 2
+  },
+  "6231": {
+   "white": 2
+  },
+  "6636": {
+   "olive green": 3,
+   "dark bluish grey": 2,
+   "white": 6
+  },
+  "85861": {
+   "white": 85
+  },
+  "85863": {
+   "white": 1
+  },
+  "85984": {
+   "white": 3
+  },
+  "87079": {
+   "olive green": 4
+  },
+  "87994": {
+   "white": 46
+  },
+  "91501": {
+   "white": 4
+  }
+ }
+}

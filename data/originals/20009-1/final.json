@@ -1,0 +1,128 @@
+{
+ "set_number": "20009-1",
+ "name": "AT-TE Walker - Mini",
+ "kind": "space vehicle",
+ "n": 100,
+ "stickers_removed": 0,
+ "parts_cut_as_separate": 0,
+ "set": {
+  "2412b": {
+   "dark red": 2
+  },
+  "2555": {
+   "dark grey": 5
+  },
+  "3001": {
+   "dark grey": 1
+  },
+  "3020": {
+   "light grey": 1
+  },
+  "3021": {
+   "light grey": 1
+  },
+  "3023b": {
+   "light grey": 3,
+   "dark grey": 5
+  },
+  "3024": {
+   "trans clear": 4
+  },
+  "3031": {
+   "dark grey": 2
+  },
+  "3032": {
+   "light grey": 1
+  },
+  "30375": {
+   "dark grey": 4
+  },
+  "3040b": {
+   "light grey": 4
+  },
+  "3068b": {
+   "dark grey": 1
+  },
+  "3069b": {
+   "dark red": 1
+  },
+  "3070b": {
+   "light grey": 1
+  },
+  "3298": {
+   "light grey": 1
+  },
+  "3665a": {
+   "light grey": 4
+  },
+  "3710": {
+   "light grey": 1
+  },
+  "3794b": {
+   "dark red": 5
+  },
+  "3795": {
+   "light grey": 3
+  },
+  "3937": {
+   "black": 3
+  },
+  "3938": {
+   "light grey": 3
+  },
+  "4070": {
+   "light grey": 4
+  },
+  "4150": {
+   "light grey": 2
+  },
+  "4287a": {
+   "light grey": 1
+  },
+  "43710": {
+   "light grey": 2
+  },
+  "43711": {
+   "light grey": 2
+  },
+  "43898": {
+   "light grey": 2
+  },
+  "44728": {
+   "dark grey": 2
+  },
+  "4589": {
+   "black": 1
+  },
+  "4592": {
+   "light grey": 6
+  },
+  "4593": {
+   "black": 6
+  },
+  "4623": {
+   "black": 1
+  },
+  "4697b": {
+   "light grey": 2
+  },
+  "4740": {
+   "dark grey": 4
+  },
+  "47905": {
+   "dark grey": 1
+  },
+  "48336": {
+   "light grey": 1
+  },
+  "54200": {
+   "light grey": 3
+  },
+  "60470a": {
+   "light grey": 3
+  },
+  "63965a": {
+   "black": 1
+  }
+ }
+}

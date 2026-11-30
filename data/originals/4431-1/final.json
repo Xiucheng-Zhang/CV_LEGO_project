@@ -1,0 +1,187 @@
+{
+ "set_number": "4431-1",
+ "name": "Ambulance",
+ "kind": "truck",
+ "n": 151,
+ "stickers_removed": 0,
+ "parts_cut_as_separate": 0,
+ "set": {
+  "2412b": {
+   "yellow": 5,
+   "red": 2
+  },
+  "2431": {
+   "white": 1,
+   "light bluish grey": 2
+  },
+  "3002": {
+   "red": 2
+  },
+  "3004": {
+   "light bluish grey": 2
+  },
+  "3005": {
+   "white": 2
+  },
+  "3009": {
+   "white": 3,
+   "dark bluish grey": 1
+  },
+  "3010": {
+   "white": 3
+  },
+  "3020": {
+   "blue": 3
+  },
+  "3021": {
+   "black": 1
+  },
+  "3023b": {
+   "red": 7,
+   "trans dark blue": 3
+  },
+  "3024": {
+   "trans red": 2,
+   "trans dark blue": 2
+  },
+  "3032": {
+   "red": 1
+  },
+  "3034": {
+   "blue": 2
+  },
+  "3036": {
+   "dark bluish grey": 1
+  },
+  "30414": {
+   "light bluish grey": 2
+  },
+  "3068b": {
+   "white": 1
+  },
+  "3069b": {
+   "trans dark blue": 5
+  },
+  "3069bpc3": {
+   "light bluish grey": 1
+  },
+  "32001": {
+   "white": 1
+  },
+  "3297": {
+   "white": 1
+  },
+  "3665a": {
+   "white": 6
+  },
+  "3666": {
+   "red": 1
+  },
+  "3710": {
+   "red": 9
+  },
+  "3795": {
+   "dark bluish grey": 1,
+   "red": 1
+  },
+  "3821": {
+   "white": 1
+  },
+  "3822": {
+   "white": 1
+  },
+  "3829c01": {
+   "yellow": 1
+  },
+  "3832": {
+   "yellow": 2
+  },
+  "4079": {
+   "yellow": 2
+  },
+  "4282": {
+   "black": 1
+  },
+  "4286": {
+   "white": 2
+  },
+  "44728": {
+   "white": 3
+  },
+  "4477": {
+   "red": 4
+  },
+  "4488": {
+   "light bluish grey": 4
+  },
+  "48336": {
+   "white": 1,
+   "red": 4
+  },
+  "50745": {
+   "white": 4
+  },
+  "50950": {
+   "dark bluish grey": 4
+  },
+  "54200": {
+   "trans yellow": 2,
+   "trans dark blue": 2
+  },
+  "58181": {
+   "white": 1
+  },
+  "59349": {
+   "white": 1
+  },
+  "6014a": {
+   "light bluish grey": 4
+  },
+  "6015": {
+   "black": 4
+  },
+  "6019": {
+   "red": 2
+  },
+  "60479": {
+   "white": 2
+  },
+  "60581": {
+   "white": 2
+  },
+  "6111": {
+   "white": 2
+  },
+  "6141": {
+   "trans dark blue": 4,
+   "trans red": 2
+  },
+  "64453": {
+   "trans light blue": 2
+  },
+  "6636": {
+   "white": 4
+  },
+  "87079": {
+   "light bluish grey": 1
+  },
+  "87544": {
+   "white": 2
+  },
+  "87609": {
+   "white": 1
+  },
+  "88930": {
+   "white": 1
+  },
+  "92099": {
+   "white": 1
+  },
+  "92280": {
+   "black": 2
+  },
+  "92583": {
+   "trans light blue": 1
+  }
+ }
+}

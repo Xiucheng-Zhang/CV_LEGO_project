@@ -1,0 +1,200 @@
+{
+ "set_number": "6067-1",
+ "name": "Guarded Inn",
+ "kind": "building",
+ "n": 218,
+ "stickers_removed": 0,
+ "parts_cut_as_separate": 0,
+ "set": {
+  "2335p40": {
+   "black": 1
+  },
+  "2339": {
+   "black": 4
+  },
+  "2343": {
+   "blue": 1,
+   "white": 1
+  },
+  "2345p01": {
+   "red": 2
+  },
+  "3001": {
+   "light grey": 1
+  },
+  "3003": {
+   "light grey": 7,
+   "yellow": 3
+  },
+  "3004": {
+   "light grey": 20,
+   "red": 7,
+   "black": 6
+  },
+  "3005": {
+   "light grey": 19,
+   "black": 11,
+   "red": 2
+  },
+  "3008": {
+   "black": 1
+  },
+  "3009": {
+   "light grey": 4
+  },
+  "3010": {
+   "light grey": 5,
+   "black": 1
+  },
+  "3020": {
+   "green": 1
+  },
+  "3022": {
+   "green": 2
+  },
+  "3023b": {
+   "black": 1,
+   "light grey": 4
+  },
+  "3027": {
+   "black": 1
+  },
+  "3031": {
+   "yellow": 1,
+   "black": 1
+  },
+  "3034": {
+   "green": 1
+  },
+  "3036": {
+   "light grey": 1
+  },
+  "3038": {
+   "black": 2
+  },
+  "3039": {
+   "black": 11
+  },
+  "3043": {
+   "black": 1
+  },
+  "3044a": {
+   "black": 2
+  },
+  "3049c": {
+   "black": 1
+  },
+  "3062b": {
+   "black": 4
+  },
+  "3460": {
+   "green": 2
+  },
+  "3581": {
+   "black": 3
+  },
+  "3582": {
+   "yellow": 2
+  },
+  "3622": {
+   "light grey": 2,
+   "red": 1
+  },
+  "3623": {
+   "light grey": 8
+  },
+  "3644": {
+   "blue": 1
+  },
+  "3660b": {
+   "black": 4
+  },
+  "3665a": {
+   "black": 8
+  },
+  "3666": {
+   "black": 1,
+   "light grey": 1
+  },
+  "3673": {
+   "light grey": 1
+  },
+  "3700": {
+   "light grey": 2
+  },
+  "3710": {
+   "light grey": 3
+  },
+  "3741a": {
+   "green": 3
+  },
+  "3742": {
+   "yellow": 1,
+   "red": 1,
+   "blue": 1
+  },
+  "3830": {
+   "light grey": 2
+  },
+  "3831": {
+   "light grey": 2
+  },
+  "3832": {
+   "light grey": 2
+  },
+  "3846p46": {
+   "light grey": 1
+  },
+  "3847": {
+   "dark grey": 2
+  },
+  "3848": {
+   "brown": 1
+  },
+  "3849": {
+   "brown": 1
+  },
+  "3957a": {
+   "light grey": 1
+  },
+  "3958": {
+   "light grey": 1
+  },
+  "4070": {
+   "light grey": 1,
+   "black": 1,
+   "yellow": 2
+  },
+  "4085b": {
+   "light grey": 4
+  },
+  "4161": {
+   "black": 2
+  },
+  "4282": {
+   "black": 1
+  },
+  "4444": {
+   "light grey": 4
+  },
+  "4444p01": {
+   "light grey": 1
+  },
+  "4444p03": {
+   "red": 1
+  },
+  "4445": {
+   "black": 7
+  },
+  "4460a": {
+   "light grey": 2
+  },
+  "4490": {
+   "light grey": 1,
+   "black": 2
+  },
+  "4495a": {
+   "green": 1
+  }
+ }
+}

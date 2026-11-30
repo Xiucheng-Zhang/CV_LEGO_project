@@ -1,0 +1,169 @@
+{
+ "set_number": "6743-1",
+ "name": "Street Speeder",
+ "kind": "car",
+ "n": 165,
+ "stickers_removed": 0,
+ "parts_cut_as_separate": 0,
+ "set": {
+  "2412b": {
+   "black": 3
+  },
+  "2420": {
+   "green": 2
+  },
+  "2431": {
+   "white": 2
+  },
+  "2445": {
+   "dark bluish grey": 1
+  },
+  "2458": {
+   "light bluish grey": 4
+  },
+  "3001": {
+   "red": 1
+  },
+  "3004": {
+   "green": 4,
+   "tan": 2,
+   "reddish brown": 1
+  },
+  "3005": {
+   "light bluish grey": 2,
+   "green": 2
+  },
+  "3010": {
+   "light bluish grey": 1
+  },
+  "3020": {
+   "green": 2,
+   "black": 3
+  },
+  "3021": {
+   "light bluish grey": 1
+  },
+  "3022": {
+   "white": 2
+  },
+  "3023b": {
+   "reddish brown": 5,
+   "red": 2,
+   "green": 5,
+   "light bluish grey": 2,
+   "trans clear": 2
+  },
+  "3024": {
+   "green": 8,
+   "light bluish grey": 2,
+   "reddish brown": 2,
+   "trans clear": 2
+  },
+  "3032": {
+   "light bluish grey": 1,
+   "green": 1
+  },
+  "3034": {
+   "green": 6
+  },
+  "3035": {
+   "light bluish grey": 1
+  },
+  "3036": {
+   "light bluish grey": 1
+  },
+  "3040b": {
+   "light bluish grey": 2
+  },
+  "30414": {
+   "black": 2
+  },
+  "30648": {
+   "rubber black": 4
+  },
+  "30663": {
+   "light bluish grey": 1
+  },
+  "3068b": {
+   "green": 2,
+   "light bluish grey": 3
+  },
+  "3069b": {
+   "tan": 2,
+   "white": 4,
+   "yellow": 2
+  },
+  "3070b": {
+   "white": 2,
+   "trans red": 2
+  },
+  "3460": {
+   "green": 3,
+   "light bluish grey": 2
+  },
+  "3623": {
+   "white": 4,
+   "green": 2
+  },
+  "3660b": {
+   "green": 2
+  },
+  "3665a": {
+   "green": 2
+  },
+  "3666": {
+   "reddish brown": 2
+  },
+  "3710": {
+   "black": 2,
+   "light bluish grey": 2
+  },
+  "3795": {
+   "dark bluish grey": 1
+  },
+  "4070": {
+   "reddish brown": 2
+  },
+  "4081b": {
+   "dark bluish grey": 2
+  },
+  "4085c": {
+   "black": 4
+  },
+  "4162": {
+   "green": 1
+  },
+  "41769": {
+   "green": 2
+  },
+  "41770": {
+   "green": 2
+  },
+  "4286": {
+   "green": 2
+  },
+  "48336": {
+   "black": 2
+  },
+  "50950": {
+   "white": 2,
+   "light bluish grey": 2
+  },
+  "54200": {
+   "light bluish grey": 2,
+   "trans orange": 2,
+   "trans clear": 4
+  },
+  "55981": {
+   "light bluish grey": 4
+  },
+  "58181": {
+   "trans clear": 1
+  },
+  "6141": {
+   "trans orange": 4,
+   "dark bluish grey": 2,
+   "tan": 4
+  }
+ }
+}

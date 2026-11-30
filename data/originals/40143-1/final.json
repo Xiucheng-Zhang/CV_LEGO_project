@@ -1,0 +1,138 @@
+{
+ "set_number": "40143-1",
+ "name": "Bricktober Bakery",
+ "kind": "building",
+ "n": 206,
+ "stickers_removed": 0,
+ "parts_cut_as_separate": 0,
+ "set": {
+  "11211": {
+   "tan": 1
+  },
+  "15208": {
+   "tan": 2
+  },
+  "15470": {
+   "bright pink": 3,
+   "reddish brown": 1
+  },
+  "15573": {
+   "dark bluish grey": 5,
+   "tan": 2
+  },
+  "2780": {
+   "black": 2
+  },
+  "3005": {
+   "trans clear": 1,
+   "sand green": 3
+  },
+  "3020": {
+   "dark blue": 1,
+   "dark tan": 2
+  },
+  "3022": {
+   "tan": 2
+  },
+  "3023b": {
+   "dark tan": 4,
+   "white": 2,
+   "green": 2,
+   "trans clear": 2
+  },
+  "3024": {
+   "light bluish grey": 3,
+   "green": 3,
+   "dark blue": 15,
+   "dark tan": 3,
+   "trans clear": 35
+  },
+  "3034": {
+   "white": 2
+  },
+  "3035": {
+   "black": 2
+  },
+  "3065": {
+   "trans clear": 1
+  },
+  "3069b": {
+   "dark red": 1
+  },
+  "3070b": {
+   "red": 1,
+   "reddish brown": 1,
+   "light bluish grey": 10,
+   "dark tan": 3
+  },
+  "32000": {
+   "tan": 2
+  },
+  "32028": {
+   "white": 4
+  },
+  "33125": {
+   "dark orange": 1
+  },
+  "33291": {
+   "bright green": 3
+  },
+  "3460": {
+   "green": 1
+  },
+  "3623": {
+   "dark bluish grey": 2,
+   "white": 2
+  },
+  "3666": {
+   "light bluish grey": 1,
+   "white": 1
+  },
+  "3710": {
+   "light bluish grey": 2,
+   "dark bluish grey": 2,
+   "dark blue": 3,
+   "white": 5
+  },
+  "4216": {
+   "sand blue": 12
+  },
+  "4510": {
+   "white": 1
+  },
+  "4740": {
+   "dark tan": 1
+  },
+  "4865b": {
+   "trans clear": 1
+  },
+  "54200": {
+   "black": 8
+  },
+  "59900": {
+   "green": 1
+  },
+  "6141": {
+   "reddish brown": 3,
+   "medium azure": 1,
+   "yellowish green": 2,
+   "light bluish grey": 12
+  },
+  "6231": {
+   "tan": 1
+  },
+  "64644": {
+   "black": 1,
+   "tan": 1
+  },
+  "85984": {
+   "black": 12
+  },
+  "98138": {
+   "dark red": 2
+  },
+  "98283": {
+   "sand green": 3
+  }
+ }
+}

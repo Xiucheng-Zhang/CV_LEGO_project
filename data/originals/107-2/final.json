@@ -1,0 +1,143 @@
+{
+ "set_number": "107-2",
+ "name": "Canada Post Mail Truck",
+ "kind": "truck",
+ "n": 133,
+ "stickers_removed": 0,
+ "parts_cut_as_separate": 0,
+ "set": {
+  "3001p0d": {
+   "white": 1
+  },
+  "3002": {
+   "red": 1
+  },
+  "3004": {
+   "white": 2
+  },
+  "3008": {
+   "white": 8
+  },
+  "3009": {
+   "white": 8
+  },
+  "3010": {
+   "red": 2,
+   "white": 2
+  },
+  "3020": {
+   "black": 3
+  },
+  "3021": {
+   "black": 1,
+   "blue": 1
+  },
+  "3022": {
+   "black": 5
+  },
+  "3023b": {
+   "black": 5,
+   "blue": 3,
+   "white": 1
+  },
+  "3024": {
+   "trans yellow": 2,
+   "white": 2,
+   "trans red": 2
+  },
+  "3029": {
+   "white": 2
+  },
+  "3031": {
+   "white": 1
+  },
+  "3032": {
+   "red": 1,
+   "white": 1
+  },
+  "3034": {
+   "black": 4
+  },
+  "3062b": {
+   "black": 8
+  },
+  "3068b": {
+   "white": 1
+  },
+  "3069b": {
+   "red": 2,
+   "white": 1
+  },
+  "3622": {
+   "white": 6
+  },
+  "3680c01": {
+   "light grey": 1
+  },
+  "3710": {
+   "black": 2
+  },
+  "3788": {
+   "red": 1
+  },
+  "3821": {
+   "red": 1
+  },
+  "3822": {
+   "red": 1
+  },
+  "3823": {
+   "trans clear": 1
+  },
+  "3829c01": {
+   "red": 1
+  },
+  "3853": {
+   "white": 1
+  },
+  "3856": {
+   "white": 2
+  },
+  "3937": {
+   "black": 1
+  },
+  "3938": {
+   "black": 1
+  },
+  "3957a": {
+   "black": 2
+  },
+  "4070": {
+   "black": 2
+  },
+  "4081a": {
+   "black": 4,
+   "red": 2
+  },
+  "4084": {
+   "black": 10
+  },
+  "4085a": {
+   "blue": 2
+  },
+  "4175": {
+   "light grey": 1
+  },
+  "4213": {
+   "white": 1
+  },
+  "4214": {
+   "white": 1
+  },
+  "4600": {
+   "light grey": 5
+  },
+  "4624": {
+   "light grey": 10
+  },
+  "6141": {
+   "trans yellow": 2,
+   "trans red": 2
+  }
+ }
+}

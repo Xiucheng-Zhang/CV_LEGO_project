@@ -1,0 +1,122 @@
+{
+ "set_number": "395-1",
+ "name": "1909 Rolls-Royce",
+ "kind": "car",
+ "n": 279,
+ "stickers_removed": 0,
+ "parts_cut_as_separate": 0,
+ "set": {
+  "3001": {
+   "white": 1
+  },
+  "3002": {
+   "white": 3,
+   "red": 5
+  },
+  "3003": {
+   "black": 4
+  },
+  "3004": {
+   "black": 1,
+   "white": 8,
+   "red": 6
+  },
+  "3005": {
+   "white": 4,
+   "red": 4
+  },
+  "3008": {
+   "white": 3
+  },
+  "3009": {
+   "black": 8,
+   "white": 9
+  },
+  "3010": {
+   "white": 13,
+   "black": 3,
+   "trans clear": 2
+  },
+  "3020": {
+   "black": 5
+  },
+  "3021": {
+   "black": 2
+  },
+  "3022": {
+   "black": 16
+  },
+  "3023b": {
+   "black": 48,
+   "white": 13,
+   "yellow": 4
+  },
+  "3024": {
+   "black": 14,
+   "white": 12,
+   "red": 8,
+   "yellow": 2
+  },
+  "3030": {
+   "black": 2
+  },
+  "3034": {
+   "white": 1,
+   "black": 3
+  },
+  "3035": {
+   "black": 2,
+   "white": 2
+  },
+  "3036": {
+   "black": 2,
+   "white": 1
+  },
+  "3037": {
+   "white": 4,
+   "trans clear": 2
+  },
+  "3040a": {
+   "black": 8
+  },
+  "3040b": {
+   "white": 3
+  },
+  "3062a": {
+   "yellow": 2,
+   "trans clear": 3
+  },
+  "3063b": {
+   "white": 8,
+   "red": 8
+  },
+  "3087c": {
+   "yellow": 2
+  },
+  "3460": {
+   "black": 3,
+   "white": 2
+  },
+  "3482": {
+   "red": 1
+  },
+  "35": {
+   "white": 5
+  },
+  "36": {
+   "rubber black": 5
+  },
+  "3660b": {
+   "white": 3
+  },
+  "3706": {
+   "trans clear": 1
+  },
+  "585": {
+   "red": 3
+  },
+  "7049b": {
+   "black": 5
+  }
+ }
+}

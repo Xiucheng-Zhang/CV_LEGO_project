@@ -1,0 +1,161 @@
+{
+ "set_number": "4888-1",
+ "name": "Ocean Odyssey",
+ "kind": "boat",
+ "n": 134,
+ "stickers_removed": 0,
+ "parts_cut_as_separate": 0,
+ "set": {
+  "2412b": {
+   "black": 5
+  },
+  "2420": {
+   "black": 2
+  },
+  "2431": {
+   "yellow": 4
+  },
+  "2654a": {
+   "dark bluish grey": 6
+  },
+  "2877": {
+   "dark bluish grey": 2
+  },
+  "3001": {
+   "yellow": 1
+  },
+  "3004": {
+   "yellow": 1,
+   "dark bluish grey": 2
+  },
+  "3008": {
+   "yellow": 2
+  },
+  "3009": {
+   "yellow": 4
+  },
+  "3010": {
+   "yellow": 2
+  },
+  "3020": {
+   "yellow": 4
+  },
+  "3021": {
+   "dark bluish grey": 2
+  },
+  "3023b": {
+   "yellow": 2,
+   "dark bluish grey": 2
+  },
+  "30283": {
+   "yellow": 2
+  },
+  "3030": {
+   "yellow": 2
+  },
+  "30361d": {
+   "dark bluish grey": 2
+  },
+  "30383": {
+   "yellow": 2
+  },
+  "3040b": {
+   "yellow": 2,
+   "dark bluish grey": 2
+  },
+  "30413": {
+   "yellow": 2
+  },
+  "30414": {
+   "yellow": 4
+  },
+  "30602": {
+   "trans brown": 4
+  },
+  "3066": {
+   "trans brown": 1
+  },
+  "3068b": {
+   "yellow": 3
+  },
+  "3298": {
+   "yellow": 2
+  },
+  "3623": {
+   "yellow": 2
+  },
+  "3673": {
+   "black": 2
+  },
+  "3702": {
+   "yellow": 2
+  },
+  "3747a": {
+   "dark bluish grey": 1
+  },
+  "3937": {
+   "yellow": 2
+  },
+  "3941": {
+   "yellow": 3
+  },
+  "4032a": {
+   "dark bluish grey": 2
+  },
+  "41764": {
+   "yellow": 1
+  },
+  "41765": {
+   "yellow": 1
+  },
+  "42022": {
+   "yellow": 2
+  },
+  "42023": {
+   "yellow": 2
+  },
+  "43121": {
+   "light bluish grey": 1
+  },
+  "43712": {
+   "yellow": 1
+  },
+  "44301a": {
+   "black": 2
+  },
+  "44302a": {
+   "dark bluish grey": 6
+  },
+  "44567a": {
+   "light bluish grey": 4
+  },
+  "44570": {
+   "yellow": 1
+  },
+  "4460a": {
+   "yellow": 2
+  },
+  "45677": {
+   "yellow": 1
+  },
+  "50373": {
+   "yellow": 1
+  },
+  "6081": {
+   "yellow": 4
+  },
+  "6134": {
+   "light bluish grey": 2
+  },
+  "6141": {
+   "trans clear": 6,
+   "red": 8
+  },
+  "6191": {
+   "yellow": 2
+  },
+  "87087": {
+   "black": 4
+  }
+ }
+}

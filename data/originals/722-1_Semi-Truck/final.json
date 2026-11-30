@@ -1,0 +1,165 @@
+{
+ "set_number": "722-1",
+ "name": "Universal Building Set",
+ "kind": "truck",
+ "n": 190,
+ "stickers_removed": 0,
+ "parts_cut_as_separate": 0,
+ "set": {
+  "3001": {
+   "red": 2
+  },
+  "3003": {
+   "red": 1
+  },
+  "3004": {
+   "light grey": 3,
+   "red": 12
+  },
+  "3005": {
+   "red": 16,
+   "light grey": 2
+  },
+  "3008": {
+   "red": 12,
+   "light grey": 2
+  },
+  "3009": {
+   "red": 11,
+   "light grey": 2
+  },
+  "3010": {
+   "light grey": 2,
+   "red": 7,
+   "trans clear": 1
+  },
+  "3010p04": {
+   "light grey": 2
+  },
+  "3020": {
+   "red": 3,
+   "light grey": 5
+  },
+  "3021": {
+   "red": 2
+  },
+  "3022": {
+   "red": 2,
+   "light grey": 3
+  },
+  "3023b": {
+   "red": 5
+  },
+  "3024": {
+   "trans yellow": 4,
+   "red": 1
+  },
+  "3027": {
+   "red": 1
+  },
+  "3028": {
+   "red": 1
+  },
+  "3029": {
+   "red": 1
+  },
+  "3032": {
+   "light grey": 1,
+   "red": 1
+  },
+  "3036": {
+   "red": 1
+  },
+  "3039": {
+   "red": 2
+  },
+  "3040b": {
+   "red": 2
+  },
+  "3062b": {
+   "black": 2
+  },
+  "3188": {
+   "red": 1
+  },
+  "3189": {
+   "red": 1
+  },
+  "3192a": {
+   "light grey": 1
+  },
+  "3193a": {
+   "light grey": 1
+  },
+  "3455": {
+   "red": 2
+  },
+  "3460": {
+   "red": 2
+  },
+  "3482": {
+   "light grey": 8
+  },
+  "3483": {
+   "rubber black": 8
+  },
+  "3581": {
+   "red": 2
+  },
+  "3622": {
+   "red": 4,
+   "light grey": 2
+  },
+  "3623": {
+   "red": 4
+  },
+  "3644": {
+   "yellow": 2
+  },
+  "3660b": {
+   "red": 2
+  },
+  "3665a": {
+   "red": 2
+  },
+  "3666": {
+   "light grey": 1,
+   "red": 3
+  },
+  "3678a": {
+   "trans clear": 3
+  },
+  "3679": {
+   "light grey": 1
+  },
+  "3680": {
+   "red": 1
+  },
+  "3700": {
+   "red": 8
+  },
+  "3706": {
+   "black": 4
+  },
+  "3710": {
+   "red": 2,
+   "light grey": 6
+  },
+  "3795": {
+   "light grey": 1,
+   "red": 2
+  },
+  "3829c01": {
+   "light grey": 1
+  },
+  "3957a": {
+   "black": 1
+  },
+  "4006": {
+   "black": 1
+  },
+  "4085a": {
+   "light grey": 1
+  }
+ }
+}

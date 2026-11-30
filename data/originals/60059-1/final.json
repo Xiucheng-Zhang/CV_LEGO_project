@@ -1,0 +1,220 @@
+{
+ "set_number": "60059-1",
+ "name": "Logging Truck",
+ "kind": "truck",
+ "n": 182,
+ "stickers_removed": 0,
+ "parts_cut_as_separate": 0,
+ "set": {
+  "11212": {
+   "dark bluish grey": 1
+  },
+  "11215": {
+   "light bluish grey": 1
+  },
+  "11477": {
+   "green": 2
+  },
+  "15462": {
+   "dark tan": 1
+  },
+  "15535": {
+   "dark bluish grey": 1
+  },
+  "2412b": {
+   "light bluish grey": 5,
+   "black": 5
+  },
+  "2420": {
+   "dark bluish grey": 2
+  },
+  "2458": {
+   "dark bluish grey": 1
+  },
+  "2465": {
+   "black": 2
+  },
+  "2555": {
+   "dark bluish grey": 2
+  },
+  "3004": {
+   "blue": 1
+  },
+  "30165": {
+   "dark bluish grey": 4
+  },
+  "3020": {
+   "dark bluish grey": 4
+  },
+  "3021": {
+   "green": 9
+  },
+  "3022": {
+   "light bluish grey": 3
+  },
+  "3023b": {
+   "green": 9,
+   "tan": 1
+  },
+  "3032": {
+   "green": 1
+  },
+  "30374": {
+   "yellow": 1
+  },
+  "30387": {
+   "yellow": 2
+  },
+  "30396": {
+   "yellow": 1
+  },
+  "30552": {
+   "black": 1
+  },
+  "3062b": {
+   "black": 1
+  },
+  "3069b": {
+   "green": 1
+  },
+  "32001": {
+   "black": 4
+  },
+  "32028": {
+   "black": 2
+  },
+  "32062": {
+   "red": 1
+  },
+  "3623": {
+   "blue": 1
+  },
+  "3666": {
+   "black": 3,
+   "green": 4,
+   "yellow": 1
+  },
+  "3680": {
+   "blue": 1
+  },
+  "3700": {
+   "yellow": 1
+  },
+  "3710": {
+   "yellow": 2
+  },
+  "3795": {
+   "light bluish grey": 2
+  },
+  "3821": {
+   "green": 1
+  },
+  "3822": {
+   "green": 1
+  },
+  "3829c01": {
+   "blue": 1
+  },
+  "3832": {
+   "dark bluish grey": 2,
+   "light bluish grey": 1
+  },
+  "3899": {
+   "red": 1
+  },
+  "3941": {
+   "yellow": 2
+  },
+  "4032b": {
+   "light bluish grey": 1,
+   "yellow": 1
+  },
+  "4079": {
+   "blue": 1
+  },
+  "4085c": {
+   "light bluish grey": 2,
+   "black": 8
+  },
+  "4150": {
+   "yellow": 1
+  },
+  "4176": {
+   "trans clear": 1
+  },
+  "4488": {
+   "black": 6
+  },
+  "48336": {
+   "black": 2
+  },
+  "50745": {
+   "black": 6
+  },
+  "52031": {
+   "green": 1
+  },
+  "54200": {
+   "trans clear": 2
+  },
+  "58176": {
+   "trans orange": 2
+  },
+  "6014a": {
+   "light bluish grey": 6
+  },
+  "6141": {
+   "black": 2,
+   "trans orange": 2,
+   "blue": 1
+  },
+  "6232": {
+   "yellow": 1
+  },
+  "63869": {
+   "light bluish grey": 1
+  },
+  "6583": {
+   "black": 2
+  },
+  "6628": {
+   "black": 1
+  },
+  "6636": {
+   "black": 7
+  },
+  "73587p01": {
+   "blue": 2
+  },
+  "87544": {
+   "green": 4
+  },
+  "87609": {
+   "green": 2
+  },
+  "87617": {
+   "black": 4
+  },
+  "87697": {
+   "rubber black": 6
+  },
+  "92220": {
+   "yellow": 3
+  },
+  "92280": {
+   "light bluish grey": 4
+  },
+  "92338-f2": {
+   "dark bluish grey": 2
+  },
+  "92589": {
+   "pearl dark grey": 1
+  },
+  "93274": {
+   "yellow": 2
+  },
+  "99780": {
+   "light bluish grey": 2
+  }
+ }
+}

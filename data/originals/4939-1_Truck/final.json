@@ -1,0 +1,164 @@
+{
+ "set_number": "4939-1",
+ "name": "Cool Cars",
+ "kind": "truck",
+ "n": 188,
+ "stickers_removed": 0,
+ "parts_cut_as_separate": 0,
+ "set": {
+  "2412b": {
+   "light bluish grey": 5,
+   "black": 4
+  },
+  "2420": {
+   "yellow": 4
+  },
+  "2431": {
+   "dark bluish grey": 2,
+   "yellow": 3
+  },
+  "2436a": {
+   "light bluish grey": 1,
+   "yellow": 2
+  },
+  "2458": {
+   "light bluish grey": 4
+  },
+  "3004": {
+   "black": 1
+  },
+  "3009": {
+   "yellow": 1
+  },
+  "3010": {
+   "yellow": 2
+  },
+  "3020": {
+   "dark bluish grey": 2,
+   "yellow": 2
+  },
+  "3021": {
+   "yellow": 2
+  },
+  "3022": {
+   "black": 4
+  },
+  "3023b": {
+   "dark bluish grey": 9,
+   "dark red": 2,
+   "yellow": 5
+  },
+  "3024": {
+   "yellow": 6
+  },
+  "3031": {
+   "yellow": 1
+  },
+  "3034": {
+   "yellow": 1
+  },
+  "3035": {
+   "dark bluish grey": 2
+  },
+  "30414": {
+   "dark bluish grey": 2
+  },
+  "30648": {
+   "rubber black": 4
+  },
+  "30663": {
+   "black": 1
+  },
+  "3068b": {
+   "dark red": 2
+  },
+  "3069b": {
+   "dark bluish grey": 2
+  },
+  "3070b": {
+   "yellow": 4
+  },
+  "32028": {
+   "black": 2
+  },
+  "3298": {
+   "yellow": 1
+  },
+  "3460": {
+   "yellow": 2
+  },
+  "3623": {
+   "dark bluish grey": 4,
+   "yellow": 4
+  },
+  "3666": {
+   "dark bluish grey": 2,
+   "dark red": 2,
+   "yellow": 4
+  },
+  "3710": {
+   "black": 4,
+   "yellow": 1
+  },
+  "3794a": {
+   "dark red": 2,
+   "light bluish grey": 1
+  },
+  "3795": {
+   "yellow": 1
+  },
+  "4070": {
+   "yellow": 8
+  },
+  "4081b": {
+   "black": 2,
+   "yellow": 2
+  },
+  "41769": {
+   "yellow": 1
+  },
+  "41770": {
+   "yellow": 1
+  },
+  "43722": {
+   "yellow": 1
+  },
+  "43723": {
+   "yellow": 1
+  },
+  "4592": {
+   "light bluish grey": 1
+  },
+  "4593": {
+   "black": 1
+  },
+  "48336": {
+   "black": 4,
+   "light bluish grey": 1
+  },
+  "50950": {
+   "yellow": 2,
+   "dark bluish grey": 2
+  },
+  "54200": {
+   "black": 6,
+   "dark bluish grey": 2,
+   "yellow": 18,
+   "trans brown": 4
+  },
+  "55981": {
+   "light bluish grey": 4
+  },
+  "58181": {
+   "trans brown": 1
+  },
+  "6019": {
+   "yellow": 6
+  },
+  "6141": {
+   "metallic silver": 2,
+   "trans red": 4,
+   "black": 4
+  }
+ }
+}

@@ -1,0 +1,49 @@
+#!/usr/bin/env python3
+"""`render`: pictures of the model that build.py builds.
+
+    render                           render.png: the four views that original/views.png shows of the original
+    render --az A --el E             view.png: one view from that angle
+    render --az A --el E --original  view.png: the original from that angle
+"""
+
+import argparse
+import os
+import sys
+import tempfile
+from contextlib import redirect_stdout
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+import checks  # noqa: E402,F401  (puts BrickAgent's verify.py on the path)
+import client  # noqa: E402
+
+ap = argparse.ArgumentParser(prog="render", description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+ap.add_argument("--az", type=float)
+ap.add_argument("--el", type=float)
+ap.add_argument("--original", action="store_true")
+a = ap.parse_args()
+if (a.az is None) != (a.el is None):
+    ap.error("give --az and --el together")
+if a.original and a.az is None:
+    ap.error("--original needs --az and --el; original/views.png already shows the four standard views")
+
+work = Path(os.environ.get("BUDGET_WORK") or Path.cwd()).resolve()
+with tempfile.TemporaryDirectory(prefix="budget-render-") as tmp:
+    if a.original:
+        model = work / "original" / "model.mpd"
+    else:
+        import brickagent as b
+        import verify as ba
+
+        os.chdir(work)
+        with redirect_stdout(sys.stderr):
+            model = b.write(ba.rebuild(work), Path(tmp) / "model.mpd")
+    if a.az is None:
+        out = work / "render.png"
+        res = client.ask({"kind": "sheet", "model": str(model), "out": str(out)})
+    else:
+        out = work / "view.png"
+        res = client.ask({"kind": "angle", "model": str(model), "out": str(out), "az": a.az, "el": a.el})
+if res["returncode"]:
+    sys.exit("render failed: " + res.get("stderr", ""))
+print(out)

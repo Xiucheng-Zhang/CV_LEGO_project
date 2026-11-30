@@ -1,0 +1,144 @@
+{
+ "set_number": "31045-1",
+ "name": "Ocean Explorer",
+ "kind": "plane",
+ "n": 144,
+ "stickers_removed": 0,
+ "parts_cut_as_separate": 0,
+ "set": {
+  "11211": {
+   "white": 2
+  },
+  "15535": {
+   "dark bluish grey": 4
+  },
+  "15571": {
+   "red": 1
+  },
+  "22961": {
+   "light bluish grey": 1
+  },
+  "2412b": {
+   "dark bluish grey": 4
+  },
+  "2419": {
+   "dark blue": 1
+  },
+  "2431": {
+   "light bluish grey": 2,
+   "red": 2
+  },
+  "2654a": {
+   "red": 4
+  },
+  "2877": {
+   "dark bluish grey": 2
+  },
+  "3001": {
+   "black": 1
+  },
+  "3003": {
+   "red": 1
+  },
+  "3005": {
+   "dark blue": 1
+  },
+  "3010": {
+   "dark blue": 8
+  },
+  "3020": {
+   "white": 3,
+   "red": 2
+  },
+  "3021": {
+   "yellow": 3
+  },
+  "3022": {
+   "yellow": 1
+  },
+  "3023b": {
+   "yellow": 4,
+   "black": 2
+  },
+  "3031": {
+   "dark bluish grey": 2,
+   "white": 2
+  },
+  "3035": {
+   "red": 2
+  },
+  "30357": {
+   "white": 2,
+   "red": 2
+  },
+  "3038": {
+   "dark blue": 2
+  },
+  "3040b": {
+   "dark blue": 2
+  },
+  "32064a": {
+   "dark bluish grey": 1
+  },
+  "3460": {
+   "light bluish grey": 1
+  },
+  "3623": {
+   "red": 8
+  },
+  "3660b": {
+   "yellow": 1
+  },
+  "3665a": {
+   "dark blue": 2
+  },
+  "3700": {
+   "yellow": 1
+  },
+  "3710": {
+   "black": 5
+  },
+  "3794b": {
+   "light bluish grey": 1
+  },
+  "3795": {
+   "white": 1
+  },
+  "4081b": {
+   "dark bluish grey": 2
+  },
+  "41769": {
+   "dark blue": 1
+  },
+  "41770": {
+   "dark blue": 1
+  },
+  "44728": {
+   "light bluish grey": 3
+  },
+  "50950": {
+   "dark blue": 6,
+   "red": 2
+  },
+  "54200": {
+   "dark blue": 10,
+   "trans brown": 4,
+   "red": 4
+  },
+  "6141": {
+   "trans clear": 2,
+   "trans green": 3,
+   "trans red": 3,
+   "light bluish grey": 4
+  },
+  "87087": {
+   "light bluish grey": 12
+  },
+  "87580": {
+   "light bluish grey": 1
+  },
+  "92593": {
+   "dark bluish grey": 2
+  }
+ }
+}

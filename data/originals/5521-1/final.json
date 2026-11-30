@@ -1,0 +1,334 @@
+{
+ "set_number": "5521-1",
+ "name": "Sea Jet",
+ "kind": "boat",
+ "n": 395,
+ "stickers_removed": 0,
+ "parts_cut_as_separate": 0,
+ "set": {
+  "2341": {
+   "red": 2
+  },
+  "2348b": {
+   "trans medium blue": 1
+  },
+  "2349a": {
+   "white": 1
+  },
+  "2357": {
+   "light grey": 2
+  },
+  "2412b": {
+   "light grey": 3
+  },
+  "2419": {
+   "white": 1
+  },
+  "2420": {
+   "red": 4,
+   "blue": 2,
+   "white": 2
+  },
+  "2431": {
+   "light grey": 1,
+   "white": 2
+  },
+  "2437": {
+   "trans medium blue": 2
+  },
+  "2540": {
+   "red": 2,
+   "white": 3,
+   "yellow": 1
+  },
+  "2569": {
+   "light grey": 2
+  },
+  "2654a": {
+   "light grey": 3
+  },
+  "2780": {
+   "black": 4
+  },
+  "2819": {
+   "light grey": 2
+  },
+  "3001": {
+   "red": 2
+  },
+  "3002": {
+   "red": 2
+  },
+  "3003": {
+   "light grey": 1
+  },
+  "3004": {
+   "light grey": 4,
+   "red": 2,
+   "black": 6
+  },
+  "3005": {
+   "black": 2,
+   "red": 4
+  },
+  "3009": {
+   "red": 1
+  },
+  "3010": {
+   "light grey": 2
+  },
+  "3020": {
+   "red": 4,
+   "black": 1,
+   "blue": 2,
+   "yellow": 1
+  },
+  "3021": {
+   "red": 7,
+   "black": 6,
+   "blue": 2,
+   "light grey": 1,
+   "white": 8,
+   "yellow": 1
+  },
+  "3022": {
+   "light grey": 2,
+   "white": 3,
+   "red": 3,
+   "black": 2
+  },
+  "3023b": {
+   "red": 12,
+   "light grey": 2,
+   "blue": 2,
+   "white": 6,
+   "black": 2
+  },
+  "3024": {
+   "red": 6,
+   "blue": 6,
+   "white": 6,
+   "black": 2
+  },
+  "3031": {
+   "red": 2
+  },
+  "3034": {
+   "light grey": 1,
+   "black": 2
+  },
+  "3037": {
+   "red": 2,
+   "white": 2
+  },
+  "3038": {
+   "red": 2
+  },
+  "3039pc4": {
+   "black": 1
+  },
+  "3040b": {
+   "white": 2,
+   "red": 2
+  },
+  "3040p33": {
+   "black": 2
+  },
+  "3045": {
+   "red": 2
+  },
+  "3068b": {
+   "red": 2
+  },
+  "3069b": {
+   "yellow": 2,
+   "white": 13,
+   "black": 2
+  },
+  "3070a": {
+   "white": 4
+  },
+  "3070b": {
+   "red": 2
+  },
+  "3456": {
+   "light grey": 1
+  },
+  "3460": {
+   "black": 1,
+   "light grey": 1
+  },
+  "3622": {
+   "red": 2,
+   "black": 2,
+   "blue": 4
+  },
+  "3623": {
+   "red": 6,
+   "blue": 4,
+   "light grey": 1,
+   "white": 4
+  },
+  "3651": {
+   "light grey": 2
+  },
+  "3660b": {
+   "red": 2
+  },
+  "3665a": {
+   "red": 4
+  },
+  "3666": {
+   "red": 4,
+   "light grey": 2,
+   "black": 3,
+   "white": 2
+  },
+  "3673": {
+   "light grey": 2
+  },
+  "3685": {
+   "red": 2
+  },
+  "3700": {
+   "black": 2,
+   "light grey": 4
+  },
+  "3705": {
+   "black": 2
+  },
+  "3710": {
+   "red": 4,
+   "white": 4,
+   "light grey": 2,
+   "blue": 2
+  },
+  "3713": {
+   "light grey": 4
+  },
+  "3749": {
+   "light grey": 2
+  },
+  "3795": {
+   "white": 5,
+   "black": 1
+  },
+  "3832": {
+   "white": 2
+  },
+  "3849": {
+   "light grey": 2
+  },
+  "3899": {
+   "yellow": 2
+  },
+  "3937": {
+   "black": 2,
+   "white": 2
+  },
+  "3938": {
+   "black": 2,
+   "white": 2
+  },
+  "4070": {
+   "light grey": 2
+  },
+  "4081b": {
+   "red": 6,
+   "yellow": 2,
+   "black": 2
+  },
+  "4085c": {
+   "white": 2
+  },
+  "4162": {
+   "white": 2
+  },
+  "4175": {
+   "light grey": 2
+  },
+  "4273b": {
+   "light grey": 4
+  },
+  "4275b": {
+   "black": 2
+  },
+  "4276b": {
+   "black": 2
+  },
+  "4286": {
+   "red": 2,
+   "white": 2
+  },
+  "4287a": {
+   "red": 2
+  },
+  "4445": {
+   "white": 2
+  },
+  "4460a": {
+   "white": 2
+  },
+  "4477": {
+   "black": 2
+  },
+  "4515": {
+   "white": 1
+  },
+  "4592": {
+   "light grey": 2
+  },
+  "4593": {
+   "light grey": 2
+  },
+  "4625": {
+   "white": 1
+  },
+  "4730": {
+   "light grey": 2
+  },
+  "4854": {
+   "red": 6
+  },
+  "4855": {
+   "red": 2
+  },
+  "4856": {
+   "white": 1
+  },
+  "4859": {
+   "white": 4,
+   "red": 2,
+   "blue": 2
+  },
+  "4865a": {
+   "white": 2
+  },
+  "6019": {
+   "blue": 4
+  },
+  "6041": {
+   "black": 2
+  },
+  "6081": {
+   "white": 2
+  },
+  "6091": {
+   "white": 6,
+   "blue": 2,
+   "red": 2
+  },
+  "6104": {
+   "blue": 1,
+   "white": 2
+  },
+  "6141": {
+   "light grey": 6,
+   "red": 4,
+   "black": 2
+  },
+  "6541": {
+   "white": 4
+  }
+ }
+}

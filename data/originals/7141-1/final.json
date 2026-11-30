@@ -1,0 +1,178 @@
+{
+ "set_number": "7141-1",
+ "name": "Naboo Fighter",
+ "kind": "spaceship",
+ "n": 129,
+ "stickers_removed": 0,
+ "parts_cut_as_separate": 0,
+ "set": {
+  "2357": {
+   "tan": 2
+  },
+  "2412b": {
+   "tan": 3
+  },
+  "2419": {
+   "light grey": 1
+  },
+  "2431": {
+   "yellow": 2
+  },
+  "2431ps0": {
+   "yellow": 2
+  },
+  "2432": {
+   "tan": 1
+  },
+  "2456": {
+   "black": 2
+  },
+  "2569": {
+   "yellow": 1
+  },
+  "2626": {
+   "light grey": 2
+  },
+  "3001": {
+   "dark grey": 2
+  },
+  "3002": {
+   "dark grey": 1,
+   "light grey": 1
+  },
+  "3003": {
+   "tan": 2
+  },
+  "3007": {
+   "light grey": 2
+  },
+  "3020": {
+   "yellow": 3,
+   "dark grey": 1
+  },
+  "3021": {
+   "black": 1
+  },
+  "3022": {
+   "light grey": 2
+  },
+  "3023b": {
+   "dark grey": 5
+  },
+  "3032": {
+   "light grey": 1
+  },
+  "30355": {
+   "light grey": 1
+  },
+  "30356": {
+   "light grey": 1
+  },
+  "30360": {
+   "yellow": 2
+  },
+  "30361aps1": {
+   "white": 1
+  },
+  "30362a": {
+   "white": 2
+  },
+  "30363": {
+   "light grey": 1,
+   "yellow": 4
+  },
+  "30367aps1": {
+   "white": 1
+  },
+  "3037": {
+   "yellow": 2
+  },
+  "30384": {
+   "trans clear": 1
+  },
+  "3039": {
+   "yellow": 5
+  },
+  "3039ps3": {
+   "light grey": 1
+  },
+  "3039ps4": {
+   "yellow": 1
+  },
+  "3062b": {
+   "light grey": 4,
+   "blue": 2
+  },
+  "3068b": {
+   "yellow": 2
+  },
+  "32000": {
+   "light grey": 4
+  },
+  "3297": {
+   "yellow": 2
+  },
+  "3298": {
+   "yellow": 2
+  },
+  "3460": {
+   "tan": 3
+  },
+  "3666": {
+   "yellow": 2
+  },
+  "3673": {
+   "light grey": 4
+  },
+  "3700": {
+   "yellow": 3,
+   "dark grey": 1
+  },
+  "3705": {
+   "black": 2
+  },
+  "3747a": {
+   "dark grey": 2
+  },
+  "3749": {
+   "light grey": 1
+  },
+  "3795": {
+   "dark grey": 3,
+   "yellow": 3
+  },
+  "3941": {
+   "yellow": 5
+  },
+  "3942c": {
+   "yellow": 3,
+   "light grey": 2
+  },
+  "4070": {
+   "light grey": 2
+  },
+  "4274": {
+   "light grey": 1
+  },
+  "4589": {
+   "trans green": 2,
+   "trans dark blue": 1
+  },
+  "4865a": {
+   "tan": 2,
+   "yellow": 2
+  },
+  "50303": {
+   "light grey": 2
+  },
+  "6104": {
+   "yellow": 1
+  },
+  "6564": {
+   "yellow": 3
+  },
+  "6565": {
+   "yellow": 3
+  }
+ }
+}

@@ -1,0 +1,181 @@
+{
+ "set_number": "4886-1",
+ "name": "Building Bonanza",
+ "kind": "building",
+ "n": 353,
+ "stickers_removed": 0,
+ "parts_cut_as_separate": 0,
+ "set": {
+  "2357": {
+   "white": 10
+  },
+  "2420": {
+   "green": 2
+  },
+  "2453a": {
+   "reddish brown": 1
+  },
+  "2456": {
+   "white": 2
+  },
+  "2877": {
+   "light grey": 1
+  },
+  "3001": {
+   "white": 16,
+   "green": 3
+  },
+  "3003": {
+   "white": 1,
+   "green": 1
+  },
+  "3004": {
+   "white": 23,
+   "green": 6
+  },
+  "3005": {
+   "white": 16,
+   "brown": 3
+  },
+  "3006": {
+   "white": 1
+  },
+  "3008": {
+   "white": 24
+  },
+  "3009": {
+   "white": 22
+  },
+  "3010": {
+   "white": 15
+  },
+  "3020": {
+   "brown": 1,
+   "light grey": 1,
+   "green": 1
+  },
+  "3021": {
+   "brown": 1
+  },
+  "3022": {
+   "black": 2,
+   "green": 1
+  },
+  "3023b": {
+   "light grey": 2,
+   "dark grey": 2,
+   "green": 2
+  },
+  "3024": {
+   "green": 4
+  },
+  "3034": {
+   "light grey": 5
+  },
+  "3037": {
+   "red": 21
+  },
+  "3038": {
+   "red": 14
+  },
+  "3039": {
+   "red": 7
+  },
+  "3040b": {
+   "green": 16
+  },
+  "3041": {
+   "red": 2
+  },
+  "3043": {
+   "black": 2
+  },
+  "3046": {
+   "red": 14
+  },
+  "3048b": {
+   "red": 3
+  },
+  "3062b": {
+   "brown": 2,
+   "black": 4
+  },
+  "3069b": {
+   "dark grey": 15
+  },
+  "3070b": {
+   "light grey": 1
+  },
+  "3297": {
+   "black": 2
+  },
+  "33303": {
+   "white": 10
+  },
+  "3455": {
+   "white": 2
+  },
+  "3460": {
+   "light grey": 4
+  },
+  "3622": {
+   "white": 9
+  },
+  "3623": {
+   "light grey": 2
+  },
+  "3660b": {
+   "green": 4
+  },
+  "3665a": {
+   "white": 4
+  },
+  "3666": {
+   "light grey": 2
+  },
+  "3675": {
+   "black": 3
+  },
+  "3710": {
+   "dark grey": 4
+  },
+  "3747a": {
+   "green": 2
+  },
+  "3795": {
+   "dark grey": 1
+  },
+  "3853": {
+   "black": 4
+  },
+  "3855b": {
+   "trans clear": 4
+  },
+  "3857": {
+   "green": 1
+  },
+  "3941": {
+   "white": 5,
+   "trans yellow": 1
+  },
+  "4070": {
+   "white": 8
+  },
+  "47899c01": {
+   "red": 1
+  },
+  "6111": {
+   "white": 2
+  },
+  "6112": {
+   "white": 5
+  },
+  "6141": {
+   "yellow": 1,
+   "red": 1
+  },
+  "6636": {
+   "light grey": 1
+  }
+ }
+}

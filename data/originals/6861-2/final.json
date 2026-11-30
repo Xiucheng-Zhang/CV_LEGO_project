@@ -1,0 +1,188 @@
+{
+ "set_number": "6861-2",
+ "name": "Super Model Building Instruction",
+ "kind": "space vehicle",
+ "n": 144,
+ "stickers_removed": 0,
+ "parts_cut_as_separate": 0,
+ "set": {
+  "2412b": {
+   "white": 6,
+   "black": 3
+  },
+  "2418a": {
+   "trans neon green": 2
+  },
+  "2419": {
+   "white": 1
+  },
+  "2434": {
+   "black": 2
+  },
+  "2452": {
+   "black": 6
+  },
+  "2466": {
+   "trans neon green": 3
+  },
+  "2539": {
+   "black": 1
+  },
+  "2555": {
+   "white": 2
+  },
+  "2569": {
+   "trans neon green": 2
+  },
+  "2593": {
+   "black": 3
+  },
+  "3002": {
+   "black": 1
+  },
+  "3004": {
+   "white": 2,
+   "black": 1
+  },
+  "3005": {
+   "white": 2
+  },
+  "3007": {
+   "black": 1,
+   "white": 1
+  },
+  "3009": {
+   "black": 2
+  },
+  "3010": {
+   "black": 1
+  },
+  "3020": {
+   "black": 1
+  },
+  "3021": {
+   "black": 3
+  },
+  "3022": {
+   "white": 1,
+   "black": 2
+  },
+  "3023b": {
+   "black": 2,
+   "white": 4
+  },
+  "3039": {
+   "black": 3
+  },
+  "3040b": {
+   "black": 4
+  },
+  "3069bp13": {
+   "white": 1
+  },
+  "3069bp68": {
+   "white": 2
+  },
+  "3298": {
+   "white": 1,
+   "black": 2
+  },
+  "3479": {
+   "black": 3
+  },
+  "3660b": {
+   "black": 3
+  },
+  "3666": {
+   "black": 2
+  },
+  "3710": {
+   "black": 1
+  },
+  "3747a": {
+   "black": 1,
+   "white": 1
+  },
+  "3795": {
+   "black": 5,
+   "white": 1
+  },
+  "3832": {
+   "black": 1
+  },
+  "3933": {
+   "black": 1
+  },
+  "3934": {
+   "black": 1
+  },
+  "3937": {
+   "black": 3
+  },
+  "3938": {
+   "white": 1
+  },
+  "3956": {
+   "black": 4
+  },
+  "3959": {
+   "black": 2
+  },
+  "3960": {
+   "trans neon green": 2
+  },
+  "4032a": {
+   "black": 7
+  },
+  "4070": {
+   "white": 2
+  },
+  "4150p04": {
+   "white": 2
+  },
+  "4229": {
+   "black": 2
+  },
+  "4275b": {
+   "black": 2
+  },
+  "4276b": {
+   "black": 6,
+   "white": 2
+  },
+  "4286": {
+   "black": 2
+  },
+  "4345a": {
+   "white": 1
+  },
+  "4346p60": {
+   "black": 1
+  },
+  "4475": {
+   "black": 3
+  },
+  "4589": {
+   "white": 2
+  },
+  "4590": {
+   "black": 2
+  },
+  "4591": {
+   "white": 1
+  },
+  "4730": {
+   "black": 3
+  },
+  "4740": {
+   "trans neon green": 2
+  },
+  "4859": {
+   "black": 1
+  },
+  "6141": {
+   "trans neon green": 2,
+   "white": 1
+  }
+ }
+}

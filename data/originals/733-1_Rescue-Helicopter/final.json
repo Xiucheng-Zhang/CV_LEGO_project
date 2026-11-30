@@ -1,0 +1,186 @@
+{
+ "set_number": "733-1",
+ "name": "Universal Building Set",
+ "kind": "helicopter",
+ "n": 204,
+ "stickers_removed": 0,
+ "parts_cut_as_separate": 0,
+ "set": {
+  "3001": {
+   "red": 1
+  },
+  "3002": {
+   "red": 2,
+   "blue": 1
+  },
+  "3003": {
+   "blue": 2
+  },
+  "3004": {
+   "blue": 7,
+   "trans clear": 4,
+   "red": 14
+  },
+  "3005": {
+   "red": 2,
+   "blue": 2
+  },
+  "3008": {
+   "blue": 3,
+   "red": 6
+  },
+  "3009": {
+   "blue": 2,
+   "red": 3
+  },
+  "3010": {
+   "blue": 2,
+   "red": 4
+  },
+  "3020": {
+   "blue": 2,
+   "light grey": 2,
+   "red": 1
+  },
+  "3021": {
+   "blue": 2,
+   "red": 1
+  },
+  "3022": {
+   "blue": 3,
+   "red": 2,
+   "light grey": 3
+  },
+  "3023b": {
+   "blue": 4,
+   "red": 4
+  },
+  "3024": {
+   "blue": 2,
+   "trans yellow": 4,
+   "red": 2
+  },
+  "3032": {
+   "red": 1
+  },
+  "3034": {
+   "blue": 2,
+   "light grey": 4
+  },
+  "3036": {
+   "blue": 2,
+   "red": 1
+  },
+  "3037": {
+   "blue": 3
+  },
+  "3038": {
+   "blue": 2
+  },
+  "3039": {
+   "blue": 8,
+   "trans clear": 2
+  },
+  "3040b": {
+   "blue": 4,
+   "red": 2
+  },
+  "3045": {
+   "blue": 2
+  },
+  "3046": {
+   "blue": 2
+  },
+  "3062b": {
+   "light grey": 3,
+   "trans yellow": 1
+  },
+  "3070b": {
+   "blue": 1
+  },
+  "3298": {
+   "blue": 3
+  },
+  "3460": {
+   "red": 4,
+   "blue": 4
+  },
+  "3461": {
+   "light grey": 2
+  },
+  "3462": {
+   "blue": 1
+  },
+  "3622": {
+   "blue": 4
+  },
+  "3623": {
+   "blue": 3,
+   "red": 2
+  },
+  "3660b": {
+   "blue": 7,
+   "red": 2
+  },
+  "3665a": {
+   "blue": 6
+  },
+  "3666": {
+   "blue": 4,
+   "red": 2
+  },
+  "3678a": {
+   "trans clear": 3
+  },
+  "3700": {
+   "blue": 5
+  },
+  "3705": {
+   "black": 1
+  },
+  "3710": {
+   "blue": 4,
+   "red": 2
+  },
+  "3713": {
+   "light grey": 1
+  },
+  "3730": {
+   "light grey": 1
+  },
+  "3747a": {
+   "blue": 3
+  },
+  "3795": {
+   "blue": 1,
+   "red": 1
+  },
+  "3821": {
+   "blue": 1
+  },
+  "3822": {
+   "blue": 1
+  },
+  "3829c01": {
+   "blue": 1
+  },
+  "3937": {
+   "light grey": 2
+  },
+  "3938": {
+   "light grey": 2
+  },
+  "3939": {
+   "trans clear": 1
+  },
+  "3941": {
+   "light grey": 1
+  },
+  "3957a": {
+   "light grey": 1
+  },
+  "73037": {
+   "blue": 1
+  }
+ }
+}

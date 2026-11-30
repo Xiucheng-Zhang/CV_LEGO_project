@@ -1,0 +1,124 @@
+{
+ "set_number": "6369-1",
+ "name": "Garage",
+ "kind": "building",
+ "n": 102,
+ "stickers_removed": 0,
+ "parts_cut_as_separate": 0,
+ "set": {
+  "3004": {
+   "red": 15,
+   "yellow": 2,
+   "light grey": 2
+  },
+  "3005": {
+   "red": 8
+  },
+  "3008": {
+   "red": 1
+  },
+  "3010": {
+   "red": 2
+  },
+  "3020": {
+   "yellow": 1
+  },
+  "3023b": {
+   "light grey": 1
+  },
+  "3024": {
+   "red": 6,
+   "light grey": 2
+  },
+  "3028": {
+   "black": 3
+  },
+  "3031": {
+   "black": 2
+  },
+  "3040b": {
+   "red": 2
+  },
+  "3040p02": {
+   "black": 1
+  },
+  "3062b": {
+   "light grey": 1
+  },
+  "3069b": {
+   "black": 1
+  },
+  "3460": {
+   "red": 1
+  },
+  "3665a": {
+   "red": 2
+  },
+  "3666": {
+   "red": 2
+  },
+  "3679": {
+   "light grey": 1
+  },
+  "3680": {
+   "yellow": 1
+  },
+  "3795": {
+   "black": 1
+  },
+  "3832": {
+   "red": 4
+  },
+  "3867": {
+   "light grey": 1
+  },
+  "3939": {
+   "trans clear": 2
+  },
+  "3941": {
+   "yellow": 1,
+   "white": 1
+  },
+  "4006": {
+   "black": 1
+  },
+  "4032a": {
+   "red": 1
+  },
+  "4079": {
+   "yellow": 1
+  },
+  "4085a": {
+   "red": 1,
+   "light grey": 2
+  },
+  "4216": {
+   "red": 12
+  },
+  "4217": {
+   "red": 2
+  },
+  "4218b": {
+   "yellow": 4,
+   "trans clear": 4
+  },
+  "4219b": {
+   "yellow": 1
+  },
+  "4347c01": {
+   "white": 2
+  },
+  "4486c01": {
+   "white": 1
+  },
+  "4522b": {
+   "black": 1
+  },
+  "4599a": {
+   "light grey": 1
+  },
+  "4599b": {
+   "light grey": 1
+  }
+ }
+}

@@ -1,0 +1,221 @@
+{
+ "set_number": "7746-1",
+ "name": "Single-Drum Roller",
+ "kind": "truck",
+ "n": 174,
+ "stickers_removed": 0,
+ "parts_cut_as_separate": 0,
+ "set": {
+  "2412b": {
+   "red": 1
+  },
+  "2432": {
+   "light bluish grey": 6
+  },
+  "2456": {
+   "yellow": 4
+  },
+  "2458": {
+   "yellow": 6
+  },
+  "2460": {
+   "dark bluish grey": 1
+  },
+  "2744": {
+   "yellow": 2
+  },
+  "2780": {
+   "black": 5
+  },
+  "2877": {
+   "dark bluish grey": 2
+  },
+  "3001": {
+   "blue": 1
+  },
+  "3009": {
+   "yellow": 2
+  },
+  "3010": {
+   "yellow": 2
+  },
+  "3020": {
+   "light bluish grey": 3
+  },
+  "3021": {
+   "yellow": 4
+  },
+  "3023b": {
+   "trans yellow": 2,
+   "dark bluish grey": 1
+  },
+  "3031": {
+   "black": 1
+  },
+  "3034": {
+   "dark bluish grey": 2
+  },
+  "3035": {
+   "black": 2
+  },
+  "30374": {
+   "black": 1
+  },
+  "3040b": {
+   "yellow": 2
+  },
+  "30413": {
+   "yellow": 2
+  },
+  "30414": {
+   "blue": 1
+  },
+  "30565": {
+   "dark bluish grey": 2
+  },
+  "3068b": {
+   "dark bluish grey": 3
+  },
+  "32028": {
+   "yellow": 2
+  },
+  "32123a": {
+   "light bluish grey": 2
+  },
+  "32209": {
+   "dark bluish grey": 2
+  },
+  "32324": {
+   "light bluish grey": 1
+  },
+  "32523": {
+   "light bluish grey": 2
+  },
+  "32530": {
+   "dark bluish grey": 1
+  },
+  "3660b": {
+   "yellow": 2
+  },
+  "3666": {
+   "dark bluish grey": 4,
+   "yellow": 5
+  },
+  "3700": {
+   "black": 2
+  },
+  "3710": {
+   "black": 7
+  },
+  "3713": {
+   "red": 2
+  },
+  "3795": {
+   "yellow": 1,
+   "black": 4
+  },
+  "3829c01": {
+   "blue": 1
+  },
+  "3941": {
+   "black": 1
+  },
+  "4032b": {
+   "yellow": 12
+  },
+  "4079": {
+   "blue": 1
+  },
+  "4085c": {
+   "black": 2
+  },
+  "4150": {
+   "black": 1
+  },
+  "42022": {
+   "yellow": 4
+  },
+  "4215a": {
+   "trans brown": 1
+  },
+  "43093": {
+   "blue": 1
+  },
+  "44126": {
+   "dark bluish grey": 1,
+   "yellow": 2
+  },
+  "4460a": {
+   "yellow": 2
+  },
+  "44728": {
+   "yellow": 2
+  },
+  "4735": {
+   "black": 4
+  },
+  "47455": {
+   "black": 1
+  },
+  "48169": {
+   "dark bluish grey": 1
+  },
+  "48170": {
+   "red": 1
+  },
+  "48336": {
+   "black": 2
+  },
+  "50451": {
+   "white": 1
+  },
+  "52031": {
+   "yellow": 1
+  },
+  "54200": {
+   "trans red": 2
+  },
+  "55817": {
+   "dark bluish grey": 5
+  },
+  "55976": {
+   "rubber black": 2
+  },
+  "56145": {
+   "yellow": 2
+  },
+  "58176": {
+   "trans orange": 2
+  },
+  "60470a": {
+   "light bluish grey": 2
+  },
+  "60478": {
+   "dark bluish grey": 4
+  },
+  "6111": {
+   "yellow": 2
+  },
+  "61409b": {
+   "dark bluish grey": 4
+  },
+  "6141": {
+   "trans orange": 2
+  },
+  "61678": {
+   "yellow": 4
+  },
+  "62361": {
+   "yellow": 2
+  },
+  "62462": {
+   "black": 1
+  },
+  "64566": {
+   "yellow": 2
+  },
+  "84954": {
+   "trans brown": 1
+  }
+ }
+}

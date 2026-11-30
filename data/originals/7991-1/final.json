@@ -1,0 +1,221 @@
+{
+ "set_number": "7991-1",
+ "name": "Recycle Truck",
+ "kind": "truck",
+ "n": 185,
+ "stickers_removed": 6,
+ "parts_cut_as_separate": 0,
+ "set": {
+  "2412b": {
+   "dark bluish grey": 6
+  },
+  "2431": {
+   "white": 1,
+   "dark bluish grey": 1
+  },
+  "2439": {
+   "dark bluish grey": 1
+  },
+  "2444": {
+   "red": 2
+  },
+  "2495c01": {
+   "red": 1
+  },
+  "2540": {
+   "black": 1
+  },
+  "2555": {
+   "white": 1
+  },
+  "2780": {
+   "black": 2
+  },
+  "2921": {
+   "black": 2
+  },
+  "3002": {
+   "white": 1
+  },
+  "3003": {
+   "white": 1
+  },
+  "3004": {
+   "white": 2
+  },
+  "3005": {
+   "orange": 10,
+   "white": 4
+  },
+  "3009": {
+   "orange": 5,
+   "white": 2
+  },
+  "3010": {
+   "white": 3
+  },
+  "30162": {
+   "dark bluish grey": 2
+  },
+  "3020": {
+   "white": 5,
+   "orange": 2
+  },
+  "3021": {
+   "black": 1
+  },
+  "3022": {
+   "light bluish grey": 5
+  },
+  "30236": {
+   "light bluish grey": 1
+  },
+  "30237": {
+   "white": 2
+  },
+  "3024": {
+   "trans red": 2,
+   "trans yellow": 1
+  },
+  "3032": {
+   "orange": 2
+  },
+  "3033": {
+   "orange": 1
+  },
+  "30377": {
+   "black": 1
+  },
+  "30383": {
+   "dark bluish grey": 2
+  },
+  "3040b": {
+   "orange": 2
+  },
+  "30413": {
+   "dark bluish grey": 3
+  },
+  "30414": {
+   "dark bluish grey": 1
+  },
+  "3068b": {
+   "dark bluish grey": 1
+  },
+  "3069b": {
+   "trans yellow": 2
+  },
+  "32000": {
+   "white": 2
+  },
+  "32028": {
+   "white": 6
+  },
+  "3660b": {
+   "dark bluish grey": 4
+  },
+  "3665a": {
+   "white": 4
+  },
+  "3666": {
+   "orange": 4
+  },
+  "3794a": {
+   "white": 2
+  },
+  "3795": {
+   "orange": 3
+  },
+  "3829c01": {
+   "yellow": 1
+  },
+  "3836": {
+   "reddish brown": 1
+  },
+  "3837": {
+   "black": 1
+  },
+  "3937": {
+   "red": 2
+  },
+  "40620": {
+   "light bluish grey": 2
+  },
+  "4070": {
+   "light bluish grey": 2
+  },
+  "4079": {
+   "reddish brown": 1
+  },
+  "4176": {
+   "trans brown": 1
+  },
+  "4215b": {
+   "orange": 4
+  },
+  "4282": {
+   "dark bluish grey": 3
+  },
+  "43093": {
+   "blue": 2
+  },
+  "44567a": {
+   "light bluish grey": 2
+  },
+  "44570": {
+   "light bluish grey": 1
+  },
+  "4460a": {
+   "orange": 2
+  },
+  "4488": {
+   "black": 4
+  },
+  "4740": {
+   "dark bluish grey": 1
+  },
+  "4865a": {
+   "white": 2
+  },
+  "50745": {
+   "dark bluish grey": 4
+  },
+  "52031": {
+   "orange": 1
+  },
+  "54200": {
+   "dark bluish grey": 2,
+   "white": 2,
+   "trans yellow": 10
+  },
+  "55013": {
+   "dark bluish grey": 2
+  },
+  "6014a": {
+   "light bluish grey": 4
+  },
+  "6015": {
+   "rubber black": 4
+  },
+  "6091": {
+   "dark bluish grey": 2
+  },
+  "6134": {
+   "blue": 2
+  },
+  "6180": {
+   "black": 1
+  },
+  "6231": {
+   "white": 2
+  },
+  "6536": {
+   "black": 4
+  },
+  "6541": {
+   "light bluish grey": 2
+  },
+  "6636": {
+   "dark bluish grey": 4
+  }
+ }
+}

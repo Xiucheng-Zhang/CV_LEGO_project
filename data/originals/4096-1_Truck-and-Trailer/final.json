@@ -1,0 +1,142 @@
+{
+ "set_number": "4096-1",
+ "name": "Micro Wheels",
+ "kind": "truck",
+ "n": 118,
+ "stickers_removed": 0,
+ "parts_cut_as_separate": 0,
+ "set": {
+  "2412b": {
+   "black": 2
+  },
+  "2436a": {
+   "yellow": 1
+  },
+  "2877": {
+   "black": 1
+  },
+  "30027b": {
+   "yellow": 4
+  },
+  "30028b": {
+   "rubber black": 4
+  },
+  "3003": {
+   "yellow": 1
+  },
+  "3004": {
+   "yellow": 2,
+   "dark grey": 2
+  },
+  "3010": {
+   "yellow": 1
+  },
+  "3020": {
+   "black": 3,
+   "yellow": 3
+  },
+  "3021": {
+   "dark grey": 4,
+   "black": 2,
+   "yellow": 1
+  },
+  "3022": {
+   "yellow": 1,
+   "dark grey": 2
+  },
+  "3023b": {
+   "dark grey": 4,
+   "trans clear": 1
+  },
+  "3034": {
+   "dark grey": 1,
+   "black": 1
+  },
+  "3040b": {
+   "black": 2
+  },
+  "3062b": {
+   "light grey": 2
+  },
+  "3068b": {
+   "black": 1
+  },
+  "3069b": {
+   "black": 1
+  },
+  "3460": {
+   "yellow": 2
+  },
+  "3622": {
+   "dark grey": 2
+  },
+  "3623": {
+   "dark grey": 4,
+   "yellow": 2
+  },
+  "3641": {
+   "rubber black": 7
+  },
+  "3665a": {
+   "dark grey": 2
+  },
+  "3679": {
+   "light grey": 1
+  },
+  "3680": {
+   "yellow": 1
+  },
+  "3788": {
+   "yellow": 3
+  },
+  "3794a": {
+   "black": 2
+  },
+  "3795": {
+   "dark grey": 2
+  },
+  "3941": {
+   "light grey": 3
+  },
+  "3942c": {
+   "light grey": 1
+  },
+  "4081b": {
+   "yellow": 2,
+   "black": 2
+  },
+  "41855": {
+   "yellow": 1
+  },
+  "4589": {
+   "black": 2
+  },
+  "4592": {
+   "yellow": 2
+  },
+  "4593": {
+   "black": 2
+  },
+  "4600": {
+   "black": 3
+  },
+  "4624": {
+   "yellow": 7
+  },
+  "4865a": {
+   "black": 4
+  },
+  "6141": {
+   "trans red": 2,
+   "trans clear": 2,
+   "black": 2,
+   "red": 2
+  },
+  "6157": {
+   "dark grey": 2
+  },
+  "6231": {
+   "black": 4
+  }
+ }
+}

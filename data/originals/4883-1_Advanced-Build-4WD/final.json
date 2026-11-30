@@ -1,0 +1,136 @@
+{
+ "set_number": "4883-1",
+ "name": "Gear Grinders",
+ "kind": "car",
+ "n": 124,
+ "stickers_removed": 0,
+ "parts_cut_as_separate": 0,
+ "set": {
+  "2357": {
+   "black": 2
+  },
+  "2412b": {
+   "metallic silver": 1
+  },
+  "2431": {
+   "light bluish grey": 1
+  },
+  "2436a": {
+   "red": 2
+  },
+  "2444": {
+   "light bluish grey": 4
+  },
+  "2445": {
+   "black": 1
+  },
+  "2540": {
+   "black": 1
+  },
+  "2555": {
+   "light bluish grey": 4
+  },
+  "2780": {
+   "black": 4
+  },
+  "3004": {
+   "red": 2
+  },
+  "3005": {
+   "red": 6
+  },
+  "3010": {
+   "red": 2
+  },
+  "3020": {
+   "red": 1
+  },
+  "3022": {
+   "black": 2
+  },
+  "3023b": {
+   "light bluish grey": 4,
+   "trans clear": 2
+  },
+  "3024": {
+   "trans red": 2,
+   "red": 2
+  },
+  "3032": {
+   "dark bluish grey": 2,
+   "red": 3
+  },
+  "30374": {
+   "black": 2
+  },
+  "30383": {
+   "black": 4
+  },
+  "30391": {
+   "rubber black": 5
+  },
+  "3065": {
+   "trans brown": 2
+  },
+  "30663": {
+   "light bluish grey": 1
+  },
+  "3069b": {
+   "tan": 7
+  },
+  "3460": {
+   "red": 2
+  },
+  "3623": {
+   "red": 2
+  },
+  "3660b": {
+   "black": 4,
+   "red": 2
+  },
+  "3665a": {
+   "red": 4
+  },
+  "3666": {
+   "red": 2
+  },
+  "3710": {
+   "black": 2,
+   "red": 4
+  },
+  "3894": {
+   "dark bluish grey": 2
+  },
+  "4070": {
+   "red": 4
+  },
+  "4176": {
+   "trans brown": 1
+  },
+  "44302a": {
+   "tan": 4
+  },
+  "45677": {
+   "red": 3
+  },
+  "4623": {
+   "black": 1
+  },
+  "4864a": {
+   "trans brown": 4
+  },
+  "51377": {
+   "metallic silver": 5
+  },
+  "6141": {
+   "trans clear": 4,
+   "trans neon orange": 2
+  },
+  "6232": {
+   "dark bluish grey": 1
+  },
+  "6249": {
+   "dark bluish grey": 2
+  }
+ }
+}

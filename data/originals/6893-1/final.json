@@ -1,0 +1,155 @@
+{
+ "set_number": "6893-1",
+ "name": "Orion II Hyperspace",
+ "kind": "spaceship",
+ "n": 114,
+ "stickers_removed": 0,
+ "parts_cut_as_separate": 0,
+ "set": {
+  "2418a": {
+   "white": 2
+  },
+  "2419": {
+   "white": 3
+  },
+  "2420": {
+   "white": 2
+  },
+  "2432": {
+   "black": 1
+  },
+  "2433": {
+   "black": 2
+  },
+  "2443": {
+   "black": 2
+  },
+  "2444": {
+   "white": 2
+  },
+  "3005": {
+   "white": 8
+  },
+  "3020": {
+   "black": 1,
+   "white": 1
+  },
+  "3021": {
+   "white": 3,
+   "black": 2
+  },
+  "3022": {
+   "white": 2
+  },
+  "3023b": {
+   "white": 2
+  },
+  "3024": {
+   "trans red": 2,
+   "white": 2
+  },
+  "3034": {
+   "black": 2
+  },
+  "3039": {
+   "white": 2
+  },
+  "3040p32": {
+   "white": 2
+  },
+  "3069bp05": {
+   "white": 1
+  },
+  "3069bp06": {
+   "white": 2
+  },
+  "3070b": {
+   "trans red": 4,
+   "trans green": 2
+  },
+  "3623": {
+   "black": 2
+  },
+  "3666": {
+   "white": 2
+  },
+  "3710": {
+   "white": 3,
+   "black": 1
+  },
+  "3795": {
+   "white": 2
+  },
+  "3839b": {
+   "black": 2
+  },
+  "3937": {
+   "white": 2
+  },
+  "3938": {
+   "white": 2
+  },
+  "3939": {
+   "trans dark blue": 1
+  },
+  "3956": {
+   "white": 2
+  },
+  "3958": {
+   "black": 1
+  },
+  "3963": {
+   "black": 2
+  },
+  "4070": {
+   "white": 4
+  },
+  "4162": {
+   "white": 2
+  },
+  "4229": {
+   "black": 4,
+   "white": 2
+  },
+  "4275b": {
+   "black": 2
+  },
+  "4276b": {
+   "black": 2
+  },
+  "4286": {
+   "white": 2
+  },
+  "4287a": {
+   "white": 2
+  },
+  "4531": {
+   "white": 2
+  },
+  "4592": {
+   "black": 2
+  },
+  "4593": {
+   "black": 2
+  },
+  "4598": {
+   "white": 3
+  },
+  "4730": {
+   "white": 2
+  },
+  "4740": {
+   "trans red": 2,
+   "trans dark blue": 2
+  },
+  "4864a": {
+   "trans dark blue": 2
+  },
+  "4865ap06": {
+   "white": 2
+  },
+  "4871": {
+   "white": 1
+  }
+ }
+}

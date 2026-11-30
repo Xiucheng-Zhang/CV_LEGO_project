@@ -1,0 +1,146 @@
+{
+ "set_number": "6743-1",
+ "name": "Street Speeder",
+ "kind": "car",
+ "n": 130,
+ "stickers_removed": 0,
+ "parts_cut_as_separate": 0,
+ "set": {
+  "2412b": {
+   "black": 3
+  },
+  "2420": {
+   "green": 2
+  },
+  "2431": {
+   "white": 2
+  },
+  "2445": {
+   "dark bluish grey": 1
+  },
+  "2458": {
+   "light bluish grey": 4
+  },
+  "3001": {
+   "red": 1
+  },
+  "3004": {
+   "green": 4,
+   "reddish brown": 1,
+   "tan": 1
+  },
+  "3005": {
+   "green": 2,
+   "light bluish grey": 2
+  },
+  "3010": {
+   "light bluish grey": 1
+  },
+  "3020": {
+   "green": 2,
+   "black": 3
+  },
+  "3021": {
+   "light bluish grey": 1
+  },
+  "3022": {
+   "white": 2
+  },
+  "3023b": {
+   "light bluish grey": 2,
+   "green": 5,
+   "reddish brown": 4,
+   "red": 1,
+   "trans clear": 2
+  },
+  "3024": {
+   "reddish brown": 2,
+   "green": 6,
+   "trans clear": 2
+  },
+  "3032": {
+   "light bluish grey": 1
+  },
+  "3034": {
+   "green": 5
+  },
+  "3035": {
+   "light bluish grey": 1
+  },
+  "3040b": {
+   "light bluish grey": 2
+  },
+  "30414": {
+   "black": 2
+  },
+  "30648": {
+   "rubber black": 4
+  },
+  "3069b": {
+   "yellow": 2,
+   "tan": 1
+  },
+  "3070b": {
+   "trans red": 2,
+   "white": 2
+  },
+  "3460": {
+   "light bluish grey": 2,
+   "green": 2
+  },
+  "3623": {
+   "white": 4,
+   "green": 2
+  },
+  "3660b": {
+   "green": 1
+  },
+  "3665a": {
+   "green": 2
+  },
+  "3710": {
+   "light bluish grey": 2,
+   "black": 1
+  },
+  "3795": {
+   "dark bluish grey": 1
+  },
+  "4070": {
+   "reddish brown": 2
+  },
+  "4081b": {
+   "dark bluish grey": 2
+  },
+  "4085c": {
+   "black": 2
+  },
+  "41769": {
+   "green": 2
+  },
+  "41770": {
+   "green": 2
+  },
+  "4286": {
+   "green": 2
+  },
+  "48336": {
+   "black": 2
+  },
+  "50950": {
+   "white": 2,
+   "light bluish grey": 2
+  },
+  "54200": {
+   "trans orange": 2,
+   "trans clear": 4
+  },
+  "55981": {
+   "light bluish grey": 4
+  },
+  "6141": {
+   "dark bluish grey": 2,
+   "tan": 4,
+   "trans orange": 1
+  }
+ }
+}

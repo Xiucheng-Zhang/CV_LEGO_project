@@ -1,0 +1,123 @@
+{
+ "set_number": "40144-1",
+ "name": "Bricktober Toys R Us Store",
+ "kind": "building",
+ "n": 134,
+ "stickers_removed": 0,
+ "parts_cut_as_separate": 0,
+ "set": {
+  "15573": {
+   "light bluish grey": 2
+  },
+  "2420": {
+   "light bluish grey": 2,
+   "blue": 4
+  },
+  "2431": {
+   "yellow": 1,
+   "white": 1,
+   "blue": 1
+  },
+  "2780": {
+   "black": 2
+  },
+  "2877": {
+   "dark bluish grey": 1
+  },
+  "3001": {
+   "blue": 2
+  },
+  "3003": {
+   "black": 1
+  },
+  "3004": {
+   "blue": 2
+  },
+  "3005": {
+   "white": 3,
+   "yellow": 2
+  },
+  "3010": {
+   "white": 5,
+   "tan": 2
+  },
+  "3020": {
+   "white": 3
+  },
+  "3022": {
+   "dark bluish grey": 4
+  },
+  "3023b": {
+   "light bluish grey": 3,
+   "trans clear": 3,
+   "red": 1,
+   "blue": 7
+  },
+  "3024": {
+   "green": 3,
+   "trans clear": 14,
+   "yellow": 5
+  },
+  "3030": {
+   "black": 2
+  },
+  "30414": {
+   "blue": 2
+  },
+  "3069b": {
+   "tan": 3,
+   "dark bluish grey": 2,
+   "red": 1
+  },
+  "3070b": {
+   "light bluish grey": 5
+  },
+  "32000": {
+   "white": 2
+  },
+  "32028": {
+   "red": 3
+  },
+  "33291": {
+   "bright green": 1
+  },
+  "3623": {
+   "green": 4
+  },
+  "3666": {
+   "blue": 2
+  },
+  "3710": {
+   "dark bluish grey": 4,
+   "light bluish grey": 2,
+   "blue": 5
+  },
+  "3795": {
+   "white": 1
+  },
+  "54200": {
+   "trans clear": 2
+  },
+  "59900": {
+   "green": 2
+  },
+  "6141": {
+   "reddish brown": 2,
+   "lime": 1,
+   "pearl silver": 2
+  },
+  "63864": {
+   "dark bluish grey": 2,
+   "white": 4
+  },
+  "64644": {
+   "black": 1
+  },
+  "87079": {
+   "blue": 4
+  },
+  "98138": {
+   "pearl silver": 1
+  }
+ }
+}

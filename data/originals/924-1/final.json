@@ -1,0 +1,154 @@
+{
+ "set_number": "924-1",
+ "name": "Space Cruiser",
+ "kind": "spaceship",
+ "n": 140,
+ "stickers_removed": 0,
+ "parts_cut_as_separate": 0,
+ "set": {
+  "3003": {
+   "blue": 2
+  },
+  "3004": {
+   "blue": 5,
+   "trans yellow": 4
+  },
+  "3004p20": {
+   "blue": 2
+  },
+  "3004p90": {
+   "blue": 2
+  },
+  "3008": {
+   "blue": 2
+  },
+  "3009": {
+   "blue": 1
+  },
+  "3010": {
+   "blue": 3,
+   "trans yellow": 2
+  },
+  "3010p924": {
+   "blue": 2
+  },
+  "3020": {
+   "light grey": 3,
+   "blue": 6
+  },
+  "3021": {
+   "light grey": 3,
+   "blue": 2
+  },
+  "3022": {
+   "blue": 2
+  },
+  "3023b": {
+   "blue": 8
+  },
+  "3024": {
+   "trans green": 2,
+   "trans red": 2
+  },
+  "3027": {
+   "light grey": 1
+  },
+  "3030": {
+   "light grey": 3,
+   "trans yellow": 1
+  },
+  "3032": {
+   "light grey": 1
+  },
+  "3039p23": {
+   "light grey": 1
+  },
+  "3039p34": {
+   "light grey": 1
+  },
+  "3068b": {
+   "blue": 4
+  },
+  "3069b": {
+   "blue": 8
+  },
+  "3460": {
+   "light grey": 2,
+   "blue": 2
+  },
+  "3479": {
+   "light grey": 4,
+   "blue": 2
+  },
+  "3622": {
+   "blue": 2
+  },
+  "3623": {
+   "black": 2,
+   "yellow": 2,
+   "light grey": 2,
+   "blue": 2
+  },
+  "3660b": {
+   "blue": 2
+  },
+  "3665a": {
+   "blue": 2
+  },
+  "3666": {
+   "light grey": 2,
+   "blue": 1
+  },
+  "3710": {
+   "blue": 7
+  },
+  "3829c01": {
+   "light grey": 1
+  },
+  "3830": {
+   "blue": 2
+  },
+  "3831": {
+   "blue": 2
+  },
+  "3839a": {
+   "light grey": 1
+  },
+  "3933": {
+   "light grey": 3
+  },
+  "3934": {
+   "light grey": 3
+  },
+  "3937": {
+   "blue": 2
+  },
+  "3938": {
+   "blue": 2
+  },
+  "3939": {
+   "trans yellow": 2
+  },
+  "3939p91": {
+   "blue": 1
+  },
+  "3940b": {
+   "light grey": 4
+  },
+  "3941": {
+   "light grey": 2
+  },
+  "3943b": {
+   "light grey": 2
+  },
+  "3956": {
+   "blue": 2
+  },
+  "3958": {
+   "light grey": 2
+  },
+  "3963": {
+   "light grey": 2
+  }
+ }
+}

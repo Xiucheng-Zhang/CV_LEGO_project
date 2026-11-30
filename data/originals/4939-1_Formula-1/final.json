@@ -1,0 +1,132 @@
+{
+ "set_number": "4939-1",
+ "name": "Cool Cars",
+ "kind": "car",
+ "n": 131,
+ "stickers_removed": 0,
+ "parts_cut_as_separate": 0,
+ "set": {
+  "2412b": {
+   "black": 5,
+   "light bluish grey": 2
+  },
+  "2420": {
+   "yellow": 4
+  },
+  "2431": {
+   "yellow": 3
+  },
+  "2436a": {
+   "yellow": 2
+  },
+  "2445": {
+   "dark bluish grey": 1
+  },
+  "2458": {
+   "light bluish grey": 4
+  },
+  "3004": {
+   "black": 2
+  },
+  "3010": {
+   "yellow": 1
+  },
+  "3020": {
+   "dark bluish grey": 2,
+   "yellow": 2
+  },
+  "3021": {
+   "yellow": 2
+  },
+  "3022": {
+   "black": 3
+  },
+  "3023b": {
+   "dark bluish grey": 4,
+   "yellow": 5,
+   "dark red": 1
+  },
+  "3024": {
+   "dark red": 2,
+   "yellow": 8
+  },
+  "3034": {
+   "yellow": 1
+  },
+  "3035": {
+   "dark bluish grey": 1
+  },
+  "30414": {
+   "dark bluish grey": 2
+  },
+  "30648": {
+   "rubber black": 4
+  },
+  "3068b": {
+   "dark red": 1
+  },
+  "3069b": {
+   "dark bluish grey": 2
+  },
+  "3070b": {
+   "yellow": 2
+  },
+  "3298": {
+   "yellow": 1
+  },
+  "3623": {
+   "dark bluish grey": 4,
+   "yellow": 4
+  },
+  "3666": {
+   "dark bluish grey": 3,
+   "dark red": 1,
+   "yellow": 4
+  },
+  "3710": {
+   "yellow": 1
+  },
+  "3794a": {
+   "dark red": 1
+  },
+  "3795": {
+   "yellow": 1
+  },
+  "4070": {
+   "yellow": 8
+  },
+  "41769": {
+   "yellow": 1
+  },
+  "41770": {
+   "yellow": 1
+  },
+  "43722": {
+   "yellow": 1
+  },
+  "43723": {
+   "yellow": 1
+  },
+  "48336": {
+   "black": 2
+  },
+  "50950": {
+   "dark bluish grey": 2,
+   "yellow": 2
+  },
+  "54200": {
+   "yellow": 12,
+   "dark bluish grey": 3
+  },
+  "55981": {
+   "light bluish grey": 4
+  },
+  "6019": {
+   "yellow": 3
+  },
+  "6141": {
+   "black": 4,
+   "trans red": 1
+  }
+ }
+}

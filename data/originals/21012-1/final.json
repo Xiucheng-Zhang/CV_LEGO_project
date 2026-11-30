@@ -1,0 +1,149 @@
+{
+ "set_number": "21012-1",
+ "name": "Sydney Opera House",
+ "kind": "landmark",
+ "n": 270,
+ "stickers_removed": 0,
+ "parts_cut_as_separate": 0,
+ "set": {
+  "2420": {
+   "tan": 4,
+   "white": 6
+  },
+  "2431": {
+   "tan": 9
+  },
+  "3001": {
+   "tan": 3
+  },
+  "3003": {
+   "tan": 2
+  },
+  "3020": {
+   "black": 2,
+   "white": 1
+  },
+  "3021": {
+   "tan": 1
+  },
+  "3022": {
+   "tan": 1
+  },
+  "3023b": {
+   "white": 1,
+   "black": 4,
+   "tan": 3,
+   "trans brown": 11
+  },
+  "3024": {
+   "tan": 4,
+   "white": 2
+  },
+  "3032": {
+   "dark bluish grey": 2,
+   "tan": 2
+  },
+  "3034": {
+   "light bluish grey": 1,
+   "tan": 2
+  },
+  "30414": {
+   "tan": 2
+  },
+  "30602": {
+   "white": 1
+  },
+  "3068b": {
+   "tan": 16
+  },
+  "3069b": {
+   "tan": 22,
+   "white": 1
+  },
+  "3070b": {
+   "tan": 8
+  },
+  "32028": {
+   "dark tan": 1
+  },
+  "3300": {
+   "white": 1
+  },
+  "3456": {
+   "dark bluish grey": 2
+  },
+  "3460": {
+   "tan": 2
+  },
+  "3623": {
+   "tan": 2
+  },
+  "3666": {
+   "tan": 2
+  },
+  "3679": {
+   "light bluish grey": 2
+  },
+  "3680": {
+   "black": 2
+  },
+  "3710": {
+   "tan": 2,
+   "light bluish grey": 2
+  },
+  "3794a": {
+   "tan": 31
+  },
+  "3832": {
+   "black": 2
+  },
+  "3937": {
+   "white": 10
+  },
+  "3938": {
+   "light bluish grey": 6
+  },
+  "4162": {
+   "black": 1
+  },
+  "4162p0d": {
+   "black": 1
+  },
+  "4282": {
+   "black": 3
+  },
+  "43712": {
+   "white": 1
+  },
+  "44728": {
+   "tan": 2
+  },
+  "47753": {
+   "white": 4
+  },
+  "4865a": {
+   "trans brown": 3
+  },
+  "54200": {
+   "tan": 21,
+   "black": 1,
+   "white": 9,
+   "trans brown": 18
+  },
+  "6134": {
+   "light bluish grey": 4
+  },
+  "64225": {
+   "white": 4
+  },
+  "6636": {
+   "black": 8
+  },
+  "85984": {
+   "white": 10
+  },
+  "93273": {
+   "tan": 2
+  }
+ }
+}

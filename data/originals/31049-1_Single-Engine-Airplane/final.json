@@ -1,0 +1,155 @@
+{
+ "set_number": "31049-1",
+ "name": "Twin Spin Helicopter",
+ "kind": "plane",
+ "n": 131,
+ "stickers_removed": 0,
+ "parts_cut_as_separate": 0,
+ "set": {
+  "11477": {
+   "white": 2
+  },
+  "15535": {
+   "dark bluish grey": 2
+  },
+  "15540": {
+   "dark bluish grey": 2
+  },
+  "15573": {
+   "blue": 2
+  },
+  "17485": {
+   "yellow": 1
+  },
+  "2412b": {
+   "black": 6,
+   "yellow": 6
+  },
+  "2420": {
+   "blue": 2
+  },
+  "24316": {
+   "reddish brown": 1
+  },
+  "2654a": {
+   "white": 1
+  },
+  "2780": {
+   "black": 6
+  },
+  "3001": {
+   "red": 1
+  },
+  "3005": {
+   "white": 2
+  },
+  "3010": {
+   "white": 1
+  },
+  "3021": {
+   "black": 5
+  },
+  "3023b": {
+   "red": 3,
+   "white": 3
+  },
+  "30357": {
+   "black": 2
+  },
+  "30367c": {
+   "dark bluish grey": 1
+  },
+  "3037": {
+   "medium blue": 2
+  },
+  "3039": {
+   "trans clear": 2
+  },
+  "3065": {
+   "trans brown": 2
+  },
+  "32125": {
+   "light bluish grey": 1
+  },
+  "3666": {
+   "blue": 2
+  },
+  "3700": {
+   "blue": 5
+  },
+  "3709b": {
+   "blue": 5
+  },
+  "3710": {
+   "blue": 2,
+   "black": 7
+  },
+  "3832": {
+   "black": 4
+  },
+  "4032a": {
+   "red": 4
+  },
+  "4162": {
+   "black": 4
+  },
+  "41769": {
+   "blue": 1
+  },
+  "41770": {
+   "blue": 1
+  },
+  "43713": {
+   "white": 1
+  },
+  "43720": {
+   "medium blue": 1
+  },
+  "43721": {
+   "medium blue": 1
+  },
+  "43722": {
+   "black": 1
+  },
+  "43723": {
+   "black": 1
+  },
+  "44728": {
+   "white": 2
+  },
+  "51739": {
+   "blue": 1
+  },
+  "54200": {
+   "blue": 2,
+   "medium blue": 1
+  },
+  "60479": {
+   "black": 2
+  },
+  "60481a": {
+   "medium blue": 1
+  },
+  "60484": {
+   "dark bluish grey": 2
+  },
+  "6081": {
+   "medium blue": 4
+  },
+  "6141": {
+   "trans orange": 2,
+   "dark bluish grey": 4,
+   "trans green": 1,
+   "trans red": 1
+  },
+  "72454": {
+   "white": 2
+  },
+  "85984": {
+   "blue": 8
+  },
+  "93273": {
+   "blue": 2
+  }
+ }
+}

@@ -1,0 +1,94 @@
+{
+ "set_number": "21013-1",
+ "name": "Big Ben",
+ "kind": "landmark",
+ "n": 346,
+ "stickers_removed": 0,
+ "parts_cut_as_separate": 0,
+ "set": {
+  "2412b": {
+   "tan": 32
+  },
+  "2431": {
+   "light bluish grey": 3
+  },
+  "3004": {
+   "tan": 4
+  },
+  "3005": {
+   "tan": 27
+  },
+  "3021": {
+   "dark green": 2,
+   "tan": 18
+  },
+  "3022": {
+   "tan": 5
+  },
+  "3023b": {
+   "tan": 38
+  },
+  "3024": {
+   "dark bluish grey": 6,
+   "black": 1
+  },
+  "3033": {
+   "black": 2
+  },
+  "3044b": {
+   "dark bluish grey": 4
+  },
+  "3062b": {
+   "tan": 57
+  },
+  "3069b": {
+   "black": 4,
+   "dark bluish grey": 1,
+   "tan": 2
+  },
+  "3070b": {
+   "tan": 34,
+   "dark bluish grey": 8
+  },
+  "3622": {
+   "tan": 4
+  },
+  "3623": {
+   "tan": 14,
+   "dark bluish grey": 1
+  },
+  "3688": {
+   "dark bluish grey": 1
+  },
+  "3794b": {
+   "light bluish grey": 16
+  },
+  "4150p03": {
+   "white": 4
+  },
+  "4162": {
+   "black": 3,
+   "light bluish grey": 3
+  },
+  "4162p0g": {
+   "black": 1
+  },
+  "4733": {
+   "black": 9
+  },
+  "47905": {
+   "light bluish grey": 3
+  },
+  "59900": {
+   "tan": 5,
+   "dark bluish grey": 1
+  },
+  "6141": {
+   "tan": 24,
+   "dark bluish grey": 4
+  },
+  "87087": {
+   "white": 5
+  }
+ }
+}

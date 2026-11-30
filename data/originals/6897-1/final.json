@@ -1,0 +1,141 @@
+{
+ "set_number": "6897-1",
+ "name": "Rebel Hunter",
+ "kind": "spaceship",
+ "n": 109,
+ "stickers_removed": 0,
+ "parts_cut_as_separate": 0,
+ "set": {
+  "2357": {
+   "light grey": 2
+  },
+  "2412a": {
+   "black": 5
+  },
+  "2419": {
+   "black": 2
+  },
+  "2463": {
+   "trans green": 2
+  },
+  "2464": {
+   "red": 2
+  },
+  "2507": {
+   "trans green": 1
+  },
+  "2680a": {
+   "black": 4
+  },
+  "3001": {
+   "black": 1
+  },
+  "3002": {
+   "light grey": 2
+  },
+  "3004": {
+   "light grey": 2
+  },
+  "3009": {
+   "black": 2
+  },
+  "3020": {
+   "black": 1
+  },
+  "3022": {
+   "light grey": 1,
+   "red": 4
+  },
+  "3024": {
+   "black": 2
+  },
+  "3034": {
+   "light grey": 1
+  },
+  "3039pc3": {
+   "light grey": 1
+  },
+  "3068bp69": {
+   "black": 1
+  },
+  "3069bp15": {
+   "black": 2
+  },
+  "3479": {
+   "light grey": 1
+  },
+  "3623": {
+   "black": 4
+  },
+  "3665a": {
+   "black": 4
+  },
+  "3666": {
+   "light grey": 1
+  },
+  "3701": {
+   "light grey": 4
+  },
+  "3708": {
+   "black": 3
+  },
+  "3710": {
+   "black": 8,
+   "light grey": 1
+  },
+  "3713": {
+   "light grey": 3
+  },
+  "3830": {
+   "black": 6
+  },
+  "3831": {
+   "black": 6
+  },
+  "3839b": {
+   "black": 1
+  },
+  "3933": {
+   "black": 2
+  },
+  "3934": {
+   "black": 2
+  },
+  "3935": {
+   "light grey": 1
+  },
+  "3936": {
+   "light grey": 1
+  },
+  "3957a": {
+   "red": 2
+  },
+  "4081b": {
+   "black": 2
+  },
+  "4229": {
+   "black": 4
+  },
+  "4315": {
+   "black": 1
+  },
+  "4589": {
+   "red": 2
+  },
+  "4859": {
+   "black": 1
+  },
+  "6019": {
+   "black": 2
+  },
+  "6058": {
+   "light grey": 1
+  },
+  "6061b": {
+   "light grey": 3
+  },
+  "6143": {
+   "black": 5
+  }
+ }
+}

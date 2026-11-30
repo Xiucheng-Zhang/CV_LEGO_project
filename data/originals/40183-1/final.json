@@ -1,0 +1,109 @@
+{
+ "set_number": "40183-1",
+ "name": "Bricktober Town Hall",
+ "kind": "building",
+ "n": 150,
+ "stickers_removed": 0,
+ "parts_cut_as_separate": 0,
+ "set": {
+  "11211": {
+   "tan": 1
+  },
+  "15332": {
+   "white": 1
+  },
+  "2412b": {
+   "white": 1
+  },
+  "2431": {
+   "blue": 2
+  },
+  "2780": {
+   "black": 2
+  },
+  "2921": {
+   "tan": 4
+  },
+  "3003": {
+   "tan": 2
+  },
+  "3004": {
+   "tan": 4
+  },
+  "3005": {
+   "light bluish grey": 2,
+   "tan": 6
+  },
+  "3021": {
+   "tan": 6,
+   "white": 4
+  },
+  "3022": {
+   "tan": 2
+  },
+  "3023b": {
+   "green": 2,
+   "tan": 7
+  },
+  "3024": {
+   "tan": 8,
+   "trans clear": 16,
+   "white": 2
+  },
+  "3036": {
+   "black": 1
+  },
+  "30367b": {
+   "light bluish grey": 1
+  },
+  "3065": {
+   "trans clear": 4
+  },
+  "3070b": {
+   "light bluish grey": 8,
+   "tan": 2
+  },
+  "32000": {
+   "light bluish grey": 2
+  },
+  "32028": {
+   "white": 11
+  },
+  "33291": {
+   "bright green": 2
+  },
+  "33320": {
+   "dark bluish grey": 2
+  },
+  "3622": {
+   "light bluish grey": 2
+  },
+  "3666": {
+   "light bluish grey": 1
+  },
+  "3710": {
+   "light bluish grey": 3,
+   "dark bluish grey": 3
+  },
+  "3794b": {
+   "light bluish grey": 2,
+   "tan": 6
+  },
+  "4085c": {
+   "white": 6
+  },
+  "4150p03": {
+   "white": 1
+  },
+  "54200": {
+   "sand green": 14
+  },
+  "6141": {
+   "red": 2,
+   "light bluish grey": 4
+  },
+  "64644": {
+   "black": 1
+  }
+ }
+}

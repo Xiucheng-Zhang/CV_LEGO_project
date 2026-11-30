@@ -1,0 +1,244 @@
+{
+ "set_number": "744-1",
+ "name": "Universal Building Set",
+ "kind": "truck",
+ "n": 299,
+ "stickers_removed": 0,
+ "parts_cut_as_separate": 0,
+ "set": {
+  "3001": {
+   "yellow": 2
+  },
+  "3003": {
+   "yellow": 4
+  },
+  "3004": {
+   "yellow": 20
+  },
+  "3005": {
+   "yellow": 11
+  },
+  "3008": {
+   "yellow": 16
+  },
+  "3009": {
+   "yellow": 2
+  },
+  "3010": {
+   "yellow": 7
+  },
+  "3010p04": {
+   "yellow": 2
+  },
+  "3020": {
+   "black": 1,
+   "yellow": 4
+  },
+  "3021": {
+   "black": 2,
+   "yellow": 2
+  },
+  "3022": {
+   "black": 4,
+   "yellow": 3
+  },
+  "3023b": {
+   "black": 4,
+   "yellow": 4
+  },
+  "3024": {
+   "trans red": 4,
+   "trans yellow": 2,
+   "yellow": 4
+  },
+  "3030": {
+   "yellow": 2
+  },
+  "3032": {
+   "black": 1,
+   "yellow": 2
+  },
+  "3033": {
+   "yellow": 2
+  },
+  "3034": {
+   "yellow": 3,
+   "black": 5
+  },
+  "3035": {
+   "yellow": 2
+  },
+  "3036": {
+   "yellow": 2
+  },
+  "3039": {
+   "yellow": 2
+  },
+  "3040a": {
+   "yellow": 2
+  },
+  "3040b": {
+   "yellow": 2
+  },
+  "3062b": {
+   "trans red": 2,
+   "yellow": 2,
+   "black": 2
+  },
+  "3065": {
+   "trans dark blue": 6
+  },
+  "3067a": {
+   "trans dark blue": 2
+  },
+  "3069b": {
+   "yellow": 8
+  },
+  "3070b": {
+   "yellow": 1
+  },
+  "3127a": {
+   "light grey": 1
+  },
+  "3176": {
+   "black": 2
+  },
+  "3298": {
+   "yellow": 5
+  },
+  "3315": {
+   "black": 1
+  },
+  "3403": {
+   "black": 1
+  },
+  "3404": {
+   "black": 1
+  },
+  "3482": {
+   "light grey": 8
+  },
+  "3597": {
+   "black": 1
+  },
+  "3622": {
+   "yellow": 10
+  },
+  "3623": {
+   "black": 2,
+   "yellow": 6
+  },
+  "3634": {
+   "rubber black": 7,
+   "black": 1
+  },
+  "3648a": {
+   "light grey": 1
+  },
+  "3649": {
+   "light grey": 1
+  },
+  "3665a": {
+   "yellow": 8
+  },
+  "3666": {
+   "black": 1,
+   "yellow": 2
+  },
+  "3678a": {
+   "trans dark blue": 5
+  },
+  "3700": {
+   "yellow": 10
+  },
+  "3703": {
+   "yellow": 2
+  },
+  "3705": {
+   "black": 1
+  },
+  "3706": {
+   "black": 2
+  },
+  "3710": {
+   "yellow": 2
+  },
+  "3713": {
+   "light grey": 4
+  },
+  "3738": {
+   "yellow": 1
+  },
+  "3747a": {
+   "yellow": 5
+  },
+  "3749": {
+   "light grey": 7
+  },
+  "3794b": {
+   "yellow": 1
+  },
+  "3795": {
+   "black": 5,
+   "yellow": 4
+  },
+  "3830": {
+   "yellow": 1
+  },
+  "3831": {
+   "yellow": 1
+  },
+  "3832": {
+   "yellow": 6,
+   "black": 4
+  },
+  "3839b": {
+   "black": 2
+  },
+  "3841": {
+   "dark grey": 1
+  },
+  "3895": {
+   "yellow": 2
+  },
+  "3900": {
+   "black": 2
+  },
+  "3937": {
+   "light grey": 2
+  },
+  "3938": {
+   "light grey": 2
+  },
+  "3939": {
+   "trans dark blue": 1
+  },
+  "3941": {
+   "light grey": 2
+  },
+  "3956": {
+   "black": 4
+  },
+  "3963": {
+   "light grey": 2
+  },
+  "4006": {
+   "black": 1
+  },
+  "4070": {
+   "yellow": 6
+  },
+  "4085a": {
+   "light grey": 2
+  },
+  "4185b": {
+   "light grey": 1
+  },
+  "581c01": {
+   "yellow": 1
+  },
+  "73037": {
+   "yellow": 2
+  }
+ }
+}

@@ -1,0 +1,20 @@
+#!/usr/bin/env python3
+"""`validate`: rebuild the model from build.py, run the official checks, print the report.
+Exits 0 only when every check passes. Also writes model.mpd beside build.py."""
+
+import json
+import os
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+import checks  # noqa: E402
+import client  # noqa: E402
+
+work = Path(os.environ.get("BUDGET_WORK") or Path.cwd()).resolve()
+report = checks.public(checks.judge(work, int(os.environ["BUDGET_LIMIT"])))
+source = work / "build.py"
+client.ask({"kind": "snapshot", "source": source.read_text(errors="replace") if source.exists() else "",
+            "report": report}, wait=False)
+print(json.dumps({k: v for k, v in report.items() if k not in ("build_sha256", "seconds")}, indent=1))
+sys.exit(0 if report["ok"] else 1)

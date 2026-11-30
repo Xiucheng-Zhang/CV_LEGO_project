@@ -1,0 +1,205 @@
+{
+ "set_number": "7631-1",
+ "name": "Dump Truck",
+ "kind": "truck",
+ "n": 166,
+ "stickers_removed": 0,
+ "parts_cut_as_separate": 0,
+ "set": {
+  "2357": {
+   "yellow": 2
+  },
+  "2412b": {
+   "dark bluish grey": 4
+  },
+  "2436a": {
+   "yellow": 1
+  },
+  "2444": {
+   "yellow": 4
+  },
+  "2445": {
+   "black": 1
+  },
+  "2780": {
+   "black": 8
+  },
+  "3001": {
+   "blue": 1
+  },
+  "3003": {
+   "dark bluish grey": 1
+  },
+  "3008": {
+   "yellow": 2
+  },
+  "3009": {
+   "yellow": 1
+  },
+  "3010": {
+   "yellow": 2
+  },
+  "30157a": {
+   "dark bluish grey": 3
+  },
+  "3020": {
+   "yellow": 2
+  },
+  "3022": {
+   "red": 1,
+   "dark bluish grey": 2,
+   "yellow": 2
+  },
+  "3023b": {
+   "light bluish grey": 6
+  },
+  "3024": {
+   "yellow": 2
+  },
+  "30294c01": {
+   "dark bluish grey": 2
+  },
+  "3031": {
+   "dark bluish grey": 2
+  },
+  "3032": {
+   "yellow": 4
+  },
+  "3039": {
+   "dark bluish grey": 1
+  },
+  "3068b": {
+   "yellow": 2,
+   "dark bluish grey": 2
+  },
+  "3069b": {
+   "yellow": 3
+  },
+  "3070b": {
+   "trans red": 2
+  },
+  "32028": {
+   "black": 1
+  },
+  "32059": {
+   "yellow": 1
+  },
+  "32316": {
+   "yellow": 2
+  },
+  "32530": {
+   "dark bluish grey": 2
+  },
+  "3460": {
+   "dark bluish grey": 1
+  },
+  "3639": {
+   "dark bluish grey": 1
+  },
+  "3640": {
+   "dark bluish grey": 1
+  },
+  "3666": {
+   "yellow": 4
+  },
+  "3701": {
+   "yellow": 2
+  },
+  "3710": {
+   "yellow": 4
+  },
+  "3794a": {
+   "black": 4
+  },
+  "3823": {
+   "trans brown": 1
+  },
+  "3829c01": {
+   "red": 1
+  },
+  "3832": {
+   "dark bluish grey": 1
+  },
+  "3839b": {
+   "black": 1
+  },
+  "4070": {
+   "yellow": 6
+  },
+  "4079": {
+   "black": 1
+  },
+  "4085c": {
+   "yellow": 2
+  },
+  "4274": {
+   "light bluish grey": 8
+  },
+  "4286": {
+   "yellow": 2
+  },
+  "44728": {
+   "dark bluish grey": 1,
+   "yellow": 2
+  },
+  "4477": {
+   "dark bluish grey": 2
+  },
+  "4735": {
+   "black": 2
+  },
+  "4856": {
+   "yellow": 1
+  },
+  "4864b": {
+   "trans brown": 2
+  },
+  "4865a": {
+   "yellow": 3
+  },
+  "50950": {
+   "yellow": 2
+  },
+  "52107": {
+   "black": 2
+  },
+  "54200": {
+   "yellow": 4,
+   "trans clear": 2
+  },
+  "55981": {
+   "yellow": 6
+  },
+  "56891": {
+   "rubber black": 6
+  },
+  "58176": {
+   "trans orange": 2
+  },
+  "60478": {
+   "yellow": 2
+  },
+  "6081": {
+   "yellow": 1
+  },
+  "6091": {
+   "yellow": 2
+  },
+  "61409b": {
+   "dark bluish grey": 2
+  },
+  "6141": {
+   "black": 6,
+   "trans red": 2
+  },
+  "6179": {
+   "yellow": 1
+  },
+  "62361": {
+   "yellow": 2
+  },
+  "62531": {
+   "yellow": 2
+  }
+ }
+}

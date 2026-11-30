@@ -1,0 +1,94 @@
+{
+ "set_number": "40181-1",
+ "name": "Bricktober Pizza Place",
+ "kind": "building",
+ "n": 107,
+ "stickers_removed": 0,
+ "parts_cut_as_separate": 0,
+ "set": {
+  "11211": {
+   "red": 1
+  },
+  "11477": {
+   "green": 2,
+   "red": 1,
+   "white": 5
+  },
+  "15533": {
+   "medium nougat": 2
+  },
+  "2431": {
+   "yellow": 3
+  },
+  "2780": {
+   "black": 2
+  },
+  "3005": {
+   "medium nougat": 3,
+   "trans clear": 3
+  },
+  "3023b": {
+   "reddish brown": 1,
+   "red": 4,
+   "trans clear": 4
+  },
+  "3024": {
+   "light bluish grey": 4,
+   "green": 1,
+   "red": 5,
+   "trans clear": 9,
+   "white": 2
+  },
+  "3036": {
+   "black": 1
+  },
+  "3070b": {
+   "reddish brown": 1,
+   "light bluish grey": 8,
+   "white": 2
+  },
+  "32000": {
+   "dark bluish grey": 2
+  },
+  "33291": {
+   "bright green": 4
+  },
+  "3623": {
+   "green": 1
+  },
+  "3666": {
+   "light bluish grey": 2
+  },
+  "3710": {
+   "light bluish grey": 4,
+   "red": 5
+  },
+  "3795": {
+   "light bluish grey": 3
+  },
+  "4150p02": {
+   "yellow": 1
+  },
+  "4740": {
+   "red": 1
+  },
+  "49668": {
+   "white": 1
+  },
+  "61409b": {
+   "dark bluish grey": 1
+  },
+  "6141": {
+   "yellow": 2
+  },
+  "64644": {
+   "black": 3
+  },
+  "98138": {
+   "orange": 2
+  },
+  "98283": {
+   "medium nougat": 11
+  }
+ }
+}

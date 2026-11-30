@@ -1,0 +1,121 @@
+{
+ "set_number": "392-1",
+ "name": "Formula 1",
+ "kind": "car",
+ "n": 194,
+ "stickers_removed": 0,
+ "parts_cut_as_separate": 0,
+ "set": {
+  "3001": {
+   "blue": 4,
+   "yellow": 2
+  },
+  "3003": {
+   "blue": 1
+  },
+  "3004": {
+   "yellow": 2
+  },
+  "3005": {
+   "blue": 2,
+   "yellow": 4
+  },
+  "3007": {
+   "blue": 2
+  },
+  "3008": {
+   "yellow": 2
+  },
+  "3009": {
+   "blue": 2
+  },
+  "3010": {
+   "blue": 4,
+   "yellow": 1
+  },
+  "3020": {
+   "blue": 8
+  },
+  "3021": {
+   "blue": 6,
+   "yellow": 4
+  },
+  "3022": {
+   "blue": 3
+  },
+  "3023b": {
+   "blue": 25,
+   "yellow": 10,
+   "trans clear": 2
+  },
+  "3024": {
+   "blue": 15,
+   "yellow": 2,
+   "trans clear": 2
+  },
+  "3029": {
+   "blue": 2
+  },
+  "3030": {
+   "blue": 2
+  },
+  "3031": {
+   "blue": 3
+  },
+  "3032": {
+   "blue": 1,
+   "yellow": 1
+  },
+  "3034": {
+   "blue": 11
+  },
+  "3036": {
+   "blue": 1
+  },
+  "3037": {
+   "yellow": 2,
+   "blue": 2
+  },
+  "3039": {
+   "yellow": 1
+  },
+  "3062a": {
+   "yellow": 12,
+   "blue": 3
+  },
+  "3063b": {
+   "yellow": 4
+  },
+  "3068b": {
+   "blue": 4
+  },
+  "3297": {
+   "blue": 2,
+   "trans clear": 1
+  },
+  "3298": {
+   "blue": 1
+  },
+  "3460": {
+   "blue": 2
+  },
+  "3475a": {
+   "yellow": 2
+  },
+  "3482": {
+   "red": 10
+  },
+  "3634": {
+   "rubber black": 10
+  },
+  "3707": {
+   "white": 4
+  },
+  "3709a": {
+   "light grey": 4
+  },
+  "585": {
+   "red": 6
+  }
+ }
+}

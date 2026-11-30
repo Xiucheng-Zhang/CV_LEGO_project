@@ -1,0 +1,163 @@
+{
+ "set_number": "1484-1",
+ "name": "Weetabix Town House",
+ "kind": "building",
+ "n": 146,
+ "stickers_removed": 0,
+ "parts_cut_as_separate": 0,
+ "set": {
+  "2341": {
+   "red": 1
+  },
+  "2343": {
+   "trans clear": 1
+  },
+  "2435": {
+   "green": 1
+  },
+  "2439": {
+   "dark grey": 1
+  },
+  "3001": {
+   "yellow": 2
+  },
+  "3003": {
+   "blue": 1,
+   "yellow": 4
+  },
+  "3003pe2": {
+   "yellow": 1
+  },
+  "3004": {
+   "yellow": 6,
+   "blue": 2,
+   "red": 3
+  },
+  "3005": {
+   "yellow": 1,
+   "red": 2
+  },
+  "3008": {
+   "yellow": 4,
+   "white": 2
+  },
+  "3009": {
+   "yellow": 9,
+   "red": 1
+  },
+  "3010": {
+   "white": 4,
+   "red": 3
+  },
+  "3020": {
+   "light grey": 2,
+   "white": 2
+  },
+  "3022": {
+   "red": 2,
+   "black": 2
+  },
+  "3023b": {
+   "yellow": 3,
+   "red": 2
+  },
+  "3034": {
+   "yellow": 2,
+   "blue": 2
+  },
+  "3037": {
+   "red": 3
+  },
+  "3038": {
+   "red": 3
+  },
+  "3039": {
+   "red": 4,
+   "white": 2
+  },
+  "3040b": {
+   "red": 7
+  },
+  "3041": {
+   "red": 4
+  },
+  "3062b": {
+   "black": 1,
+   "light grey": 1
+  },
+  "3069bp01": {
+   "white": 3
+  },
+  "3185": {
+   "red": 6
+  },
+  "3186": {
+   "red": 2
+  },
+  "3187": {
+   "red": 2
+  },
+  "3622": {
+   "red": 2
+  },
+  "3660b": {
+   "yellow": 5,
+   "red": 1
+  },
+  "3665a": {
+   "yellow": 2,
+   "red": 4
+  },
+  "3741ac01": {
+   "blue": 1,
+   "yellow": 1
+  },
+  "3747a": {
+   "blue": 2
+  },
+  "3855b": {
+   "trans clear": 2
+  },
+  "3857": {
+   "green": 1
+  },
+  "3899": {
+   "blue": 1
+  },
+  "4033": {
+   "white": 2
+  },
+  "4079": {
+   "white": 2
+  },
+  "4345ap03": {
+   "yellow": 1
+  },
+  "4346p03": {
+   "yellow": 1
+  },
+  "4445": {
+   "red": 2
+  },
+  "4447": {
+   "white": 2
+  },
+  "4448": {
+   "trans clear": 2
+  },
+  "4486c01": {
+   "white": 2
+  },
+  "4599a": {
+   "red": 1
+  },
+  "4740": {
+   "trans red": 1,
+   "dark grey": 1
+  },
+  "6141": {
+   "trans yellow": 2,
+   "black": 1
+  }
+ }
+}

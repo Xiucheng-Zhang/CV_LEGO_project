@@ -1,0 +1,74 @@
+{
+ "set_number": "544-1",
+ "name": "Basic Set",
+ "kind": "building",
+ "n": 107,
+ "stickers_removed": 0,
+ "parts_cut_as_separate": 0,
+ "set": {
+  "3001": {
+   "white": 2,
+   "red": 4,
+   "yellow": 7,
+   "blue": 5
+  },
+  "3002": {
+   "red": 3,
+   "yellow": 4,
+   "blue": 4
+  },
+  "3003": {
+   "white": 2,
+   "red": 4,
+   "blue": 4,
+   "yellow": 4
+  },
+  "3004": {
+   "white": 1,
+   "red": 6,
+   "yellow": 8,
+   "blue": 6
+  },
+  "3005": {
+   "red": 6
+  },
+  "3008": {
+   "red": 2
+  },
+  "3009": {
+   "red": 2
+  },
+  "3010": {
+   "red": 3,
+   "yellow": 4,
+   "blue": 4
+  },
+  "3297": {
+   "red": 2
+  },
+  "3298": {
+   "red": 4
+  },
+  "3299": {
+   "red": 1
+  },
+  "3300": {
+   "red": 2
+  },
+  "3853": {
+   "white": 3
+  },
+  "3854": {
+   "white": 6
+  },
+  "3856": {
+   "green": 2
+  },
+  "3861c": {
+   "white": 1
+  },
+  "3867": {
+   "green": 1
+  }
+ }
+}

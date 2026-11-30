@@ -1,0 +1,214 @@
+{
+ "set_number": "31025-1",
+ "name": "Mountain Hut",
+ "kind": "building",
+ "n": 310,
+ "stickers_removed": 0,
+ "parts_cut_as_separate": 0,
+ "set": {
+  "15573": {
+   "white": 2
+  },
+  "2357": {
+   "reddish brown": 5,
+   "dark bluish grey": 2,
+   "light bluish grey": 1
+  },
+  "2412b": {
+   "dark bluish grey": 4
+  },
+  "2420": {
+   "reddish brown": 2
+  },
+  "2921": {
+   "tan": 2
+  },
+  "3002": {
+   "reddish brown": 2
+  },
+  "3003": {
+   "dark bluish grey": 1,
+   "reddish brown": 2
+  },
+  "3004": {
+   "light bluish grey": 10,
+   "reddish brown": 22
+  },
+  "3005": {
+   "light bluish grey": 5,
+   "reddish brown": 7,
+   "dark bluish grey": 3
+  },
+  "3008": {
+   "dark bluish grey": 1
+  },
+  "3009": {
+   "reddish brown": 2,
+   "light bluish grey": 3
+  },
+  "30145": {
+   "light bluish grey": 1
+  },
+  "3020": {
+   "reddish brown": 1,
+   "light bluish grey": 2,
+   "tan": 1,
+   "blue": 4
+  },
+  "3022": {
+   "light bluish grey": 4,
+   "blue": 1
+  },
+  "3023b": {
+   "light bluish grey": 10,
+   "reddish brown": 10,
+   "tan": 6,
+   "lime": 6,
+   "green": 4
+  },
+  "3024": {
+   "white": 4,
+   "green": 4
+  },
+  "3037": {
+   "dark red": 2
+  },
+  "3039": {
+   "dark bluish grey": 3,
+   "dark red": 1
+  },
+  "3040b": {
+   "dark bluish grey": 7,
+   "red": 1,
+   "white": 1,
+   "green": 4
+  },
+  "3062b": {
+   "dark brown": 8,
+   "trans yellow": 2,
+   "tan": 2
+  },
+  "3068bp71": {
+   "dark tan": 1
+  },
+  "3070b": {
+   "red": 2
+  },
+  "3297": {
+   "dark red": 8
+  },
+  "3298": {
+   "red": 5
+  },
+  "3622": {
+   "light bluish grey": 6,
+   "reddish brown": 8
+  },
+  "3623": {
+   "reddish brown": 1
+  },
+  "3666": {
+   "tan": 1
+  },
+  "3710": {
+   "reddish brown": 9,
+   "green": 4
+  },
+  "3795": {
+   "green": 1,
+   "tan": 4
+  },
+  "3830": {
+   "black": 2
+  },
+  "3831": {
+   "black": 2
+  },
+  "4032a": {
+   "black": 1,
+   "white": 4
+  },
+  "4070": {
+   "tan": 10
+  },
+  "4161": {
+   "dark red": 3
+  },
+  "4286": {
+   "red": 4
+  },
+  "44728": {
+   "tan": 1
+  },
+  "4529": {
+   "black": 1
+  },
+  "4733": {
+   "black": 2
+  },
+  "4740": {
+   "black": 1
+  },
+  "47905": {
+   "reddish brown": 1
+  },
+  "54200": {
+   "white": 1
+  },
+  "59900": {
+   "dark bluish grey": 1
+  },
+  "60475b": {
+   "black": 2
+  },
+  "60592c01": {
+   "tan": 1
+  },
+  "60594": {
+   "tan": 2
+  },
+  "60596": {
+   "tan": 1
+  },
+  "60608": {
+   "medium blue": 4
+  },
+  "60623": {
+   "medium blue": 1
+  },
+  "6083": {
+   "light bluish grey": 2
+  },
+  "60849": {
+   "black": 1
+  },
+  "61252": {
+   "yellow": 1
+  },
+  "6141": {
+   "yellow": 6,
+   "lime": 7,
+   "black": 7,
+   "trans neon orange": 4,
+   "reddish brown": 1,
+   "green": 3,
+   "trans light blue": 2,
+   "tan": 6
+  },
+  "6143": {
+   "dark bluish grey": 1
+  },
+  "6636": {
+   "reddish brown": 2
+  },
+  "91405": {
+   "bright green": 1
+  },
+  "92438": {
+   "bright green": 1
+  },
+  "98283": {
+   "dark bluish grey": 5
+  }
+ }
+}

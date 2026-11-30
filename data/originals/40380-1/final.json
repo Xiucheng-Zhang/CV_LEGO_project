@@ -1,0 +1,153 @@
+{
+ "set_number": "40380-1",
+ "name": "Sheep",
+ "kind": "figure",
+ "n": 192,
+ "stickers_removed": 0,
+ "parts_cut_as_separate": 0,
+ "set": {
+  "11476": {
+   "light bluish grey": 2
+  },
+  "11477": {
+   "light bluish grey": 2,
+   "coral": 4
+  },
+  "15429": {
+   "white": 1
+  },
+  "15573": {
+   "light bluish grey": 2
+  },
+  "22885": {
+   "white": 8,
+   "tan": 9,
+   "red": 1
+  },
+  "2431": {
+   "black": 1
+  },
+  "24947": {
+   "yellow": 1,
+   "red": 1
+  },
+  "3003": {
+   "orange": 2,
+   "bright pink": 1
+  },
+  "3004": {
+   "light bluish grey": 2
+  },
+  "3020": {
+   "white": 5
+  },
+  "3021": {
+   "white": 2,
+   "light bluish grey": 2
+  },
+  "3022": {
+   "white": 4
+  },
+  "3023b": {
+   "bright pink": 2,
+   "lime": 2
+  },
+  "3024": {
+   "white": 1
+  },
+  "3031": {
+   "white": 3
+  },
+  "30367b": {
+   "medium azure": 1,
+   "dark turquoise": 1
+  },
+  "3040b": {
+   "dark bluish grey": 1
+  },
+  "30565": {
+   "lime": 2
+  },
+  "3062b": {
+   "green": 1
+  },
+  "32607": {
+   "bright green": 1
+  },
+  "34103": {
+   "light bluish grey": 1
+  },
+  "3623": {
+   "light bluish grey": 2,
+   "white": 2
+  },
+  "3666": {
+   "black": 1
+  },
+  "3710": {
+   "white": 5,
+   "light bluish grey": 1
+  },
+  "3941": {
+   "yellow": 2
+  },
+  "3958": {
+   "black": 1
+  },
+  "4032a": {
+   "dark purple": 2,
+   "dark bluish grey": 2,
+   "orange": 1
+  },
+  "41740": {
+   "black": 1
+  },
+  "4477": {
+   "black": 1
+  },
+  "4733": {
+   "lime": 1
+  },
+  "49307": {
+   "white": 4
+  },
+  "49668": {
+   "bright light orange": 4
+  },
+  "54200": {
+   "light bluish grey": 2
+  },
+  "60478": {
+   "light bluish grey": 2
+  },
+  "61252": {
+   "light bluish grey": 2
+  },
+  "6141": {
+   "white": 38,
+   "orange": 6
+  },
+  "85984": {
+   "light bluish grey": 1
+  },
+  "87079": {
+   "light bluish grey": 1,
+   "black": 1
+  },
+  "93552p03": {
+   "reddish brown": 1
+  },
+  "95343": {
+   "reddish brown": 1
+  },
+  "98138": {
+   "white": 37
+  },
+  "98138pz1": {
+   "black": 2
+  },
+  "99780": {
+   "white": 2
+  }
+ }
+}
