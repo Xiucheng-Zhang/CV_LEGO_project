@@ -33,6 +33,7 @@ import re
 import shutil
 import signal
 import subprocess
+import sys
 import tempfile
 import time
 from concurrent.futures import ThreadPoolExecutor
@@ -44,33 +45,44 @@ import task as T
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 VENV = ROOT / ".venv-brick"
-PY = VENV / "bin" / "python"
+IS_WIN = os.name == "nt"
+IS_WIN = os.name == "nt"
+PY = VENV / ("Scripts/python.exe" if IS_WIN else "bin/python")
 TOOLS = HERE / "agent_tools"
 RUNS = ROOT / "data" / "budget_runs"
-BLENDER = "/Applications/Blender.app/Contents/MacOS/Blender"
+BLENDER = os.environ.get("BLENDER") or (
+    "/Applications/Blender.app/Contents/MacOS/Blender" if sys.platform == "darwin" else "blender"
+)
 PASS_ON = ("HOME", "USER", "LOGNAME", "TMPDIR", "LANG", "LC_ALL", "LC_CTYPE", "TERM",
+           "USERPROFILE", "APPDATA", "LOCALAPPDATA", "SYSTEMROOT", "COMSPEC", "TEMP", "TMP", "PATHEXT",
+           "OPENAI_API_KEY", "PYTHONUTF8",
            "HTTPS_PROXY", "HTTP_PROXY", "ALL_PROXY", "NO_PROXY", "https_proxy", "http_proxy", "all_proxy", "no_proxy")
 
 
 def base_env(parts: Path, guide=None) -> dict:
     """The environment of the agent and of the judging: nothing of this machine's beyond what is needed to run."""
-    first = f"{TOOLS}:{VENV / 'bin'}"
+    sep = ";" if IS_WIN else ":"
+    bin_dir = VENV / ("Scripts" if IS_WIN else "bin")
+    first = f"{TOOLS}{sep}{bin_dir}"
     if guide == "grid":                       # the `compare` command belongs to the grid target only
-        first = f"{HERE / 'agent_tools_grid'}:{first}"
+        first = f"{HERE / 'agent_tools_grid'}{sep}{first}"
     env = {k: os.environ[k] for k in PASS_ON if k in os.environ}
-    env.update(PATH=f"{first}:/usr/bin:/bin:/usr/sbin:/sbin", BUDGET_PATH=first, VIRTUAL_ENV=str(VENV),
-               SHELL="/bin/zsh", ZDOTDIR=str(HERE / "shell"), PYTHONDONTWRITEBYTECODE="1",
+    sys_path = os.environ.get("PATH", "") if IS_WIN else "/usr/bin:/bin:/usr/sbin:/sbin"
+    env.update(PATH=f"{first}{sep}{sys_path}", BUDGET_PATH=first, VIRTUAL_ENV=str(VENV),
+               PYTHONDONTWRITEBYTECODE="1", PYTHONUTF8="1",
                BRICKAGENT_SET=str(parts), BRICKAGENT_LDRAW=str(T.LDRAW))
+    if not IS_WIN:
+        env.update(SHELL="/bin/zsh", ZDOTDIR=str(HERE / "shell"))
     return env
 
 
 def agent_env(work: Path, queue: Path, lim: int, guide=None) -> dict:
-    return dict(base_env(work / "original" / "parts.json", guide), BRICKAGENT_VIEWER=str(HERE / "viewer_client.py"),
+    return dict(base_env(work / "original" / "parts.json", guide), BRICKAGENT_VIEWER=str(HERE / "viewer_client.cmd"),
                 BUDGET_QUEUE=str(queue), BUDGET_WORK=str(work), BUDGET_LIMIT=str(lim))
 
 
 def run_agent(a, work: Path, log: Path, text: str, queue: Path, lim: int) -> dict:
-    cmd = [a.codex, "exec", "--ignore-user-config", "--skip-git-repo-check", "--ephemeral", "-s", "workspace-write",
+    cmd = [a.codex, "exec", "--ignore-user-config", "--skip-git-repo-check", "--ephemeral", "-s", "danger-full-access" if IS_WIN else "workspace-write",
            "-C", str(work), "-m", a.model, "-c", f'model_reasoning_effort="{a.effort}"', "-c", 'web_search="disabled"',
            "-c", 'shell_environment_policy.inherit="all"', "--json", "-o", str(log / "last.txt"), "-"]
     t0 = time.time()
@@ -84,11 +96,11 @@ def run_agent(a, work: Path, log: Path, text: str, queue: Path, lim: int) -> dic
             p.wait(timeout=a.timeout)
         except subprocess.TimeoutExpired:
             status = "timeout"
-            os.killpg(p.pid, signal.SIGTERM)
+            p.terminate() if IS_WIN else p.terminate() if IS_WIN else os.killpg(p.pid, signal.SIGTERM)
             try:
                 p.wait(timeout=10)
             except subprocess.TimeoutExpired:
-                os.killpg(p.pid, signal.SIGKILL)
+                p.kill() if IS_WIN else p.kill() if IS_WIN else os.killpg(p.pid, signal.SIGKILL)
                 p.wait()
     if status == "ok" and p.returncode:
         status = f"exit {p.returncode}"
@@ -140,7 +152,7 @@ def judge(a, d: Path, work: Path, parts: Path, lim: int) -> dict:
     snap = d / "judge"
     T.remove(snap)
     shutil.copytree(work, snap / "ws", ignore=shutil.ignore_patterns("__pycache__"))
-    cmd = [a.codex, "sandbox", "-c", 'sandbox_mode="workspace-write"', "--", str(PY), str(HERE / "checks.py"),
+    cmd = [a.codex, "sandbox", "-c", 'sandbox_mode="danger-full-access"' if IS_WIN else 'sandbox_mode="workspace-write"', "--", str(PY), str(HERE / "checks.py"),
            str(snap / "ws"), "--limit", str(lim), "--flat", str(snap / "model.ldr")]
     try:
         p = subprocess.run(cmd, env=base_env(parts), capture_output=True, text=True, timeout=900, cwd=snap)
@@ -161,8 +173,16 @@ def render(d: Path) -> bool:
     shutil.rmtree(out, ignore_errors=True)
     if not flat.exists():
         return False
-    p = subprocess.run([BLENDER, "-b", "-P", str(ROOT / "render_omr.py"), "--", "--model", str(flat), "--out", str(out),
-                        "--no-steps", "--no-lines"], capture_output=True, text=True, cwd=ROOT)
+    try:
+        p = subprocess.run([BLENDER, "-b", "-P", str(ROOT / "render_omr.py"), "--", "--model", str(flat), "--out", str(out),
+                            "--no-steps", "--no-lines"], capture_output=True, text=True, cwd=ROOT)
+    except OSError as exc:
+        (d / "judge" / "blender.log").write_text(
+            f"Could not start Blender ({BLENDER}): {exc}\n"
+            "Set BLENDER to the executable path or add Blender to PATH.\n",
+            encoding="utf-8",
+        )
+        return False
     ok = (out / "final" / "view_0.png").exists()
     if not ok:
         (d / "judge" / "blender.log").write_text(p.stdout[-4000:] + "\n--- stderr\n" + p.stderr[-4000:])
@@ -284,7 +304,7 @@ def main():
     ap.add_argument("--jobs", type=int, default=1, help="runs at the same time")
     ap.add_argument("--chain", action="store_true", help="do an original's limits one after another; a later one is "
                     "given the earlier results")
-    ap.add_argument("--codex", default="/Applications/ChatGPT.app/Contents/Resources/codex-cli/bin/codex")
+    ap.add_argument("--codex", help="Path to the Codex CLI (defaults to codex on PATH)")
     ap.add_argument("--guide", choices=("grid", "blocks", "boxes"), help="extra material in target/: 'boxes' = the original as N one-colour boxes (parts_boxes.py); 'blocks' = the original's "
                     "look after a fixed blur, merged into as many one-colour areas as the limit (blocks3d.py); 'grid' = "
                     "the earlier coarse-grid target with the `compare` command (coarse.py)")
@@ -296,7 +316,17 @@ def main():
     if a.page:
         print(page(a.tag))
         return
-    a.codex_version = subprocess.run([a.codex, "--version"], capture_output=True, text=True).stdout.strip()
+    if a.codex is None:
+        a.codex = shutil.which("codex")
+        if a.codex is None and sys.platform == "darwin":
+            a.codex = shutil.which("/Applications/ChatGPT.app/Contents/Resources/codex-cli/bin/codex")
+        if a.codex is None:
+            ap.error("Codex CLI was not found on PATH. Pass its executable path with --codex.")
+    try:
+        version = subprocess.run([a.codex, "--version"], capture_output=True, text=True, check=True)
+    except (OSError, subprocess.CalledProcessError) as exc:
+        ap.error(f"Could not run {a.codex!r} --version: {exc}")
+    a.codex_version = version.stdout.strip()
     levels = [lv for lv in a.levels.split(",") if lv]
     order = [lv for lv, _ in T.LEVELS]
     jobs = []
