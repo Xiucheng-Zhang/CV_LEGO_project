@@ -46,7 +46,6 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 VENV = ROOT / ".venv-brick"
 IS_WIN = os.name == "nt"
-IS_WIN = os.name == "nt"
 PY = VENV / ("Scripts/python.exe" if IS_WIN else "bin/python")
 TOOLS = HERE / "agent_tools"
 RUNS = ROOT / "data" / "budget_runs"
@@ -289,7 +288,7 @@ def page(tag: str) -> Path:
              "document.querySelectorAll('img[data-base]').forEach(i=>i.onclick=()=>{d.innerHTML='<div>'+[0,1,2,3].map("
              "k=>`<img src=\"${i.dataset.base}/view_${k}.png\">`).join('')+'</div>';d.showModal()});d.onclick=()=>d.close();</script>")
     out = RUNS / tag / "index.html"
-    out.write_text("\n".join(p))
+    out.write_text("\n".join(p), encoding="utf-8")
     return out
 
 
@@ -304,7 +303,7 @@ def main():
     ap.add_argument("--jobs", type=int, default=1, help="runs at the same time")
     ap.add_argument("--chain", action="store_true", help="do an original's limits one after another; a later one is "
                     "given the earlier results")
-    ap.add_argument("--codex", help="Path to the Codex CLI (defaults to codex on PATH)")
+    ap.add_argument("--codex", default="/Applications/ChatGPT.app/Contents/Resources/codex-cli/bin/codex", help="Path to the Codex CLI (defaults to codex on PATH)")
     ap.add_argument("--guide", choices=("grid", "blocks", "boxes"), help="extra material in target/: 'boxes' = the original as N one-colour boxes (parts_boxes.py); 'blocks' = the original's "
                     "look after a fixed blur, merged into as many one-colour areas as the limit (blocks3d.py); 'grid' = "
                     "the earlier coarse-grid target with the `compare` command (coarse.py)")
