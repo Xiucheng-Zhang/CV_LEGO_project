@@ -41,19 +41,17 @@ import time
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
+import ask
 import outside
 import task as T
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
-VENV = ROOT / ".venv-brick"
 IS_WIN = os.name == "nt"
-PY = VENV / ("Scripts/python.exe" if IS_WIN else "bin/python")
+PY = Path(sys.executable)
 TOOLS = HERE / "agent_tools"
 RUNS = ROOT / "data" / "budget_runs"
-BLENDER = os.environ.get("BLENDER") or (
-    "/Applications/Blender.app/Contents/MacOS/Blender" if sys.platform == "darwin" else "blender"
-)
+BLENDER = T.BLENDER
 PASS_ON = ("HOME", "USER", "LOGNAME", "TMPDIR", "LANG", "LC_ALL", "LC_CTYPE", "TERM",
            "USERPROFILE", "APPDATA", "LOCALAPPDATA", "SYSTEMROOT", "COMSPEC", "TEMP", "TMP", "PATHEXT",
            "OPENAI_API_KEY", "PYTHONUTF8",
@@ -62,10 +60,10 @@ PASS_ON = ("HOME", "USER", "LOGNAME", "TMPDIR", "LANG", "LC_ALL", "LC_CTYPE", "T
 
 def base_env(parts: Path) -> dict:
     """The environment of the agent and of the judging: nothing of this machine's beyond what is needed to run."""
-    first = f"{TOOLS}:{VENV / 'bin'}"
+    first = os.pathsep.join((str(TOOLS), str(PY.parent)))
     env = {k: os.environ[k] for k in PASS_ON if k in os.environ}
     sys_path = os.environ.get("PATH", "") if IS_WIN else "/usr/bin:/bin:/usr/sbin:/sbin"
-    env.update(PATH=f"{first}{sep}{sys_path}", BUDGET_PATH=first, VIRTUAL_ENV=str(VENV),
+    env.update(PATH=os.pathsep.join((first, sys_path)), BUDGET_PATH=first, VIRTUAL_ENV=sys.prefix, BUDGET_PYTHON=str(PY),
                PYTHONDONTWRITEBYTECODE="1", PYTHONUTF8="1",
                BRICKAGENT_SET=str(parts), BRICKAGENT_LDRAW=str(T.LDRAW))
     if not IS_WIN:
@@ -74,7 +72,8 @@ def base_env(parts: Path) -> dict:
 
 
 def agent_env(work: Path, queue: Path, lim: int) -> dict:
-    return dict(base_env(work / "original" / "parts.json"), BRICKAGENT_VIEWER=str(HERE / "viewer_client.py"),
+    viewer = HERE / ("viewer_client.cmd" if IS_WIN else "viewer_client.py")
+    return dict(base_env(work / "original" / "parts.json"), BRICKAGENT_VIEWER=str(viewer),
                 BUDGET_QUEUE=str(queue), BUDGET_WORK=str(work), BUDGET_LIMIT=str(lim))
 
 
@@ -85,19 +84,19 @@ def run_agent(a, work: Path, log: Path, text: str, queue: Path, lim: int) -> dic
     t0 = time.time()
     status = "ok"
     with open(log / "events.jsonl", "w") as out, open(log / "stderr.txt", "w") as err:
-        p = subprocess.Popen(cmd, stdin=subprocess.PIPE, stdout=out, stderr=err, text=True,
-                             env=agent_env(work, queue, lim), start_new_session=True)
+        p = subprocess.Popen(cmd, stdin=subprocess.PIPE, stdout=out, stderr=err, encoding="utf-8",
+                             env=agent_env(work, queue, lim), start_new_session=not IS_WIN)
         p.stdin.write(text)
         p.stdin.close()
         try:
             p.wait(timeout=a.timeout)
         except subprocess.TimeoutExpired:
             status = "timeout"
-            p.terminate() if IS_WIN else p.terminate() if IS_WIN else os.killpg(p.pid, signal.SIGTERM)
+            p.terminate() if IS_WIN else os.killpg(p.pid, signal.SIGTERM)
             try:
                 p.wait(timeout=10)
             except subprocess.TimeoutExpired:
-                p.kill() if IS_WIN else p.kill() if IS_WIN else os.killpg(p.pid, signal.SIGKILL)
+                p.kill() if IS_WIN else os.killpg(p.pid, signal.SIGKILL)
                 p.wait()
     if status == "ok" and p.returncode:
         status = f"exit {p.returncode}"
@@ -109,7 +108,7 @@ def read_log(log: Path, work: Path) -> dict:
     this machine it has no business with (other runs, the source data)."""
     usage, commands, elsewhere = None, 0, []
     own = str(work)
-    for line in open(log / "events.jsonl"):
+    for line in (log / "events.jsonl").read_text(encoding="utf-8", errors="replace").splitlines():
         try:
             ev = json.loads(line)
         except ValueError:
@@ -140,7 +139,7 @@ def read_history(hist: Path, work: Path) -> dict:
         last_ok = bool(rep.get("ok"))
         final = work / "build.py"
         checked = final.exists() and rep.get("build_sha256") == hashlib.sha256(final.read_bytes()).hexdigest()
-    return {"validates": kinds.count("snapshot"), "renders": sum(k in ("sheet", "angle", "view") for k in kinds),
+    return {"validates": kinds.count("snapshot"), "renders": sum(k in ("sheet", "angle", "view", "comparison") for k in kinds),
             "last_validate_ok": last_ok, "final_source_was_validated": checked}
 
 
@@ -152,14 +151,16 @@ def judge(a, d: Path, work: Path, parts: Path, lim: int) -> dict:
     cmd = [a.codex, "sandbox", "-c", 'sandbox_mode="danger-full-access"' if IS_WIN else 'sandbox_mode="workspace-write"', "--", str(PY), str(HERE / "checks.py"),
            str(snap / "ws"), "--limit", str(lim), "--flat", str(snap / "model.ldr")]
     try:
-        p = subprocess.run(cmd, env=base_env(parts), capture_output=True, text=True, timeout=900, cwd=snap)
-        (snap / "checks.log").write_text(p.stdout + "\n--- stderr\n" + p.stderr)
+        p = subprocess.run(cmd, env=base_env(parts), capture_output=True, encoding="utf-8", errors="replace",
+                           timeout=900, cwd=snap)
+        (snap / "checks.log").write_text(p.stdout + "\n--- stderr\n" + p.stderr, encoding="utf-8")
     except subprocess.TimeoutExpired:
         return {"ok": False, "checks": [{"name": "other", "passed": False, "detail": "judging timed out"}]}
     try:
         rep = json.load(open(snap / "ws" / "validation.json"))
     except Exception as exc:  # noqa: BLE001
-        return {"ok": False, "checks": [{"name": "other", "passed": False, "detail": f"no report: {exc}"}]}
+        return {"ok": False, "checks": [{"name": "other", "passed": False,
+                                         "detail": f"no validation report: {exc}; see judge/checks.log"}]}
     shutil.copy(snap / "ws" / "validation.json", snap / "validation.json")
     return {k: v for k, v in rep.items() if k != "brickagent"}
 
@@ -172,7 +173,7 @@ def render(d: Path) -> bool:
         return False
     try:
         p = subprocess.run([BLENDER, "-b", "-P", str(ROOT / "render_omr.py"), "--", "--model", str(flat), "--out", str(out),
-                            "--no-steps", "--no-lines"], capture_output=True, text=True, cwd=ROOT)
+                            "--no-steps", "--no-lines"], capture_output=True, encoding="utf-8", errors="replace", cwd=ROOT)
     except OSError as exc:
         (d / "judge" / "blender.log").write_text(
             f"Could not start Blender ({BLENDER}): {exc}\n"
@@ -182,8 +183,42 @@ def render(d: Path) -> bool:
         return False
     ok = (out / "final" / "view_0.png").exists()
     if not ok:
-        (d / "judge" / "blender.log").write_text(p.stdout[-4000:] + "\n--- stderr\n" + p.stderr[-4000:])
+        (d / "judge" / "blender.log").write_text(p.stdout[-4000:] + "\n--- stderr\n" + p.stderr[-4000:], encoding="utf-8")
     return ok
+
+
+def recover_checkpoint(a, d: Path, work: Path, parts: Path, lim: int) -> tuple[dict, str] | None:
+    """Try up to three distinct passing snapshots, newest first, through the official judge."""
+    source = work / "build.py"
+    seen = {source.read_bytes()} if source.exists() else set()
+    attempts = 0
+    with tempfile.TemporaryDirectory(prefix=".checkpoint-", dir=d, ignore_cleanup_errors=True) as tmp:
+        retry = Path(tmp)
+        candidate = retry / "candidate"
+        shutil.copytree(work, candidate, ignore=shutil.ignore_patterns("__pycache__", "build.py"))
+        try:
+            for report in sorted((d / "history").glob("*.report.json"), reverse=True):
+                if not json.loads(report.read_text(encoding="utf-8")).get("ok"):
+                    continue
+                checkpoint = report.with_suffix("").with_suffix(".build.py")
+                content = checkpoint.read_bytes()
+                if content in seen:
+                    continue
+                seen.add(content)
+                attempts += 1
+                (candidate / "build.py").write_bytes(content)
+                checked = judge(a, retry, candidate, parts, lim)
+                if checked.get("ok") and (retry / "judge" / "model.ldr").is_file():
+                    T.remove(d / "judge")
+                    (retry / "judge").replace(d / "judge")
+                    source.write_bytes(content)
+                    return checked, checkpoint.name
+                if attempts == 3:
+                    break
+        finally:
+            T.remove(candidate)
+            T.remove(retry / "judge")
+    return None
 
 
 def run_one(a, file: str, lv: str, f: dict, earlier: tuple = ()) -> dict:
@@ -202,7 +237,7 @@ def run_one(a, file: str, lv: str, f: dict, earlier: tuple = ()) -> dict:
         log.mkdir(parents=True)
         if a.reference:
             T.add_reference(work, lim)
-        (log / "prompt.md").write_text(T.prompt(f, lv, earlier, a.reference, a.plan))
+        (log / "prompt.md").write_text(T.prompt(f, lv, earlier, a.reference, a.plan, a.multiview), encoding="utf-8")
     if a.prepare:
         print(f"[{file}] {lv}: prepared {work}", flush=True)
         return {}
@@ -210,14 +245,15 @@ def run_one(a, file: str, lv: str, f: dict, earlier: tuple = ()) -> dict:
         print(f"[{file}] {lv}: no workspace", flush=True)
         return {}
     res = json.load(open(rp)) if rp.exists() else {}
-    res.update(file=file, level=lv, limit=lim, earlier=list(earlier), reference=a.reference, plan=a.plan)
+    res.update(file=file, level=lv, limit=lim, earlier=list(earlier), reference=a.reference, plan=a.plan,
+               multiview=a.multiview)
     if not a.no_agent:
         print(f"[{file}] {lv}: agent, limit {lim}", flush=True)
         queue = Path(tempfile.mkdtemp(prefix="budget-queue-"))
         server = outside.Outside(queue, work, hist, T.LDRAW)
         server.start()
         try:
-            agent = run_agent(a, work, log, (log / "prompt.md").read_text(), queue, lim)
+            agent = run_agent(a, work, log, (log / "prompt.md").read_text(encoding="utf-8"), queue, lim)
         finally:
             server.close()
             shutil.rmtree(queue, ignore_errors=True)
@@ -225,7 +261,12 @@ def run_one(a, file: str, lv: str, f: dict, earlier: tuple = ()) -> dict:
         res.update(agent=agent, model=a.model, effort=a.effort, timeout=a.timeout, codex=a.codex_version,
                    started=time.strftime("%Y-%m-%d %H:%M", time.localtime(time.time() - agent["seconds"])),
                    prompt_sha256=hashlib.sha256((log / "prompt.md").read_bytes()).hexdigest())
-    res["judge"] = judge(a, d, work, base / "original" / "parts.json", lim)
+    parts = base / "original" / "parts.json"
+    res["judge"] = judge(a, d, work, parts, lim)
+    if a.multiview and not a.no_agent and not res["judge"].get("ok"):
+        recovered = recover_checkpoint(a, d, work, parts, lim)
+        if recovered:
+            res["judge"], res["recovered_checkpoint"] = recovered
     res["rendered"] = render(d)
     json.dump(res, open(rp, "w"), indent=1)
     j = res["judge"]
@@ -302,15 +343,16 @@ def main():
     ap.add_argument("--jobs", type=int, default=1, help="runs at the same time")
     ap.add_argument("--chain", action="store_true", help="do an original's limits one after another; a later one is "
                     "given the earlier results")
-    ap.add_argument("--codex", default="/Applications/ChatGPT.app/Contents/Resources/codex-cli/bin/codex", help="Path to the Codex CLI (defaults to codex on PATH)")
+    ap.add_argument("--codex", help="Path to the Codex CLI (defaults to codex on PATH)")
     ap.add_argument("--guide", choices=("grid", "blocks", "boxes"), help="extra material in target/: 'boxes' = the original as N one-colour boxes (parts_boxes.py); 'blocks' = the original's "
                     "look after a fixed blur, merged into as many one-colour areas as the limit (blocks3d.py); 'grid' = "
                     "the earlier coarse-grid target with the `compare` command (coarse.py)")
-    ap.add_argument("--codex", default="/Applications/ChatGPT.app/Contents/Resources/codex-cli/bin/codex")
     ap.add_argument("--plan", action="store_true", help="the task text also gives the order of work: describe the "
                     "original as a thing, decide from the description what to build, build, check against it")
     ap.add_argument("--reference", action="store_true", help="also give the agent the reference picture: the original "
                     "as at most N one-colour boxes, N being the part limit (reference.py)")
+    ap.add_argument("--multiview", action="store_true",
+                    help="allocate parts by visible feature, then validate and compare candidates across eight views")
     ap.add_argument("--prepare", action="store_true", help="no model call: make the workspaces and prompts only")
     ap.add_argument("--no-agent", action="store_true", help="no model call: judge and render what is in the workspaces")
     ap.add_argument("--redo", action="store_true", help="run again what already has a result")
@@ -319,17 +361,18 @@ def main():
     if a.page:
         print(page(a.tag))
         return
-    if a.codex is None:
-        a.codex = shutil.which("codex")
-        if a.codex is None and sys.platform == "darwin":
-            a.codex = shutil.which("/Applications/ChatGPT.app/Contents/Resources/codex-cli/bin/codex")
+    if not a.prepare and a.codex is None:
+        a.codex = ask.codex_command()
         if a.codex is None:
             ap.error("Codex CLI was not found on PATH. Pass its executable path with --codex.")
-    try:
-        version = subprocess.run([a.codex, "--version"], capture_output=True, text=True, check=True)
-    except (OSError, subprocess.CalledProcessError) as exc:
-        ap.error(f"Could not run {a.codex!r} --version: {exc}")
-    a.codex_version = version.stdout.strip()
+    if not a.prepare:
+        if a.codex:
+            a.codex = shutil.which(a.codex) or a.codex
+        try:
+            version = subprocess.run([a.codex, "--version"], capture_output=True, text=True, check=True)
+        except (OSError, subprocess.CalledProcessError) as exc:
+            ap.error(f"Could not run {a.codex!r} --version: {exc}")
+        a.codex_version = version.stdout.strip()
     levels = [lv for lv in a.levels.split(",") if lv]
     order = [lv for lv, _ in T.LEVELS]
     jobs = []
@@ -358,4 +401,7 @@ def main():
 
 
 if __name__ == "__main__":
+    # BrickNet reads its UTF-8 catalog using Python's default text encoding.
+    if IS_WIN and not sys.flags.utf8_mode:
+        raise SystemExit(subprocess.call([sys.executable, "-X", "utf8", *sys.argv]))
     main()

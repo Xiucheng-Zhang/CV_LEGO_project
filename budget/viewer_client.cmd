@@ -1,2 +1,3 @@
 @echo off
-"%VIRTUAL_ENV%\Scripts\python.exe" "%~dp0viewer_client.py" %*
+if not defined BUDGET_PYTHON set "BUDGET_PYTHON=python"
+"%BUDGET_PYTHON%" "%~dp0viewer_client.py" %*

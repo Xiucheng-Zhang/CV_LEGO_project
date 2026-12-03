@@ -118,6 +118,52 @@ cd budget
 
 Lists are kept in `data/features/<file>/list.json`, answers next to each design under `data/budget_runs/`.
 
+### Multi-view redesign benchmark
+
+`run_pilot.py --multiview` asks the agent to allocate pieces to distinctive features and a connected core, then
+validate and compare two layouts or a substantial revision. `render --compare` shows the original and candidate
+side by side at the eight evaluation angles. The official judge still rebuilds the final source and enforces
+the same inventory, budget, connectivity, joins, collisions, and stability checks. If the final build fails,
+the pilot tries up to three previous passing snapshots through the official judge. Generation uses the original
+and its inventory. The feature checklist and pairwise answers are used only during evaluation.
+
+From the repository root, activate the BrickAgent environment and enter `budget`. On macOS with Bash:
+
+```bash
+source .venv-brick/bin/activate
+cd budget
+```
+
+On Windows with PowerShell:
+
+```powershell
+. .\.venv-brick\Scripts\Activate.ps1
+Set-Location budget
+```
+
+The benchmark commands are identical in both shells. With the existing `plain` and `guided` results for
+`6695-1` and its reviewed, frozen feature list, run the following:
+
+```text
+python run_pilot.py --tag multiview --multiview --originals 6695-1 --levels quarter,eighth
+python features.py views --tag plain --levels quarter,eighth
+python features.py views --tag guided --levels quarter,eighth
+python features.py views --tag multiview --levels quarter,eighth
+python features.py judge --tag plain --levels quarter,eighth --name multiview_bench --send
+python features.py judge --tag guided --levels quarter,eighth --name multiview_bench --send
+python features.py judge --tag multiview --levels quarter,eighth --name multiview_bench --send
+python features_compare.py --a plain --b multiview --name multiview_bench
+python features_compare.py --a guided --b multiview --name multiview_bench
+python pairs.py ask --tags plain guided multiview --levels quarter,eighth --send
+python pairs.py fit --tags plain guided multiview --levels quarter,eighth
+```
+
+The pilot and `--send` commands use the model. Check that every pilot result passes the official judge and
+each render command reports `failed: none`. Feature and pairwise comparisons omit invalid designs, so report
+the legal completion count alongside the scores. `6695-1` is a smoke benchmark. To measure improvement across
+originals, rerun all three methods on the same held-out originals and budgets, review and freeze their feature
+lists once, and compare matched results at each budget. Keep the model, effort, and time limit fixed.
+
 The repository holds the lists of the 30 originals of the pilot (850 lines), the ones its scores were computed
 with. Their status is `filtered`: a person has not yet read them and frozen them, so the pilot was judged with
 `--allow-unfrozen`.

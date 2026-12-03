@@ -90,7 +90,7 @@ def page(a) -> None:
         shutil.copy(P.sheet(F.ORIGINAL_VIEWS / it["file"] / "views"), out / "img" / f"{k:03d}_o.jpg")
         shutil.copy(P.sheet(F.design_dir(it["left"], it["file"], it["level"]) / "views"), out / "img" / f"{k:03d}_l.jpg")
         shutil.copy(P.sheet(F.design_dir(it["right"], it["file"], it["level"]) / "views"), out / "img" / f"{k:03d}_r.jpg")
-    (out / "index.html").write_text(PAGE.replace("__N__", str(len(items))).replace("__NAME__", a.name))
+    (out / "index.html").write_text(PAGE.replace("__N__", str(len(items))).replace("__NAME__", a.name), encoding="utf-8")
     KEYS.mkdir(parents=True, exist_ok=True)
     json.dump({"name": a.name, "tags": a.tags, "items": items}, open(KEYS / f"{a.name}.json", "w"), indent=1)
     print(f"wrote {out / 'index.html'}: {len(items)} pairs; key in {KEYS / (a.name + '.json')}")

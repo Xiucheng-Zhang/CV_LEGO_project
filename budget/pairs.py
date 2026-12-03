@@ -44,11 +44,12 @@ Answer with exactly one character, A or B.
 def sheet(folder: Path) -> Path:
     """The eight views of a model tiled into one picture, four in a row."""
     dest = folder / "sheet.jpg"
-    if not dest.exists():
-        ims = [Image.open(p).convert("RGB").resize((640, 480)) for p in F.pictures(folder)]
+    pictures = F.need_views(folder, str(folder))
+    if not dest.exists() or any(p.stat().st_mtime_ns > dest.stat().st_mtime_ns for p in pictures):
         s = Image.new("RGB", (2560, 960), "white")
-        for k, im in enumerate(ims):
-            s.paste(im, ((k % 4) * 640, (k // 4) * 480))
+        for k, p in enumerate(pictures):
+            with Image.open(p) as im:
+                s.paste(im.convert("RGB").resize((640, 480)), ((k % 4) * 640, (k // 4) * 480))
         s.save(dest, quality=88)
     return dest
 
@@ -80,12 +81,15 @@ def cmd_plan(a) -> None:
 
 def cmd_ask(a) -> None:
     jobs = [j for j in plan(a) if a.redo or not (folder(a, *j) / "answer.json").exists()]
+    folders = {F.ORIGINAL_VIEWS / f / "views" for f, _, _ in jobs}
+    folders.update(F.design_dir(t, f, lv) / "views" for f, x, y in jobs for t, lv in (x, y))
+    sheets = {path: sheet(path) for path in sorted(folders)}
 
     def one(job) -> bool:
         f, x, y = job
         keep = folder(a, f, x, y)
-        images = [sheet(F.ORIGINAL_VIEWS / f / "views"), sheet(F.design_dir(x[0], f, x[1]) / "views"),
-                  sheet(F.design_dir(y[0], f, y[1]) / "views")]
+        images = [sheets[F.ORIGINAL_VIEWS / f / "views"], sheets[F.design_dir(x[0], f, x[1]) / "views"],
+                  sheets[F.design_dir(y[0], f, y[1]) / "views"]]
         if a.send:
             res = A.ask(PROMPT, images, keep, model=a.model, effort=a.effort)
             reply = res["reply"] if res["status"] == "ok" else None

@@ -4,6 +4,7 @@
     render                           render.png: the four views that original/views.png shows of the original
     render --az A --el E             view.png: one view from that angle
     render --az A --el E --original  view.png: the original from that angle
+    render --compare                 comparison.png: eight original/candidate view pairs
 """
 
 import argparse
@@ -21,14 +22,17 @@ ap = argparse.ArgumentParser(prog="render", description=__doc__, formatter_class
 ap.add_argument("--az", type=float)
 ap.add_argument("--el", type=float)
 ap.add_argument("--original", action="store_true")
+ap.add_argument("--compare", action="store_true")
 a = ap.parse_args()
+if a.compare and (a.original or a.az is not None or a.el is not None):
+    ap.error("--compare takes no other options")
 if (a.az is None) != (a.el is None):
     ap.error("give --az and --el together")
 if a.original and a.az is None:
     ap.error("--original needs --az and --el; original/views.png already shows the four standard views")
 
 work = Path(os.environ.get("BUDGET_WORK") or Path.cwd()).resolve()
-with tempfile.TemporaryDirectory(prefix="budget-render-") as tmp:
+with tempfile.TemporaryDirectory(prefix="budget-render-", dir=work if a.compare else None) as tmp:
     if a.original:
         model = work / "original" / "model.mpd"
     else:
@@ -38,7 +42,11 @@ with tempfile.TemporaryDirectory(prefix="budget-render-") as tmp:
         os.chdir(work)
         with redirect_stdout(sys.stderr):
             model = b.write(ba.rebuild(work), Path(tmp) / "model.mpd")
-    if a.az is None:
+    if a.compare:
+        out = work / "comparison.png"
+        out.unlink(missing_ok=True)
+        res = client.ask({"kind": "comparison", "model": str(model), "out": str(out)}, timeout=600)
+    elif a.az is None:
         out = work / "render.png"
         res = client.ask({"kind": "sheet", "model": str(model), "out": str(out)})
     else:

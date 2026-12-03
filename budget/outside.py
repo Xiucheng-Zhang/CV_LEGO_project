@@ -26,6 +26,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 VIEWS = (30, 120, 210, 300)  # az of the four standard views, degrees
 EL = 25
+EVALUATION_ANGLES = ((35, 32), (125, 32), (215, 32), (305, 32), (0, 8), (90, 8), (180, 8), (270, 8))
 TILE = (800, 560)
 SINGLE = (1000, 700)
 
@@ -54,6 +55,33 @@ def sheet(model: Path, out: Path, ldraw: Path) -> subprocess.CompletedProcess:
                 return p
         return subprocess.run(["node", str(HERE / "sheet.mjs"), str(viewer_dir()), str(out), *map(str, tiles)],
                               capture_output=True, text=True, timeout=60)
+
+
+def comparison(model: Path, original: Path, out: Path, ldraw: Path, cache: Path, stop: threading.Event) -> dict:
+    """Render eight matched rows with the original on the left and the candidate on the right."""
+    from PIL import Image, ImageDraw
+
+    size = (480, 336)
+    canvas = Image.new("RGB", (2 * size[0], (size[1] + 22) * len(EVALUATION_ANGLES)), "white")
+    draw = ImageDraw.Draw(canvas)
+    with tempfile.TemporaryDirectory(prefix="budget-comparison-") as tmp:
+        for i, (az, el) in enumerate(EVALUATION_ANGLES):
+            y = i * (size[1] + 22)
+            for col, (source, tile) in enumerate(((original, cache / f"original-{i}.png"),
+                                                   (model, Path(tmp) / f"{i}.png"))):
+                if not tile.is_file():
+                    if stop.is_set():
+                        return {"returncode": 1, "stderr": "comparison canceled because the run ended"}
+                    p = node_view(source, tile, az, el, size, ldraw)
+                    if p.returncode or not tile.is_file():
+                        tile.unlink(missing_ok=True)
+                        return {"returncode": 1, "stderr": p.stderr[-4000:] or "renderer did not create an image"}
+                with Image.open(tile) as im:
+                    canvas.paste(im.convert("RGB"), (col * size[0], y + 22))
+                label = ("Original", "Candidate")[col]
+                draw.text((col * size[0] + 8, y + 4), f"{label}   az {az} / el {el}", fill="black")
+    canvas.save(out)
+    return {"returncode": 0, "stderr": ""}
 
 
 class Outside(threading.Thread):
@@ -115,7 +143,7 @@ class Outside(threading.Thread):
     def handle(self, kind: str, r: dict) -> dict:
         if kind == "snapshot":
             self.n += 1
-            (self.history / f"{self.n:03d}.build.py").write_text(str(r.get("source", ""))[:2_000_000])
+            (self.history / f"{self.n:03d}.build.py").write_text(str(r.get("source", ""))[:2_000_000], encoding="utf-8")
             (self.history / f"{self.n:03d}.report.json").write_text(json.dumps(r.get("report"), indent=1)[:2_000_000])
             return {"returncode": 0, "stderr": "", "record": self.n}
         if kind == "view":  # BrickAgent's own view(): argv as it would be given to node
@@ -125,6 +153,16 @@ class Outside(threading.Thread):
             model, out, az, el, size = r["model"], r["out"], r["az"], r["el"], SINGLE
         elif kind == "sheet":
             model, out, az, el, size = r["model"], r["out"], "", "", TILE
+        elif kind == "comparison":
+            model, out = self._paths(r, r["model"], r["out"])
+            if not model.resolve().is_relative_to(self.work):
+                raise ValueError("comparison model must be inside the workspace")
+            res = comparison(model, self.work / "original" / "model.mpd", out, self.ldraw, self.queue, self.stop)
+            if res["returncode"] == 0:
+                self.n += 1
+                shutil.copy(out, self.history / f"{self.n:03d}.png")
+                res["record"] = self.n
+            return res
         else:
             raise ValueError(f"unknown request {kind!r}")
         model, out = self._paths(r, model, out)

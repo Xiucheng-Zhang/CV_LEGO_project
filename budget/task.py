@@ -31,6 +31,29 @@ LEVELS = (("full", 1.0), ("three_quarters", 0.75), ("half", 0.5), ("quarter", 0.
 
 sys.path.insert(0, str(ROOT))
 
+
+def blender_command() -> str:
+    override = os.environ.get("BLENDER")
+    if override:
+        return shutil.which(override) or override
+    on_path = shutil.which("blender")
+    if on_path:
+        return on_path
+    if sys.platform == "darwin":
+        candidates = [
+            applications / "Blender.app/Contents/MacOS/Blender"
+            for applications in (Path("/Applications"), Path.home() / "Applications")
+        ]
+    elif os.name == "nt":
+        program_files = Path(os.environ.get("ProgramW6432") or os.environ.get("ProgramFiles", r"C:\Program Files"))
+        candidates = sorted((program_files / "Blender Foundation").glob("Blender*/blender.exe"), reverse=True)
+    else:
+        candidates = []
+    return next((str(path) for path in candidates if shutil.which(str(path))), "blender")
+
+
+BLENDER = blender_command()
+
 TEMPLATE = '''from brickagent import Assembly
 
 
@@ -135,11 +158,12 @@ def add_reference(work: Path, limit: int) -> int:
 def guide() -> str:
     """BrickAgent's own manual for agents (scripts/prompt.md of BrickAgent, MIT), from its first heading up to,
     not including, its 'Judging' section. Taken word for word."""
-    text = (HERE / "brickagent_scripts" / "prompt.md").read_text()
+    text = (HERE / "brickagent_scripts" / "prompt.md").read_text(encoding="utf-8")
     return text[text.index("# Building with BrickAgent"):text.index("## Judging")].rstrip() + "\n"
 
 
-def prompt(f: dict, level: str, earlier: tuple = (), reference: bool = False, plan: bool = False) -> str:
+def prompt(f: dict, level: str, earlier: tuple = (), reference: bool = False, plan: bool = False,
+           multiview: bool = False) -> str:
     """The task text. Limits on the agent (time, calls) are not in it; they live in run_pilot.py.
     `plan` adds the order of work: describe the original as a thing, decide from that description what to build
     with the pieces allowed, build it, then check the model against the description."""
@@ -156,7 +180,7 @@ A rough look of the original is in `target/` (read-only):
 - `boxes.png`: the original as coarse one-color boxes, seen from above and from the -z, +z, -x and +x sides.
 """
     order = ""
-    if plan:   # says what to do in which order and nothing else: no numbers to reach, no order of importance
+    if plan and not multiview:
         order = f"""
 Work in this order, and keep your notes in `plan.md`:
 1. Describe the original as a thing, not as bricks: what it depicts, its parts, how many there are of each, their
@@ -166,6 +190,24 @@ Work in this order, and keep your notes in `plan.md`:
 3. Build the model you decided on.
 4. When it passes `validate`, render it and go through the items you decided to show. Note which ones can be seen in
    the renders, and revise the model for those that cannot.
+"""
+    if multiview:
+        order += f"""
+## Redesign workflow
+
+1. Inspect the original views and inventory. List the main silhouette, proportions, count and placement of repeated
+   parts, major color blocks, and small details that identify the subject. Rank them by how much they change what
+   the viewer recognizes. Use only the original supplied here to decide what to preserve.
+2. Allocate the {lim} pieces by assembly. Reserve count-critical parts and distinctive accents first, then budget
+   a connected load-bearing core and the large pieces that establish length, height, width and color. Consider two
+   layouts with different part allocations or silhouettes before committing to small details.
+3. Build and validate a complete first candidate early. Run `render --compare` for `comparison.png` and inspect
+   the eight matched rows, especially the near-level views. Record which features actually show up, the biggest
+   silhouette or color errors, and where a part could do double duty. Save this build before making changes.
+4. Build and validate a second candidate or a substantial revision addressing the biggest errors. Render it the
+   same way. Keep whichever legal candidate better preserves the recognizable subject and its visible features
+   across the eight views. If a revision fails, repair it or revert to the last passing build. Keep build.py
+   self-contained and run `validate` again on the exact source you deliver.
 """
     return f"""Your task is to redesign an existing LEGO model so that it uses fewer pieces.
 
@@ -204,4 +246,5 @@ the build can be imported. The official validation runs the same checks as `vali
 
 
 if __name__ == "__main__":
-    print(prompt(facts(sys.argv[1]), sys.argv[2], reference="--reference" in sys.argv[3:], plan="--plan" in sys.argv[3:]))
+    print(prompt(facts(sys.argv[1]), sys.argv[2], reference="--reference" in sys.argv[3:],
+                 plan="--plan" in sys.argv[3:], multiview="--multiview" in sys.argv[3:]))
