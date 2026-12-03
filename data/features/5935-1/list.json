@@ -1,0 +1,160 @@
+{
+ "file": "5935-1",
+ "status": "filtered",
+ "hash": "9a5c23ebb15fa79c",
+ "draft_hash": "9a5c23ebb15fa79c",
+ "description": "A red seaplane has broad light gray wings, two brown three-bladed propellers, and a small float beneath each wing. Its boat-shaped belly is white with black edging. A slanted windshield fronts the cockpit. The narrow tail ends in short gray wings and a tall black fin.",
+ "words": 46,
+ "lines": [
+  {
+   "id": "1",
+   "text": "The model is a seaplane.",
+   "of": null
+  },
+  {
+   "id": "2",
+   "text": "The model is red.",
+   "of": null
+  },
+  {
+   "id": "3",
+   "text": "The model has wings.",
+   "of": null
+  },
+  {
+   "id": "3.1",
+   "text": "The wings are broad.",
+   "of": "3"
+  },
+  {
+   "id": "3.2",
+   "text": "The wings are light gray.",
+   "of": "3"
+  },
+  {
+   "id": "4",
+   "text": "The model has propellers.",
+   "of": null
+  },
+  {
+   "id": "4.1",
+   "text": "There are two propellers.",
+   "of": "4"
+  },
+  {
+   "id": "4.2",
+   "text": "The propellers are brown.",
+   "of": "4"
+  },
+  {
+   "id": "4.3",
+   "text": "Each propeller has three blades.",
+   "of": "4"
+  },
+  {
+   "id": "5",
+   "text": "The model has floats.",
+   "of": null
+  },
+  {
+   "id": "5.1",
+   "text": "There is one float beneath each wing.",
+   "of": "5"
+  },
+  {
+   "id": "5.2",
+   "text": "The floats are small.",
+   "of": "5"
+  },
+  {
+   "id": "6",
+   "text": "The model’s belly is boat-shaped.",
+   "of": null
+  },
+  {
+   "id": "7",
+   "text": "The model’s belly is white.",
+   "of": null
+  },
+  {
+   "id": "8",
+   "text": "The model has edging around its belly.",
+   "of": null
+  },
+  {
+   "id": "8.1",
+   "text": "The edging is black.",
+   "of": "8"
+  },
+  {
+   "id": "9",
+   "text": "The model has a cockpit.",
+   "of": null
+  },
+  {
+   "id": "10",
+   "text": "The model has a windshield.",
+   "of": null
+  },
+  {
+   "id": "10.1",
+   "text": "The windshield is slanted.",
+   "of": "10"
+  },
+  {
+   "id": "10.2",
+   "text": "The windshield is at the front of the cockpit.",
+   "of": "10"
+  },
+  {
+   "id": "11",
+   "text": "The model has a tail.",
+   "of": null
+  },
+  {
+   "id": "11.1",
+   "text": "The tail is narrow.",
+   "of": "11"
+  },
+  {
+   "id": "12",
+   "text": "The model has tail wings.",
+   "of": null
+  },
+  {
+   "id": "12.1",
+   "text": "The tail wings are at the end of the tail.",
+   "of": "12"
+  },
+  {
+   "id": "12.2",
+   "text": "The tail wings are short.",
+   "of": "12"
+  },
+  {
+   "id": "12.3",
+   "text": "The tail wings are gray.",
+   "of": "12"
+  },
+  {
+   "id": "13",
+   "text": "The model has a fin.",
+   "of": null
+  },
+  {
+   "id": "13.1",
+   "text": "The fin is at the end of the tail.",
+   "of": "13"
+  },
+  {
+   "id": "13.2",
+   "text": "The fin is tall.",
+   "of": "13"
+  },
+  {
+   "id": "13.3",
+   "text": "The fin is black.",
+   "of": "13"
+  }
+ ]
+}

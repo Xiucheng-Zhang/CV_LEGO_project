@@ -1,0 +1,125 @@
+{
+ "file": "60059-1",
+ "status": "filtered",
+ "hash": "d3754d6ad764e824",
+ "draft_hash": "d3754d6ad764e824",
+ "description": "A green logging truck has six wheels, a boxy cab, and a long open bed with tall black posts and hanging chains. A yellow crane rises behind the bed, bending forward to hold a curved claw. A blue operator’s seat sits at the crane’s base.",
+ "words": 45,
+ "lines": [
+  {
+   "id": "1",
+   "text": "The model is a logging truck.",
+   "of": null
+  },
+  {
+   "id": "2",
+   "text": "The truck is green.",
+   "of": null
+  },
+  {
+   "id": "3",
+   "text": "The truck has wheels.",
+   "of": null
+  },
+  {
+   "id": "3.1",
+   "text": "There are six wheels.",
+   "of": "3"
+  },
+  {
+   "id": "4",
+   "text": "The truck has a cab.",
+   "of": null
+  },
+  {
+   "id": "4.1",
+   "text": "The cab is boxy.",
+   "of": "4"
+  },
+  {
+   "id": "5",
+   "text": "The truck has a bed.",
+   "of": null
+  },
+  {
+   "id": "5.1",
+   "text": "The bed is long.",
+   "of": "5"
+  },
+  {
+   "id": "5.2",
+   "text": "The bed is open.",
+   "of": "5"
+  },
+  {
+   "id": "5.3",
+   "text": "The bed has posts.",
+   "of": "5"
+  },
+  {
+   "id": "5.3.1",
+   "text": "The posts are tall.",
+   "of": "5.3"
+  },
+  {
+   "id": "5.3.2",
+   "text": "The posts are black.",
+   "of": "5.3"
+  },
+  {
+   "id": "5.4",
+   "text": "The bed has chains.",
+   "of": "5"
+  },
+  {
+   "id": "5.4.1",
+   "text": "The chains are hanging.",
+   "of": "5.4"
+  },
+  {
+   "id": "6",
+   "text": "The truck has a crane.",
+   "of": null
+  },
+  {
+   "id": "6.1",
+   "text": "The crane is yellow.",
+   "of": "6"
+  },
+  {
+   "id": "6.2",
+   "text": "The crane rises behind the bed.",
+   "of": "6"
+  },
+  {
+   "id": "6.3",
+   "text": "The crane bends forward.",
+   "of": "6"
+  },
+  {
+   "id": "6.4",
+   "text": "The crane holds a claw.",
+   "of": "6"
+  },
+  {
+   "id": "6.4.1",
+   "text": "The claw is curved.",
+   "of": "6.4"
+  },
+  {
+   "id": "7",
+   "text": "The truck has an operator’s seat.",
+   "of": null
+  },
+  {
+   "id": "7.1",
+   "text": "The seat is blue.",
+   "of": "7"
+  },
+  {
+   "id": "7.2",
+   "text": "The seat sits at the crane’s base.",
+   "of": "7"
+  }
+ ]
+}

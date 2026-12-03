@@ -1,0 +1,130 @@
+{
+ "file": "41605-1",
+ "status": "filtered",
+ "hash": "9dafc5fc8467b289",
+ "draft_hash": "33c93348a30fc5d7",
+ "description": "Thanos has a square purple head as wide as his body, round black eyes, small ears, and lines down his chin. He wears a dark blue outfit with gold trim and boots. One hand is purple; the other wears a large gold glove with six colored stones.",
+ "words": 47,
+ "lines": [
+  {
+   "id": "1",
+   "text": "The model depicts Thanos.",
+   "of": null
+  },
+  {
+   "id": "2",
+   "text": "The model has a head.",
+   "of": null
+  },
+  {
+   "id": "2.1",
+   "text": "The head is square.",
+   "of": "2"
+  },
+  {
+   "id": "2.2",
+   "text": "The head is purple.",
+   "of": "2"
+  },
+  {
+   "id": "3",
+   "text": "The model has eyes.",
+   "of": null
+  },
+  {
+   "id": "3.1",
+   "text": "The eyes are round.",
+   "of": "3"
+  },
+  {
+   "id": "3.2",
+   "text": "The eyes are black.",
+   "of": "3"
+  },
+  {
+   "id": "4",
+   "text": "The model has ears.",
+   "of": null
+  },
+  {
+   "id": "4.1",
+   "text": "The ears are small.",
+   "of": "4"
+  },
+  {
+   "id": "5",
+   "text": "The model has chin lines.",
+   "of": null
+  },
+  {
+   "id": "5.1",
+   "text": "The lines run down his chin.",
+   "of": "5"
+  },
+  {
+   "id": "6",
+   "text": "The model wears an outfit.",
+   "of": null
+  },
+  {
+   "id": "6.1",
+   "text": "The outfit is dark blue.",
+   "of": "6"
+  },
+  {
+   "id": "7",
+   "text": "The outfit has trim.",
+   "of": null
+  },
+  {
+   "id": "7.1",
+   "text": "The trim is gold.",
+   "of": "7"
+  },
+  {
+   "id": "8",
+   "text": "The model wears boots.",
+   "of": null
+  },
+  {
+   "id": "9",
+   "text": "The model has two hands.",
+   "of": null
+  },
+  {
+   "id": "9.1",
+   "text": "One hand is purple.",
+   "of": "9"
+  },
+  {
+   "id": "10",
+   "text": "The other hand wears a glove.",
+   "of": null
+  },
+  {
+   "id": "10.1",
+   "text": "The glove is large.",
+   "of": "10"
+  },
+  {
+   "id": "10.2",
+   "text": "The glove is gold.",
+   "of": "10"
+  },
+  {
+   "id": "11",
+   "text": "The glove has stones.",
+   "of": null
+  },
+  {
+   "id": "11.1",
+   "text": "There are six stones.",
+   "of": "11"
+  },
+  {
+   "id": "11.2",
+   "text": "The stones are colored.",
+   "of": "11"
+  }
+ ]
+}

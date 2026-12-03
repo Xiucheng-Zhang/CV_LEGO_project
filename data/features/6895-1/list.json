@@ -1,0 +1,165 @@
+{
+ "file": "6895-1",
+ "status": "filtered",
+ "hash": "70785361500e3a57",
+ "draft_hash": "70785361500e3a57",
+ "description": "A blue and black police rover rides on four chunky black wheels, each nearly as tall as its body. A long, pointed transparent red canopy covers the front cockpit. Behind it are an upright antenna, small red lights, and a raised blue box with red bars across its top.",
+ "words": 49,
+ "lines": [
+  {
+   "id": "1",
+   "text": "The model is a police rover.",
+   "of": null
+  },
+  {
+   "id": "2",
+   "text": "The model is blue.",
+   "of": null
+  },
+  {
+   "id": "3",
+   "text": "The model is black.",
+   "of": null
+  },
+  {
+   "id": "4",
+   "text": "The model has wheels.",
+   "of": null
+  },
+  {
+   "id": "4.1",
+   "text": "There are four wheels.",
+   "of": "4"
+  },
+  {
+   "id": "4.2",
+   "text": "The wheels are chunky.",
+   "of": "4"
+  },
+  {
+   "id": "4.3",
+   "text": "The wheels are black.",
+   "of": "4"
+  },
+  {
+   "id": "4.4",
+   "text": "Each wheel is nearly as tall as the model’s body.",
+   "of": "4"
+  },
+  {
+   "id": "4.5",
+   "text": "The model rides on the wheels.",
+   "of": "4"
+  },
+  {
+   "id": "5",
+   "text": "The model has a cockpit.",
+   "of": null
+  },
+  {
+   "id": "5.1",
+   "text": "The cockpit is at the front.",
+   "of": "5"
+  },
+  {
+   "id": "6",
+   "text": "The model has a canopy.",
+   "of": null
+  },
+  {
+   "id": "6.1",
+   "text": "The canopy is long.",
+   "of": "6"
+  },
+  {
+   "id": "6.2",
+   "text": "The canopy is pointed.",
+   "of": "6"
+  },
+  {
+   "id": "6.3",
+   "text": "The canopy is transparent.",
+   "of": "6"
+  },
+  {
+   "id": "6.4",
+   "text": "The canopy is red.",
+   "of": "6"
+  },
+  {
+   "id": "6.5",
+   "text": "The canopy covers the cockpit.",
+   "of": "6"
+  },
+  {
+   "id": "7",
+   "text": "The model has an antenna.",
+   "of": null
+  },
+  {
+   "id": "7.1",
+   "text": "The antenna is upright.",
+   "of": "7"
+  },
+  {
+   "id": "7.2",
+   "text": "The antenna is behind the canopy.",
+   "of": "7"
+  },
+  {
+   "id": "8",
+   "text": "The model has lights.",
+   "of": null
+  },
+  {
+   "id": "8.1",
+   "text": "The lights are small.",
+   "of": "8"
+  },
+  {
+   "id": "8.2",
+   "text": "The lights are red.",
+   "of": "8"
+  },
+  {
+   "id": "8.3",
+   "text": "The lights are behind the canopy.",
+   "of": "8"
+  },
+  {
+   "id": "9",
+   "text": "The model has a box.",
+   "of": null
+  },
+  {
+   "id": "9.1",
+   "text": "The box is raised.",
+   "of": "9"
+  },
+  {
+   "id": "9.2",
+   "text": "The box is blue.",
+   "of": "9"
+  },
+  {
+   "id": "9.3",
+   "text": "The box is behind the canopy.",
+   "of": "9"
+  },
+  {
+   "id": "10",
+   "text": "The model has bars.",
+   "of": null
+  },
+  {
+   "id": "10.1",
+   "text": "The bars are red.",
+   "of": "10"
+  },
+  {
+   "id": "10.2",
+   "text": "The bars run across the top of the box.",
+   "of": "10"
+  }
+ ]
+}

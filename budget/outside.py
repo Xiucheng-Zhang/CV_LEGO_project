@@ -118,13 +118,6 @@ class Outside(threading.Thread):
             (self.history / f"{self.n:03d}.build.py").write_text(str(r.get("source", ""))[:2_000_000])
             (self.history / f"{self.n:03d}.report.json").write_text(json.dumps(r.get("report"), indent=1)[:2_000_000])
             return {"returncode": 0, "stderr": "", "record": self.n}
-        if kind == "record":  # a named record from one of the agent's commands (e.g. the score `compare` printed)
-            self.n += 1
-            name = "".join(ch for ch in str(r.get("name", "record")) if ch.isalnum())[:20] or "record"
-            (self.history / f"{self.n:03d}.{name}.json").write_text(json.dumps(r.get("data"), indent=1)[:200_000])
-            if r.get("source"):
-                (self.history / f"{self.n:03d}.{name}.build.py").write_text(str(r["source"])[:2_000_000])
-            return {"returncode": 0, "stderr": "", "record": self.n}
         if kind == "view":  # BrickAgent's own view(): argv as it would be given to node
             _, model, out, az, el, w, h = r["argv"][:7]
             size = (int(w), int(h))

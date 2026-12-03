@@ -1,0 +1,140 @@
+{
+ "file": "40138-1",
+ "status": "filtered",
+ "hash": "1fbb9430d2047215",
+ "draft_hash": "1fbb9430d2047215",
+ "description": "A red steam train pulls an open wagon of sweets and a windowed carriage. It has dark green roofs, white trim, gold rails, and black wheels. The wagon is lower than the carriage. The engine has a red chimney, a round front lamp, and a black grille.",
+ "words": 47,
+ "lines": [
+  {
+   "id": "1",
+   "text": "The model is a steam train.",
+   "of": null
+  },
+  {
+   "id": "2",
+   "text": "The train is red.",
+   "of": null
+  },
+  {
+   "id": "3",
+   "text": "The model has a wagon.",
+   "of": null
+  },
+  {
+   "id": "3.1",
+   "text": "The train pulls the wagon.",
+   "of": "3"
+  },
+  {
+   "id": "3.2",
+   "text": "The wagon is open.",
+   "of": "3"
+  },
+  {
+   "id": "3.3",
+   "text": "The wagon contains sweets.",
+   "of": "3"
+  },
+  {
+   "id": "3.4",
+   "text": "The wagon is lower than the carriage.",
+   "of": "3"
+  },
+  {
+   "id": "4",
+   "text": "The model has a carriage.",
+   "of": null
+  },
+  {
+   "id": "4.1",
+   "text": "The train pulls the carriage.",
+   "of": "4"
+  },
+  {
+   "id": "4.2",
+   "text": "The carriage has windows.",
+   "of": "4"
+  },
+  {
+   "id": "5",
+   "text": "The model has roofs.",
+   "of": null
+  },
+  {
+   "id": "5.1",
+   "text": "The roofs are dark green.",
+   "of": "5"
+  },
+  {
+   "id": "6",
+   "text": "The model has trim.",
+   "of": null
+  },
+  {
+   "id": "6.1",
+   "text": "The trim is white.",
+   "of": "6"
+  },
+  {
+   "id": "7",
+   "text": "The model has rails.",
+   "of": null
+  },
+  {
+   "id": "7.1",
+   "text": "The rails are gold.",
+   "of": "7"
+  },
+  {
+   "id": "8",
+   "text": "The model has wheels.",
+   "of": null
+  },
+  {
+   "id": "8.1",
+   "text": "The wheels are black.",
+   "of": "8"
+  },
+  {
+   "id": "9",
+   "text": "The model has an engine.",
+   "of": null
+  },
+  {
+   "id": "9.1",
+   "text": "The engine has a chimney.",
+   "of": "9"
+  },
+  {
+   "id": "9.1.1",
+   "text": "The chimney is red.",
+   "of": "9.1"
+  },
+  {
+   "id": "9.2",
+   "text": "The engine has a lamp.",
+   "of": "9"
+  },
+  {
+   "id": "9.2.1",
+   "text": "The lamp is round.",
+   "of": "9.2"
+  },
+  {
+   "id": "9.2.2",
+   "text": "The lamp is at the front of the engine.",
+   "of": "9.2"
+  },
+  {
+   "id": "9.3",
+   "text": "The engine has a grille.",
+   "of": "9"
+  },
+  {
+   "id": "9.3.1",
+   "text": "The grille is black.",
+   "of": "9.3"
+  }
+ ]
+}

@@ -1,0 +1,125 @@
+{
+ "file": "40391-1",
+ "status": "filtered",
+ "hash": "7aaa1815861e9ec6",
+ "draft_hash": "7aaa1815861e9ec6",
+ "description": "A white stormtrooper helmet projects from a red rectangular panel with a white border. The helmet has a rounded top, a wide black visor, angular cheeks, and a broad lower face with a small gray circle. The panel leans backward on a narrow, U-shaped stand.",
+ "words": 45,
+ "lines": [
+  {
+   "id": "1",
+   "text": "The model has a stormtrooper helmet.",
+   "of": null
+  },
+  {
+   "id": "1.1",
+   "text": "The helmet is white.",
+   "of": "1"
+  },
+  {
+   "id": "1.2",
+   "text": "The helmet projects from the panel.",
+   "of": "1"
+  },
+  {
+   "id": "1.3",
+   "text": "The helmet has a rounded top.",
+   "of": "1"
+  },
+  {
+   "id": "1.4",
+   "text": "The helmet has angular cheeks.",
+   "of": "1"
+  },
+  {
+   "id": "1.5",
+   "text": "The helmet has a broad lower face.",
+   "of": "1"
+  },
+  {
+   "id": "1.6",
+   "text": "The helmet has a visor.",
+   "of": "1"
+  },
+  {
+   "id": "1.6.1",
+   "text": "The visor is wide.",
+   "of": "1.6"
+  },
+  {
+   "id": "1.6.2",
+   "text": "The visor is black.",
+   "of": "1.6"
+  },
+  {
+   "id": "1.7",
+   "text": "The helmet has a circle.",
+   "of": "1"
+  },
+  {
+   "id": "1.7.1",
+   "text": "The circle is small.",
+   "of": "1.7"
+  },
+  {
+   "id": "1.7.2",
+   "text": "The circle is gray.",
+   "of": "1.7"
+  },
+  {
+   "id": "1.7.3",
+   "text": "The circle is on the helmet’s lower face.",
+   "of": "1.7"
+  },
+  {
+   "id": "2",
+   "text": "The model has a panel.",
+   "of": null
+  },
+  {
+   "id": "2.1",
+   "text": "The panel is red.",
+   "of": "2"
+  },
+  {
+   "id": "2.2",
+   "text": "The panel is rectangular.",
+   "of": "2"
+  },
+  {
+   "id": "2.3",
+   "text": "The panel has a border.",
+   "of": "2"
+  },
+  {
+   "id": "2.3.1",
+   "text": "The border is white.",
+   "of": "2.3"
+  },
+  {
+   "id": "2.4",
+   "text": "The panel leans backward.",
+   "of": "2"
+  },
+  {
+   "id": "2.5",
+   "text": "The panel is supported by the stand.",
+   "of": "2"
+  },
+  {
+   "id": "3",
+   "text": "The model has a stand.",
+   "of": null
+  },
+  {
+   "id": "3.1",
+   "text": "The stand is narrow.",
+   "of": "3"
+  },
+  {
+   "id": "3.2",
+   "text": "The stand is U-shaped.",
+   "of": "3"
+  }
+ ]
+}

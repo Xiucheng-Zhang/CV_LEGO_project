@@ -1,0 +1,150 @@
+{
+ "file": "21011-1",
+ "status": "filtered",
+ "hash": "5751432b268a2000",
+ "draft_hash": "5751432b268a2000",
+ "description": "A pale sandy gateway has six tall columns beneath a broad, stepped top crowned by a small gray sculpture. Two matching buildings flank it, each about half its height, with green sloping roofs and rows of slender columns. The whole structure stands on a dark rectangular base.",
+ "words": 47,
+ "lines": [
+  {
+   "id": "1",
+   "text": "The model has a gateway.",
+   "of": null
+  },
+  {
+   "id": "1.1",
+   "text": "The gateway is pale sandy.",
+   "of": "1"
+  },
+  {
+   "id": "2",
+   "text": "The gateway has columns.",
+   "of": null
+  },
+  {
+   "id": "2.1",
+   "text": "There are six columns.",
+   "of": "2"
+  },
+  {
+   "id": "2.2",
+   "text": "The columns are tall.",
+   "of": "2"
+  },
+  {
+   "id": "2.3",
+   "text": "The columns are beneath the gateway’s top.",
+   "of": "2"
+  },
+  {
+   "id": "3",
+   "text": "The gateway has a top.",
+   "of": null
+  },
+  {
+   "id": "3.1",
+   "text": "The top is broad.",
+   "of": "3"
+  },
+  {
+   "id": "3.2",
+   "text": "The top is stepped.",
+   "of": "3"
+  },
+  {
+   "id": "4",
+   "text": "The model has a sculpture.",
+   "of": null
+  },
+  {
+   "id": "4.1",
+   "text": "The sculpture is small.",
+   "of": "4"
+  },
+  {
+   "id": "4.2",
+   "text": "The sculpture is gray.",
+   "of": "4"
+  },
+  {
+   "id": "4.3",
+   "text": "The sculpture crowns the gateway’s top.",
+   "of": "4"
+  },
+  {
+   "id": "5",
+   "text": "The model has buildings.",
+   "of": null
+  },
+  {
+   "id": "5.1",
+   "text": "There are two buildings.",
+   "of": "5"
+  },
+  {
+   "id": "5.2",
+   "text": "The buildings match each other.",
+   "of": "5"
+  },
+  {
+   "id": "5.3",
+   "text": "The buildings flank the gateway.",
+   "of": "5"
+  },
+  {
+   "id": "5.4",
+   "text": "Each building is about half the gateway’s height.",
+   "of": "5"
+  },
+  {
+   "id": "6",
+   "text": "Each building has a roof.",
+   "of": null
+  },
+  {
+   "id": "6.1",
+   "text": "The roofs are green.",
+   "of": "6"
+  },
+  {
+   "id": "6.2",
+   "text": "The roofs are sloping.",
+   "of": "6"
+  },
+  {
+   "id": "7",
+   "text": "Each building has columns.",
+   "of": null
+  },
+  {
+   "id": "7.1",
+   "text": "The columns are slender.",
+   "of": "7"
+  },
+  {
+   "id": "7.2",
+   "text": "The columns are arranged in rows.",
+   "of": "7"
+  },
+  {
+   "id": "8",
+   "text": "The model has a base.",
+   "of": null
+  },
+  {
+   "id": "8.1",
+   "text": "The base is dark.",
+   "of": "8"
+  },
+  {
+   "id": "8.2",
+   "text": "The base is rectangular.",
+   "of": "8"
+  },
+  {
+   "id": "8.3",
+   "text": "The whole structure stands on the base.",
+   "of": "8"
+  }
+ ]
+}

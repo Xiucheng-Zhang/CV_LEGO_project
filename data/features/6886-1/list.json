@@ -1,0 +1,145 @@
+{
+ "file": "6886-1",
+ "status": "filtered",
+ "hash": "76151db1515d6974",
+ "draft_hash": "76151db1515d6974",
+ "description": "A blue and black police spacecraft has a long, pointed nose covered by a transparent red canopy. Its bulky sides carry “POLICE” signs. Small wings extend sideways, each with a red light and short gun. A boxy rear section, taller than the nose, has red bars across its top.",
+ "words": 49,
+ "lines": [
+  {
+   "id": "1",
+   "text": "The model is a police spacecraft.",
+   "of": null
+  },
+  {
+   "id": "1.1",
+   "text": "The model is blue.",
+   "of": "1"
+  },
+  {
+   "id": "1.2",
+   "text": "The model is black.",
+   "of": "1"
+  },
+  {
+   "id": "2",
+   "text": "The model has a nose.",
+   "of": null
+  },
+  {
+   "id": "2.1",
+   "text": "The nose is long.",
+   "of": "2"
+  },
+  {
+   "id": "2.2",
+   "text": "The nose is pointed.",
+   "of": "2"
+  },
+  {
+   "id": "3",
+   "text": "The model has a canopy.",
+   "of": null
+  },
+  {
+   "id": "3.1",
+   "text": "The canopy covers the nose.",
+   "of": "3"
+  },
+  {
+   "id": "3.2",
+   "text": "The canopy is transparent.",
+   "of": "3"
+  },
+  {
+   "id": "3.3",
+   "text": "The canopy is red.",
+   "of": "3"
+  },
+  {
+   "id": "4",
+   "text": "The model’s sides are bulky.",
+   "of": null
+  },
+  {
+   "id": "5",
+   "text": "The model has signs.",
+   "of": null
+  },
+  {
+   "id": "5.1",
+   "text": "The signs read “POLICE”.",
+   "of": "5"
+  },
+  {
+   "id": "5.2",
+   "text": "The signs are on the model’s sides.",
+   "of": "5"
+  },
+  {
+   "id": "6",
+   "text": "The model has wings.",
+   "of": null
+  },
+  {
+   "id": "6.1",
+   "text": "The wings are small.",
+   "of": "6"
+  },
+  {
+   "id": "6.2",
+   "text": "The wings extend sideways.",
+   "of": "6"
+  },
+  {
+   "id": "6.3",
+   "text": "Each wing has a light.",
+   "of": "6"
+  },
+  {
+   "id": "6.3.1",
+   "text": "Each light is red.",
+   "of": "6.3"
+  },
+  {
+   "id": "6.4",
+   "text": "Each wing has a gun.",
+   "of": "6"
+  },
+  {
+   "id": "6.4.1",
+   "text": "Each gun is short.",
+   "of": "6.4"
+  },
+  {
+   "id": "7",
+   "text": "The model has a rear section.",
+   "of": null
+  },
+  {
+   "id": "7.1",
+   "text": "The rear section is boxy.",
+   "of": "7"
+  },
+  {
+   "id": "7.2",
+   "text": "The rear section is taller than the nose.",
+   "of": "7"
+  },
+  {
+   "id": "8",
+   "text": "The model has bars.",
+   "of": null
+  },
+  {
+   "id": "8.1",
+   "text": "The bars are red.",
+   "of": "8"
+  },
+  {
+   "id": "8.2",
+   "text": "The bars extend across the top of the rear section.",
+   "of": "8"
+  }
+ ]
+}

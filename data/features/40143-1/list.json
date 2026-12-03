@@ -1,0 +1,145 @@
+{
+ "file": "40143-1",
+ "status": "filtered",
+ "hash": "024b4b21cfd8cbdf",
+ "draft_hash": "b3c557456628a1c7",
+ "description": "A three-story café has blue-gray upper walls, white trim, a green ground floor, and a dark sloping roof. A large croissant hangs above the cream entrance awning. The front patio has a tan umbrella, red stools, colorful flowers, a cone-shaped shrub, and a black streetlamp shorter than the ground floor.",
+ "words": 50,
+ "lines": [
+  {
+   "id": "1",
+   "text": "The model is a café.",
+   "of": null
+  },
+  {
+   "id": "1.1",
+   "text": "The café has three stories.",
+   "of": "1"
+  },
+  {
+   "id": "1.2",
+   "text": "The café’s ground floor is green.",
+   "of": "1"
+  },
+  {
+   "id": "2",
+   "text": "The model has upper walls.",
+   "of": null
+  },
+  {
+   "id": "2.1",
+   "text": "The upper walls are blue-gray.",
+   "of": "2"
+  },
+  {
+   "id": "3",
+   "text": "The model has trim.",
+   "of": null
+  },
+  {
+   "id": "3.1",
+   "text": "The trim is white.",
+   "of": "3"
+  },
+  {
+   "id": "4",
+   "text": "The model has a roof.",
+   "of": null
+  },
+  {
+   "id": "4.1",
+   "text": "The roof is dark.",
+   "of": "4"
+  },
+  {
+   "id": "4.2",
+   "text": "The roof is sloping.",
+   "of": "4"
+  },
+  {
+   "id": "5",
+   "text": "The model has an entrance awning.",
+   "of": null
+  },
+  {
+   "id": "5.1",
+   "text": "The entrance awning is cream.",
+   "of": "5"
+  },
+  {
+   "id": "6",
+   "text": "The model has a croissant.",
+   "of": null
+  },
+  {
+   "id": "6.1",
+   "text": "The croissant is large.",
+   "of": "6"
+  },
+  {
+   "id": "6.2",
+   "text": "The croissant hangs above the entrance awning.",
+   "of": "6"
+  },
+  {
+   "id": "7",
+   "text": "The model has a patio.",
+   "of": null
+  },
+  {
+   "id": "7.1",
+   "text": "The patio is at the front.",
+   "of": "7"
+  },
+  {
+   "id": "8",
+   "text": "The patio has an umbrella.",
+   "of": null
+  },
+  {
+   "id": "8.1",
+   "text": "The umbrella is tan.",
+   "of": "8"
+  },
+  {
+   "id": "9",
+   "text": "The patio has stools.",
+   "of": null
+  },
+  {
+   "id": "9.1",
+   "text": "The stools are red.",
+   "of": "9"
+  },
+  {
+   "id": "10",
+   "text": "The patio has flowers.",
+   "of": null
+  },
+  {
+   "id": "10.1",
+   "text": "The flowers are colorful.",
+   "of": "10"
+  },
+  {
+   "id": "11",
+   "text": "The patio has a shrub.",
+   "of": null
+  },
+  {
+   "id": "11.1",
+   "text": "The shrub is cone-shaped.",
+   "of": "11"
+  },
+  {
+   "id": "12",
+   "text": "The patio has a streetlamp.",
+   "of": null
+  },
+  {
+   "id": "12.1",
+   "text": "The streetlamp is black.",
+   "of": "12"
+  }
+ ]
+}

@@ -1,0 +1,130 @@
+{
+ "file": "4939-1_Formula-1",
+ "status": "filtered",
+ "hash": "6a7c1c87e2ecfe4e",
+ "draft_hash": "6a7c1c87e2ecfe4e",
+ "description": "A yellow Formula One race car has a long, low body, a pointed nose, and four exposed black tires with gray hubs. A wide front wing sits close to the ground, while a raised rear wing spans the back. The open cockpit lies between dark gray side panels.",
+ "words": 48,
+ "lines": [
+  {
+   "id": "1",
+   "text": "The model is a Formula One race car.",
+   "of": null
+  },
+  {
+   "id": "2",
+   "text": "The model is yellow.",
+   "of": null
+  },
+  {
+   "id": "3",
+   "text": "The model has a body.",
+   "of": null
+  },
+  {
+   "id": "3.1",
+   "text": "The body is long.",
+   "of": "3"
+  },
+  {
+   "id": "3.2",
+   "text": "The body is low.",
+   "of": "3"
+  },
+  {
+   "id": "4",
+   "text": "The model has a nose.",
+   "of": null
+  },
+  {
+   "id": "4.1",
+   "text": "The nose is pointed.",
+   "of": "4"
+  },
+  {
+   "id": "5",
+   "text": "The model has tires.",
+   "of": null
+  },
+  {
+   "id": "5.1",
+   "text": "There are four tires.",
+   "of": "5"
+  },
+  {
+   "id": "5.2",
+   "text": "The tires are exposed.",
+   "of": "5"
+  },
+  {
+   "id": "5.3",
+   "text": "The tires are black.",
+   "of": "5"
+  },
+  {
+   "id": "5.4",
+   "text": "The tires have hubs.",
+   "of": "5"
+  },
+  {
+   "id": "5.4.1",
+   "text": "The hubs are gray.",
+   "of": "5.4"
+  },
+  {
+   "id": "6",
+   "text": "The model has a front wing.",
+   "of": null
+  },
+  {
+   "id": "6.1",
+   "text": "The front wing is wide.",
+   "of": "6"
+  },
+  {
+   "id": "6.2",
+   "text": "The front wing sits close to the ground.",
+   "of": "6"
+  },
+  {
+   "id": "7",
+   "text": "The model has a rear wing.",
+   "of": null
+  },
+  {
+   "id": "7.1",
+   "text": "The rear wing is raised.",
+   "of": "7"
+  },
+  {
+   "id": "7.2",
+   "text": "The rear wing spans the back.",
+   "of": "7"
+  },
+  {
+   "id": "8",
+   "text": "The model has side panels.",
+   "of": null
+  },
+  {
+   "id": "8.1",
+   "text": "The side panels are dark gray.",
+   "of": "8"
+  },
+  {
+   "id": "9",
+   "text": "The model has a cockpit.",
+   "of": null
+  },
+  {
+   "id": "9.1",
+   "text": "The cockpit is open.",
+   "of": "9"
+  },
+  {
+   "id": "9.2",
+   "text": "The cockpit lies between the side panels.",
+   "of": "9"
+  }
+ ]
+}

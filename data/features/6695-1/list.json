@@ -1,0 +1,140 @@
+{
+ "file": "6695-1",
+ "status": "filtered",
+ "hash": "5abb17ebed400b62",
+ "draft_hash": "5abb17ebed400b62",
+ "description": "A tanker truck has a short white cab and a long white tank with sloping edges, a thin red stripe, and a yellow underside. Two black caps sit atop the tank. Six black wheels have red centers. The cab has yellow headlights and Shell logos; a hose reel sits beneath the tank.",
+ "words": 52,
+ "lines": [
+  {
+   "id": "1",
+   "text": "The model is a tanker truck.",
+   "of": null
+  },
+  {
+   "id": "2",
+   "text": "The model has a cab.",
+   "of": null
+  },
+  {
+   "id": "2.1",
+   "text": "The cab is short.",
+   "of": "2"
+  },
+  {
+   "id": "2.2",
+   "text": "The cab is white.",
+   "of": "2"
+  },
+  {
+   "id": "2.3",
+   "text": "The cab has headlights.",
+   "of": "2"
+  },
+  {
+   "id": "2.3.1",
+   "text": "The headlights are yellow.",
+   "of": "2.3"
+  },
+  {
+   "id": "2.4",
+   "text": "The cab has logos.",
+   "of": "2"
+  },
+  {
+   "id": "2.4.1",
+   "text": "The logos are Shell logos.",
+   "of": "2.4"
+  },
+  {
+   "id": "3",
+   "text": "The model has a tank.",
+   "of": null
+  },
+  {
+   "id": "3.1",
+   "text": "The tank is long.",
+   "of": "3"
+  },
+  {
+   "id": "3.2",
+   "text": "The tank is white.",
+   "of": "3"
+  },
+  {
+   "id": "3.3",
+   "text": "The tank has sloping edges.",
+   "of": "3"
+  },
+  {
+   "id": "3.4",
+   "text": "The tank’s underside is yellow.",
+   "of": "3"
+  },
+  {
+   "id": "3.5",
+   "text": "The tank has a stripe.",
+   "of": "3"
+  },
+  {
+   "id": "3.5.1",
+   "text": "The stripe is thin.",
+   "of": "3.5"
+  },
+  {
+   "id": "3.5.2",
+   "text": "The stripe is red.",
+   "of": "3.5"
+  },
+  {
+   "id": "4",
+   "text": "The model has caps.",
+   "of": null
+  },
+  {
+   "id": "4.1",
+   "text": "There are two caps.",
+   "of": "4"
+  },
+  {
+   "id": "4.2",
+   "text": "The caps are black.",
+   "of": "4"
+  },
+  {
+   "id": "4.3",
+   "text": "The caps sit atop the tank.",
+   "of": "4"
+  },
+  {
+   "id": "5",
+   "text": "The model has wheels.",
+   "of": null
+  },
+  {
+   "id": "5.1",
+   "text": "There are six wheels.",
+   "of": "5"
+  },
+  {
+   "id": "5.2",
+   "text": "The wheels are black.",
+   "of": "5"
+  },
+  {
+   "id": "5.3",
+   "text": "The wheels’ centers are red.",
+   "of": "5"
+  },
+  {
+   "id": "6",
+   "text": "The model has a hose reel.",
+   "of": null
+  },
+  {
+   "id": "6.1",
+   "text": "The hose reel sits beneath the tank.",
+   "of": "6"
+  }
+ ]
+}

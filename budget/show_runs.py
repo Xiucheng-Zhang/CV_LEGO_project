@@ -1,10 +1,11 @@
 """One clean picture per level: every original in a row, the original first, then one design per set of runs.
 
-    ../.venv-brick/bin/python show_runs.py quarter,eighth pilot1=不加引导 blocks1=加模糊分块
+    ../.venv-brick/bin/python show_runs.py quarter,eighth pilot1=不加引导 views1=加参考图 [--complete]
 
 Pictures are the Blender renders (view_0) the results page uses. Under each design: legal or not, pieces, minutes,
-and the overlap of its outline with the original's (compare_runs.outline_overlap; not a judgement of likeness).
+and the overlap of its outline with the original's (measure.outline_overlap; not a judgement of likeness).
 Writes data/budget_runs/<last tag>/show_<level>.png.
+With --complete, an original is shown at a level only if every set has a result for it there.
 """
 
 import json
@@ -12,17 +13,19 @@ import sys
 
 from PIL import Image, ImageDraw
 
-import compare_runs as M
+import measure as M
 import task as T
-from blur_gauss import font
+from pictures import font
 
 RUNS = T.DATA / "budget_runs"
 NAMES = {"three_quarters": "四分之三", "half": "二分之一", "quarter": "四分之一", "eighth": "八分之一"}
 
 
 def main():
-    levels = sys.argv[1].split(",")
-    sets = [a.split("=", 1) for a in sys.argv[2:]]
+    complete = "--complete" in sys.argv
+    args = [a for a in sys.argv[1:] if a != "--complete"]
+    levels = args[0].split(",")
+    sets = [a.split("=", 1) for a in args[1:]]
     big, small = font(20), font(14)
     w, h, pad, top = 330, 248, 16, 60
     last = RUNS / sets[-1][0]
@@ -30,6 +33,8 @@ def main():
     for lv in levels:
         rows = []
         for d in sorted(x for x in last.iterdir() if (x / "facts.json").exists()):
+            if complete and not all((RUNS / tag / d.name / lv / "result.json").exists() for tag, _ in sets):
+                continue
             f = json.load(open(d / "facts.json"))
             ref = M.outlines(d / "original" / "model.mpd", d / "original" / "outline")
             row = [(f"原作：{f['name']}\n{f['n']} 个零件", RUNS / sets[0][0] / d.name / "renders" / "original" / "final" / "view_0.png")]
