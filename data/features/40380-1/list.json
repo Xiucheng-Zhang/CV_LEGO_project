@@ -1,0 +1,180 @@
+{
+ "file": "40380-1",
+ "status": "filtered",
+ "hash": "aa1431cb9e731052",
+ "draft_hash": "aa1431cb9e731052",
+ "description": "A white sheep has a large square head, gray face, drooping gray ears, and shiny black eyes. Curly wool covers its body above short gray legs. It holds a brown paintbrush. Beside it stand two colorful eggs about half its height, a pink flower, and a small brown pot.",
+ "words": 49,
+ "lines": [
+  {
+   "id": "1",
+   "text": "The model has a sheep.",
+   "of": null
+  },
+  {
+   "id": "1.1",
+   "text": "The sheep is white.",
+   "of": "1"
+  },
+  {
+   "id": "1.2",
+   "text": "The sheep has a head.",
+   "of": "1"
+  },
+  {
+   "id": "1.2.1",
+   "text": "The head is large.",
+   "of": "1.2"
+  },
+  {
+   "id": "1.2.2",
+   "text": "The head is square.",
+   "of": "1.2"
+  },
+  {
+   "id": "1.2.3",
+   "text": "The head has a gray face.",
+   "of": "1.2"
+  },
+  {
+   "id": "1.3",
+   "text": "The sheep has ears.",
+   "of": "1"
+  },
+  {
+   "id": "1.3.1",
+   "text": "The ears droop.",
+   "of": "1.3"
+  },
+  {
+   "id": "1.3.2",
+   "text": "The ears are gray.",
+   "of": "1.3"
+  },
+  {
+   "id": "1.4",
+   "text": "The sheep has eyes.",
+   "of": "1"
+  },
+  {
+   "id": "1.4.1",
+   "text": "The eyes are shiny.",
+   "of": "1.4"
+  },
+  {
+   "id": "1.4.2",
+   "text": "The eyes are black.",
+   "of": "1.4"
+  },
+  {
+   "id": "1.5",
+   "text": "The sheep has wool.",
+   "of": "1"
+  },
+  {
+   "id": "1.5.1",
+   "text": "The wool is curly.",
+   "of": "1.5"
+  },
+  {
+   "id": "1.5.2",
+   "text": "The wool covers the sheep’s body.",
+   "of": "1.5"
+  },
+  {
+   "id": "1.5.3",
+   "text": "The wool is above the sheep’s legs.",
+   "of": "1.5"
+  },
+  {
+   "id": "1.6",
+   "text": "The sheep has legs.",
+   "of": "1"
+  },
+  {
+   "id": "1.6.1",
+   "text": "The legs are short.",
+   "of": "1.6"
+  },
+  {
+   "id": "1.6.2",
+   "text": "The legs are gray.",
+   "of": "1.6"
+  },
+  {
+   "id": "2",
+   "text": "The model has a paintbrush.",
+   "of": null
+  },
+  {
+   "id": "2.1",
+   "text": "The paintbrush is brown.",
+   "of": "2"
+  },
+  {
+   "id": "2.2",
+   "text": "The sheep holds the paintbrush.",
+   "of": "2"
+  },
+  {
+   "id": "3",
+   "text": "The model has eggs.",
+   "of": null
+  },
+  {
+   "id": "3.1",
+   "text": "There are two eggs.",
+   "of": "3"
+  },
+  {
+   "id": "3.2",
+   "text": "The eggs are colorful.",
+   "of": "3"
+  },
+  {
+   "id": "3.3",
+   "text": "The eggs are about half the sheep’s height.",
+   "of": "3"
+  },
+  {
+   "id": "3.4",
+   "text": "The eggs stand beside the sheep.",
+   "of": "3"
+  },
+  {
+   "id": "4",
+   "text": "The model has a flower.",
+   "of": null
+  },
+  {
+   "id": "4.1",
+   "text": "The flower is pink.",
+   "of": "4"
+  },
+  {
+   "id": "4.2",
+   "text": "The flower stands beside the sheep.",
+   "of": "4"
+  },
+  {
+   "id": "5",
+   "text": "The model has a pot.",
+   "of": null
+  },
+  {
+   "id": "5.1",
+   "text": "The pot is small.",
+   "of": "5"
+  },
+  {
+   "id": "5.2",
+   "text": "The pot is brown.",
+   "of": "5"
+  },
+  {
+   "id": "5.3",
+   "text": "The pot stands beside the sheep.",
+   "of": "5"
+  }
+ ]
+}

@@ -1,0 +1,140 @@
+{
+ "file": "6981-1",
+ "status": "filtered",
+ "hash": "0f0db77719533733",
+ "draft_hash": "0f0db77719533733",
+ "description": "A wide, low black spacecraft has a sloping bright yellow-green windshield and two rounded transparent side pods, each about as tall as the central body. Thin green rods project from the nose. Long rear arms end in white fins, and a pair of white barrels sits on top.",
+ "words": 48,
+ "lines": [
+  {
+   "id": "1",
+   "text": "The model is a spacecraft.",
+   "of": null
+  },
+  {
+   "id": "1.1",
+   "text": "The spacecraft is wide.",
+   "of": "1"
+  },
+  {
+   "id": "1.2",
+   "text": "The spacecraft is low.",
+   "of": "1"
+  },
+  {
+   "id": "1.3",
+   "text": "The spacecraft is black.",
+   "of": "1"
+  },
+  {
+   "id": "2",
+   "text": "The model has a windshield.",
+   "of": null
+  },
+  {
+   "id": "2.1",
+   "text": "The windshield is sloping.",
+   "of": "2"
+  },
+  {
+   "id": "2.2",
+   "text": "The windshield is bright yellow-green.",
+   "of": "2"
+  },
+  {
+   "id": "3",
+   "text": "The model has side pods.",
+   "of": null
+  },
+  {
+   "id": "3.1",
+   "text": "There are two side pods.",
+   "of": "3"
+  },
+  {
+   "id": "3.2",
+   "text": "The side pods are rounded.",
+   "of": "3"
+  },
+  {
+   "id": "3.3",
+   "text": "The side pods are transparent.",
+   "of": "3"
+  },
+  {
+   "id": "3.4",
+   "text": "Each side pod is about as tall as the central body.",
+   "of": "3"
+  },
+  {
+   "id": "4",
+   "text": "The model has rods.",
+   "of": null
+  },
+  {
+   "id": "4.1",
+   "text": "The rods are thin.",
+   "of": "4"
+  },
+  {
+   "id": "4.2",
+   "text": "The rods are green.",
+   "of": "4"
+  },
+  {
+   "id": "4.3",
+   "text": "The rods project from the nose.",
+   "of": "4"
+  },
+  {
+   "id": "5",
+   "text": "The model has arms.",
+   "of": null
+  },
+  {
+   "id": "5.1",
+   "text": "The arms are at the rear.",
+   "of": "5"
+  },
+  {
+   "id": "5.2",
+   "text": "The arms are long.",
+   "of": "5"
+  },
+  {
+   "id": "6",
+   "text": "The model has fins.",
+   "of": null
+  },
+  {
+   "id": "6.1",
+   "text": "The fins are white.",
+   "of": "6"
+  },
+  {
+   "id": "6.2",
+   "text": "The fins are at the ends of the rear arms.",
+   "of": "6"
+  },
+  {
+   "id": "7",
+   "text": "The model has barrels.",
+   "of": null
+  },
+  {
+   "id": "7.1",
+   "text": "There are two barrels.",
+   "of": "7"
+  },
+  {
+   "id": "7.2",
+   "text": "The barrels are white.",
+   "of": "7"
+  },
+  {
+   "id": "7.3",
+   "text": "The barrels sit on top of the spacecraft.",
+   "of": "7"
+  }
+ ]
+}

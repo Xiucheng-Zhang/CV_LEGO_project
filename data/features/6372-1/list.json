@@ -1,0 +1,165 @@
+{
+ "file": "6372-1",
+ "status": "filtered",
+ "hash": "20ed820794507663",
+ "draft_hash": "b0f6b1b8ac2ebceb",
+ "description": "A blue two-story house has a steep red roof, a tall red chimney, and yellow doors and window frames. A flat-roofed wing stands about half as tall beside it. Flowers line the lawn, with a yellow mailbox and a white garden table and chairs beside a red-and-white umbrella.",
+ "words": 48,
+ "lines": [
+  {
+   "id": "1",
+   "text": "The model has a house.",
+   "of": null
+  },
+  {
+   "id": "1.1",
+   "text": "The house is blue.",
+   "of": "1"
+  },
+  {
+   "id": "1.2",
+   "text": "The house has two stories.",
+   "of": "1"
+  },
+  {
+   "id": "1.3",
+   "text": "The house has a roof.",
+   "of": "1"
+  },
+  {
+   "id": "1.3.1",
+   "text": "The roof is steep.",
+   "of": "1.3"
+  },
+  {
+   "id": "1.3.2",
+   "text": "The roof is red.",
+   "of": "1.3"
+  },
+  {
+   "id": "1.4",
+   "text": "The house has a chimney.",
+   "of": "1"
+  },
+  {
+   "id": "1.4.1",
+   "text": "The chimney is tall.",
+   "of": "1.4"
+  },
+  {
+   "id": "1.4.2",
+   "text": "The chimney is red.",
+   "of": "1.4"
+  },
+  {
+   "id": "1.5",
+   "text": "The house has doors.",
+   "of": "1"
+  },
+  {
+   "id": "1.5.1",
+   "text": "The doors are yellow.",
+   "of": "1.5"
+  },
+  {
+   "id": "1.6",
+   "text": "The house has window frames.",
+   "of": "1"
+  },
+  {
+   "id": "1.6.1",
+   "text": "The window frames are yellow.",
+   "of": "1.6"
+  },
+  {
+   "id": "2",
+   "text": "The model has a wing.",
+   "of": null
+  },
+  {
+   "id": "2.1",
+   "text": "The wing stands beside the house.",
+   "of": "2"
+  },
+  {
+   "id": "2.2",
+   "text": "The wing is about half as tall as the house.",
+   "of": "2"
+  },
+  {
+   "id": "2.3",
+   "text": "The wing has a roof.",
+   "of": "2"
+  },
+  {
+   "id": "2.3.1",
+   "text": "The wing’s roof is flat.",
+   "of": "2.3"
+  },
+  {
+   "id": "3",
+   "text": "The model has a lawn.",
+   "of": null
+  },
+  {
+   "id": "4",
+   "text": "The model has flowers.",
+   "of": null
+  },
+  {
+   "id": "4.1",
+   "text": "The flowers line the lawn.",
+   "of": "4"
+  },
+  {
+   "id": "5",
+   "text": "The model has a mailbox.",
+   "of": null
+  },
+  {
+   "id": "5.1",
+   "text": "The mailbox is yellow.",
+   "of": "5"
+  },
+  {
+   "id": "6",
+   "text": "The model has a garden table.",
+   "of": null
+  },
+  {
+   "id": "6.1",
+   "text": "The garden table is white.",
+   "of": "6"
+  },
+  {
+   "id": "6.2",
+   "text": "The garden table is beside the umbrella.",
+   "of": "6"
+  },
+  {
+   "id": "7",
+   "text": "The model has chairs.",
+   "of": null
+  },
+  {
+   "id": "7.1",
+   "text": "The chairs are white.",
+   "of": "7"
+  },
+  {
+   "id": "7.2",
+   "text": "The chairs are beside the umbrella.",
+   "of": "7"
+  },
+  {
+   "id": "8",
+   "text": "The model has an umbrella.",
+   "of": null
+  },
+  {
+   "id": "8.1",
+   "text": "The umbrella is red-and-white.",
+   "of": "8"
+  }
+ ]
+}

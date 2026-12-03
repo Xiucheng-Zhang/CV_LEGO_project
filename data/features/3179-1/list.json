@@ -1,0 +1,145 @@
+{
+ "file": "3179-1",
+ "status": "filtered",
+ "hash": "3a25442fbff9c687",
+ "draft_hash": "3a25442fbff9c687",
+ "description": "A yellow utility truck has four black wheels, a broad windshield, and orange roof lights. Behind the cab, a gray lifting arm stretches along the bed to a white bucket about one wheel wide. White storage doors and hanging black tools line one side.",
+ "words": 44,
+ "lines": [
+  {
+   "id": "1",
+   "text": "The model is a utility truck.",
+   "of": null
+  },
+  {
+   "id": "2",
+   "text": "The model is yellow.",
+   "of": null
+  },
+  {
+   "id": "3",
+   "text": "The model has wheels.",
+   "of": null
+  },
+  {
+   "id": "3.1",
+   "text": "There are four wheels.",
+   "of": "3"
+  },
+  {
+   "id": "3.2",
+   "text": "The wheels are black.",
+   "of": "3"
+  },
+  {
+   "id": "4",
+   "text": "The model has a windshield.",
+   "of": null
+  },
+  {
+   "id": "4.1",
+   "text": "The windshield is broad.",
+   "of": "4"
+  },
+  {
+   "id": "5",
+   "text": "The model has lights.",
+   "of": null
+  },
+  {
+   "id": "5.1",
+   "text": "The lights are orange.",
+   "of": "5"
+  },
+  {
+   "id": "5.2",
+   "text": "The lights are on the roof.",
+   "of": "5"
+  },
+  {
+   "id": "6",
+   "text": "The model has a cab.",
+   "of": null
+  },
+  {
+   "id": "7",
+   "text": "The model has a bed.",
+   "of": null
+  },
+  {
+   "id": "8",
+   "text": "The model has a lifting arm.",
+   "of": null
+  },
+  {
+   "id": "8.1",
+   "text": "The lifting arm is gray.",
+   "of": "8"
+  },
+  {
+   "id": "8.2",
+   "text": "The lifting arm is behind the cab.",
+   "of": "8"
+  },
+  {
+   "id": "8.3",
+   "text": "The lifting arm stretches along the bed.",
+   "of": "8"
+  },
+  {
+   "id": "8.4",
+   "text": "The lifting arm extends to the bucket.",
+   "of": "8"
+  },
+  {
+   "id": "9",
+   "text": "The model has a bucket.",
+   "of": null
+  },
+  {
+   "id": "9.1",
+   "text": "The bucket is white.",
+   "of": "9"
+  },
+  {
+   "id": "9.2",
+   "text": "The bucket is about one wheel wide.",
+   "of": "9"
+  },
+  {
+   "id": "10",
+   "text": "The model has storage doors.",
+   "of": null
+  },
+  {
+   "id": "10.1",
+   "text": "The storage doors are white.",
+   "of": "10"
+  },
+  {
+   "id": "10.2",
+   "text": "The storage doors line one side of the model.",
+   "of": "10"
+  },
+  {
+   "id": "11",
+   "text": "The model has tools.",
+   "of": null
+  },
+  {
+   "id": "11.1",
+   "text": "The tools are black.",
+   "of": "11"
+  },
+  {
+   "id": "11.2",
+   "text": "The tools are hanging.",
+   "of": "11"
+  },
+  {
+   "id": "11.3",
+   "text": "The tools line the same side as the storage doors.",
+   "of": "11"
+  }
+ ]
+}

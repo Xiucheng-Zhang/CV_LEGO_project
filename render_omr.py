@@ -612,6 +612,15 @@ if arg("--without"):
         render(os.path.join(OUT, "final", "without_%d.png" % g))
     print("done (verification render):", OUT)
     sys.exit(0)
+if arg("--angles"):
+    # Pictures of the finished model from given directions and nothing else: "--angles 35,32;0,8" (azimuth,elevation
+    # in degrees) writes final/angle_0.png, angle_1.png, ...  Each picture is framed to fit the model.
+    for k, pair in enumerate(arg("--angles").split(";")):
+        _az, _el = (float(v) for v in pair.split(","))
+        set_camera(_az, place_camera(_az, _el), _el)
+        render(os.path.join(OUT, "final", "angle_%d.png" % k))
+    print("done (angles):", OUT)
+    sys.exit(0)
 for k, az in enumerate((35, 125, 215, 305)):
     set_camera(az, cam_dist)
     render(os.path.join(OUT, "final", "view_%d.png" % k))

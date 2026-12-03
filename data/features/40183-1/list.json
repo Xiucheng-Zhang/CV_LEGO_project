@@ -1,0 +1,170 @@
+{
+ "file": "40183-1",
+ "status": "filtered",
+ "hash": "4b29401dbbeafbfd",
+ "draft_hash": "4b29401dbbeafbfd",
+ "description": "A tan, two-story building has white trim, small square windows, and a green roof. A central clock tower rises above the roof, topped with a gray dome. White columns frame the entrance. Steps lead between two dark animal statues, with red flowers and a black post beside the pavement.",
+ "words": 49,
+ "lines": [
+  {
+   "id": "1",
+   "text": "The model has a building.",
+   "of": null
+  },
+  {
+   "id": "1.1",
+   "text": "The building is tan.",
+   "of": "1"
+  },
+  {
+   "id": "1.2",
+   "text": "The building has two stories.",
+   "of": "1"
+  },
+  {
+   "id": "2",
+   "text": "The building has trim.",
+   "of": null
+  },
+  {
+   "id": "2.1",
+   "text": "The trim is white.",
+   "of": "2"
+  },
+  {
+   "id": "3",
+   "text": "The building has windows.",
+   "of": null
+  },
+  {
+   "id": "3.1",
+   "text": "The windows are small.",
+   "of": "3"
+  },
+  {
+   "id": "3.2",
+   "text": "The windows are square.",
+   "of": "3"
+  },
+  {
+   "id": "4",
+   "text": "The building has a roof.",
+   "of": null
+  },
+  {
+   "id": "4.1",
+   "text": "The roof is green.",
+   "of": "4"
+  },
+  {
+   "id": "5",
+   "text": "The building has a clock tower.",
+   "of": null
+  },
+  {
+   "id": "5.1",
+   "text": "The clock tower is central.",
+   "of": "5"
+  },
+  {
+   "id": "5.2",
+   "text": "The clock tower rises above the roof.",
+   "of": "5"
+  },
+  {
+   "id": "6",
+   "text": "The clock tower has a dome.",
+   "of": null
+  },
+  {
+   "id": "6.1",
+   "text": "The dome tops the clock tower.",
+   "of": "6"
+  },
+  {
+   "id": "6.2",
+   "text": "The dome is gray.",
+   "of": "6"
+  },
+  {
+   "id": "7",
+   "text": "The building has an entrance.",
+   "of": null
+  },
+  {
+   "id": "8",
+   "text": "The model has columns.",
+   "of": null
+  },
+  {
+   "id": "8.1",
+   "text": "The columns are white.",
+   "of": "8"
+  },
+  {
+   "id": "8.2",
+   "text": "The columns frame the entrance.",
+   "of": "8"
+  },
+  {
+   "id": "9",
+   "text": "The model has animal statues.",
+   "of": null
+  },
+  {
+   "id": "9.1",
+   "text": "There are two animal statues.",
+   "of": "9"
+  },
+  {
+   "id": "9.2",
+   "text": "The animal statues are dark.",
+   "of": "9"
+  },
+  {
+   "id": "10",
+   "text": "The model has steps.",
+   "of": null
+  },
+  {
+   "id": "10.1",
+   "text": "The steps lead between the animal statues.",
+   "of": "10"
+  },
+  {
+   "id": "11",
+   "text": "The model has pavement.",
+   "of": null
+  },
+  {
+   "id": "12",
+   "text": "The model has flowers.",
+   "of": null
+  },
+  {
+   "id": "12.1",
+   "text": "The flowers are red.",
+   "of": "12"
+  },
+  {
+   "id": "12.2",
+   "text": "The flowers are beside the pavement.",
+   "of": "12"
+  },
+  {
+   "id": "13",
+   "text": "The model has a post.",
+   "of": null
+  },
+  {
+   "id": "13.1",
+   "text": "The post is black.",
+   "of": "13"
+  },
+  {
+   "id": "13.2",
+   "text": "The post is beside the pavement.",
+   "of": "13"
+  }
+ ]
+}

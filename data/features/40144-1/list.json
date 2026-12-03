@@ -1,0 +1,185 @@
+{
+ "file": "40144-1",
+ "status": "filtered",
+ "hash": "ab26e88733fc2fc5",
+ "draft_hash": "ab26e88733fc2fc5",
+ "description": "A small shop has a tall blue front, flat roof, and lower white sides with a blue stripe. A yellow frame surrounds the entrance beneath a red awning. A tan path crosses the gray pavement, bordered by shrubs, a black lamppost, a gray bin, and a low white seat.",
+ "words": 49,
+ "lines": [
+  {
+   "id": "1",
+   "text": "The model is a shop.",
+   "of": null
+  },
+  {
+   "id": "1.1",
+   "text": "The shop is small.",
+   "of": "1"
+  },
+  {
+   "id": "1.2",
+   "text": "The shop’s front is tall.",
+   "of": "1"
+  },
+  {
+   "id": "1.3",
+   "text": "The shop’s front is blue.",
+   "of": "1"
+  },
+  {
+   "id": "1.4",
+   "text": "The shop’s sides are lower than its front.",
+   "of": "1"
+  },
+  {
+   "id": "1.5",
+   "text": "The shop’s sides are white.",
+   "of": "1"
+  },
+  {
+   "id": "2",
+   "text": "The shop has a roof.",
+   "of": null
+  },
+  {
+   "id": "2.1",
+   "text": "The roof is flat.",
+   "of": "2"
+  },
+  {
+   "id": "3",
+   "text": "The shop has a stripe.",
+   "of": null
+  },
+  {
+   "id": "3.1",
+   "text": "The stripe is blue.",
+   "of": "3"
+  },
+  {
+   "id": "3.2",
+   "text": "The stripe is on the shop’s sides.",
+   "of": "3"
+  },
+  {
+   "id": "4",
+   "text": "The shop has an entrance.",
+   "of": null
+  },
+  {
+   "id": "5",
+   "text": "The shop has a frame.",
+   "of": null
+  },
+  {
+   "id": "5.1",
+   "text": "The frame is yellow.",
+   "of": "5"
+  },
+  {
+   "id": "5.2",
+   "text": "The frame surrounds the entrance.",
+   "of": "5"
+  },
+  {
+   "id": "6",
+   "text": "The shop has an awning.",
+   "of": null
+  },
+  {
+   "id": "6.1",
+   "text": "The awning is red.",
+   "of": "6"
+  },
+  {
+   "id": "6.2",
+   "text": "The awning is above the entrance.",
+   "of": "6"
+  },
+  {
+   "id": "7",
+   "text": "The model has a path.",
+   "of": null
+  },
+  {
+   "id": "7.1",
+   "text": "The path is tan.",
+   "of": "7"
+  },
+  {
+   "id": "8",
+   "text": "The model has pavement.",
+   "of": null
+  },
+  {
+   "id": "8.1",
+   "text": "The pavement is gray.",
+   "of": "8"
+  },
+  {
+   "id": "8.2",
+   "text": "The path crosses the pavement.",
+   "of": "8"
+  },
+  {
+   "id": "9",
+   "text": "The model has shrubs.",
+   "of": null
+  },
+  {
+   "id": "9.1",
+   "text": "The shrubs border the pavement.",
+   "of": "9"
+  },
+  {
+   "id": "10",
+   "text": "The model has a lamppost.",
+   "of": null
+  },
+  {
+   "id": "10.1",
+   "text": "The lamppost is black.",
+   "of": "10"
+  },
+  {
+   "id": "10.2",
+   "text": "The lamppost borders the pavement.",
+   "of": "10"
+  },
+  {
+   "id": "11",
+   "text": "The model has a bin.",
+   "of": null
+  },
+  {
+   "id": "11.1",
+   "text": "The bin is gray.",
+   "of": "11"
+  },
+  {
+   "id": "11.2",
+   "text": "The bin borders the pavement.",
+   "of": "11"
+  },
+  {
+   "id": "12",
+   "text": "The model has a seat.",
+   "of": null
+  },
+  {
+   "id": "12.1",
+   "text": "The seat is low.",
+   "of": "12"
+  },
+  {
+   "id": "12.2",
+   "text": "The seat is white.",
+   "of": "12"
+  },
+  {
+   "id": "12.3",
+   "text": "The seat borders the pavement.",
+   "of": "12"
+  }
+ ]
+}

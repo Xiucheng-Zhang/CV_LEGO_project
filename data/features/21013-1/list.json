@@ -1,0 +1,145 @@
+{
+ "file": "21013-1",
+ "status": "filtered",
+ "hash": "a12bc67f8cf433fa",
+ "draft_hash": "a12bc67f8cf433fa",
+ "description": "A tall, sandy-colored clock tower rises beside a building about one-third its height. White round clocks sit near the tower’s top, beneath a dark pointed roof. Narrow windows and raised columns line the walls. The shorter building has dark peaked roofs. Both stand beside a small green lawn.",
+ "words": 48,
+ "lines": [
+  {
+   "id": "1",
+   "text": "The model has a clock tower.",
+   "of": null
+  },
+  {
+   "id": "1.1",
+   "text": "The tower is tall.",
+   "of": "1"
+  },
+  {
+   "id": "1.2",
+   "text": "The tower is sandy-colored.",
+   "of": "1"
+  },
+  {
+   "id": "2",
+   "text": "The model has a building beside the tower.",
+   "of": null
+  },
+  {
+   "id": "2.1",
+   "text": "The building is about one-third the tower’s height.",
+   "of": "2"
+  },
+  {
+   "id": "3",
+   "text": "The tower has clocks.",
+   "of": null
+  },
+  {
+   "id": "3.1",
+   "text": "The clocks are white.",
+   "of": "3"
+  },
+  {
+   "id": "3.2",
+   "text": "The clocks are round.",
+   "of": "3"
+  },
+  {
+   "id": "3.3",
+   "text": "The clocks sit near the tower’s top.",
+   "of": "3"
+  },
+  {
+   "id": "3.4",
+   "text": "The clocks sit beneath the tower’s roof.",
+   "of": "3"
+  },
+  {
+   "id": "4",
+   "text": "The tower has a roof.",
+   "of": null
+  },
+  {
+   "id": "4.1",
+   "text": "The roof is dark.",
+   "of": "4"
+  },
+  {
+   "id": "4.2",
+   "text": "The roof is pointed.",
+   "of": "4"
+  },
+  {
+   "id": "5",
+   "text": "The tower has windows.",
+   "of": null
+  },
+  {
+   "id": "5.1",
+   "text": "The windows are narrow.",
+   "of": "5"
+  },
+  {
+   "id": "5.2",
+   "text": "The windows line the walls.",
+   "of": "5"
+  },
+  {
+   "id": "6",
+   "text": "The tower has columns.",
+   "of": null
+  },
+  {
+   "id": "6.1",
+   "text": "The columns are raised.",
+   "of": "6"
+  },
+  {
+   "id": "6.2",
+   "text": "The columns line the walls.",
+   "of": "6"
+  },
+  {
+   "id": "7",
+   "text": "The shorter building has roofs.",
+   "of": null
+  },
+  {
+   "id": "7.1",
+   "text": "The roofs are dark.",
+   "of": "7"
+  },
+  {
+   "id": "7.2",
+   "text": "The roofs are peaked.",
+   "of": "7"
+  },
+  {
+   "id": "8",
+   "text": "The model has a lawn.",
+   "of": null
+  },
+  {
+   "id": "8.1",
+   "text": "The lawn is small.",
+   "of": "8"
+  },
+  {
+   "id": "8.2",
+   "text": "The lawn is green.",
+   "of": "8"
+  },
+  {
+   "id": "8.3",
+   "text": "The tower stands beside the lawn.",
+   "of": "8"
+  },
+  {
+   "id": "8.4",
+   "text": "The shorter building stands beside the lawn.",
+   "of": "8"
+  }
+ ]
+}

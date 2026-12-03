@@ -1,0 +1,175 @@
+{
+ "file": "40181-1",
+ "status": "filtered",
+ "hash": "031db8c2eb191315",
+ "draft_hash": "031db8c2eb191315",
+ "description": "A small, two-story pizza shop has brown walls, white windows, and a flat gray roof. A round pizza sign hangs above a green, white, and red striped awning. Outside are yellow flowers, a green bin, and a red umbrella shading two orange seats. The umbrella reaches about halfway up the shop.",
+ "words": 51,
+ "lines": [
+  {
+   "id": "1",
+   "text": "The model is a pizza shop.",
+   "of": null
+  },
+  {
+   "id": "2",
+   "text": "The model is small.",
+   "of": null
+  },
+  {
+   "id": "3",
+   "text": "The shop has two stories.",
+   "of": null
+  },
+  {
+   "id": "4",
+   "text": "The model has walls.",
+   "of": null
+  },
+  {
+   "id": "4.1",
+   "text": "The walls are brown.",
+   "of": "4"
+  },
+  {
+   "id": "5",
+   "text": "The model has windows.",
+   "of": null
+  },
+  {
+   "id": "5.1",
+   "text": "The windows are white.",
+   "of": "5"
+  },
+  {
+   "id": "6",
+   "text": "The model has a roof.",
+   "of": null
+  },
+  {
+   "id": "6.1",
+   "text": "The roof is flat.",
+   "of": "6"
+  },
+  {
+   "id": "6.2",
+   "text": "The roof is gray.",
+   "of": "6"
+  },
+  {
+   "id": "7",
+   "text": "The model has a pizza sign.",
+   "of": null
+  },
+  {
+   "id": "7.1",
+   "text": "The pizza sign is round.",
+   "of": "7"
+  },
+  {
+   "id": "7.2",
+   "text": "The pizza sign hangs above the awning.",
+   "of": "7"
+  },
+  {
+   "id": "8",
+   "text": "The model has an awning.",
+   "of": null
+  },
+  {
+   "id": "8.1",
+   "text": "The awning is striped.",
+   "of": "8"
+  },
+  {
+   "id": "8.2",
+   "text": "The awning has green stripes.",
+   "of": "8"
+  },
+  {
+   "id": "8.3",
+   "text": "The awning has white stripes.",
+   "of": "8"
+  },
+  {
+   "id": "8.4",
+   "text": "The awning has red stripes.",
+   "of": "8"
+  },
+  {
+   "id": "9",
+   "text": "The model has flowers.",
+   "of": null
+  },
+  {
+   "id": "9.1",
+   "text": "The flowers are yellow.",
+   "of": "9"
+  },
+  {
+   "id": "9.2",
+   "text": "The flowers are outside the shop.",
+   "of": "9"
+  },
+  {
+   "id": "10",
+   "text": "The model has a bin.",
+   "of": null
+  },
+  {
+   "id": "10.1",
+   "text": "The bin is green.",
+   "of": "10"
+  },
+  {
+   "id": "10.2",
+   "text": "The bin is outside the shop.",
+   "of": "10"
+  },
+  {
+   "id": "11",
+   "text": "The model has an umbrella.",
+   "of": null
+  },
+  {
+   "id": "11.1",
+   "text": "The umbrella is red.",
+   "of": "11"
+  },
+  {
+   "id": "11.2",
+   "text": "The umbrella is outside the shop.",
+   "of": "11"
+  },
+  {
+   "id": "11.3",
+   "text": "The umbrella shades the seats.",
+   "of": "11"
+  },
+  {
+   "id": "11.4",
+   "text": "The umbrella reaches about halfway up the shop.",
+   "of": "11"
+  },
+  {
+   "id": "12",
+   "text": "The model has seats.",
+   "of": null
+  },
+  {
+   "id": "12.1",
+   "text": "There are two seats.",
+   "of": "12"
+  },
+  {
+   "id": "12.2",
+   "text": "The seats are orange.",
+   "of": "12"
+  },
+  {
+   "id": "12.3",
+   "text": "The seats are outside the shop.",
+   "of": "12"
+  }
+ ]
+}

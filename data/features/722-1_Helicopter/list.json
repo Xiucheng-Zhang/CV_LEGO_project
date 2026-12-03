@@ -1,0 +1,130 @@
+{
+ "file": "722-1_Helicopter",
+ "status": "filtered",
+ "hash": "92646bc806597881",
+ "draft_hash": "92646bc806597881",
+ "description": "A red helicopter has a rounded, clear cockpit, a narrow tail about as long as its body, and two red landing skids. Its long red main rotor stretches well beyond both sides of the body. A small yellow, cross-shaped tail rotor and gray side stripes add contrasting details.",
+ "words": 48,
+ "lines": [
+  {
+   "id": "1",
+   "text": "The model is a helicopter.",
+   "of": null
+  },
+  {
+   "id": "2",
+   "text": "The model is red.",
+   "of": null
+  },
+  {
+   "id": "3",
+   "text": "The model has a cockpit.",
+   "of": null
+  },
+  {
+   "id": "3.1",
+   "text": "The cockpit is rounded.",
+   "of": "3"
+  },
+  {
+   "id": "3.2",
+   "text": "The cockpit is clear.",
+   "of": "3"
+  },
+  {
+   "id": "4",
+   "text": "The model has a tail.",
+   "of": null
+  },
+  {
+   "id": "4.1",
+   "text": "The tail is narrow.",
+   "of": "4"
+  },
+  {
+   "id": "4.2",
+   "text": "The tail is about as long as the body.",
+   "of": "4"
+  },
+  {
+   "id": "5",
+   "text": "The model has landing skids.",
+   "of": null
+  },
+  {
+   "id": "5.1",
+   "text": "There are two landing skids.",
+   "of": "5"
+  },
+  {
+   "id": "5.2",
+   "text": "The landing skids are red.",
+   "of": "5"
+  },
+  {
+   "id": "6",
+   "text": "The model has a main rotor.",
+   "of": null
+  },
+  {
+   "id": "6.1",
+   "text": "The main rotor is long.",
+   "of": "6"
+  },
+  {
+   "id": "6.2",
+   "text": "The main rotor is red.",
+   "of": "6"
+  },
+  {
+   "id": "6.3",
+   "text": "The main rotor stretches well beyond both sides of the body.",
+   "of": "6"
+  },
+  {
+   "id": "7",
+   "text": "The model has a tail rotor.",
+   "of": null
+  },
+  {
+   "id": "7.1",
+   "text": "The tail rotor is small.",
+   "of": "7"
+  },
+  {
+   "id": "7.2",
+   "text": "The tail rotor is yellow.",
+   "of": "7"
+  },
+  {
+   "id": "7.3",
+   "text": "The tail rotor is cross-shaped.",
+   "of": "7"
+  },
+  {
+   "id": "7.4",
+   "text": "The tail rotor adds a contrasting detail.",
+   "of": "7"
+  },
+  {
+   "id": "8",
+   "text": "The model has stripes.",
+   "of": null
+  },
+  {
+   "id": "8.1",
+   "text": "The stripes are gray.",
+   "of": "8"
+  },
+  {
+   "id": "8.2",
+   "text": "The stripes are on the sides.",
+   "of": "8"
+  },
+  {
+   "id": "8.3",
+   "text": "The stripes add contrasting details.",
+   "of": "8"
+  }
+ ]
+}

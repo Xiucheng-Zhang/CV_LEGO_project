@@ -272,10 +272,14 @@ SIDES = (("top", "from above"), ("front", "from -z"), ("back", "from +z"), ("lef
 
 
 def write_views(alpha, rgb, path) -> None:
-    """The five flat views in one row, each with its name above it."""
+    """The five flat views of a colour volume in one row, each with its name above it."""
+    write_sides({n: (c, col) for n, c, col in L.views(alpha, rgb)}, path)
+
+
+def write_sides(got: dict, path) -> None:
+    """The five flat views {name: (coverage, colour)} in one row, each with its name above it."""
     from PIL import Image, ImageDraw
 
-    got = {n: (c, col) for n, c, col in L.views(alpha, rgb)}
     grey = np.array([205.0, 208, 214])
     longest = max(max(c.shape) for c, _ in got.values()) + 2 * int(round(20 / C.P))
     k = max(2, min(5, int(round(520 / longest))))

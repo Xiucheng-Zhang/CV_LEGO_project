@@ -1,0 +1,135 @@
+{
+ "file": "41616-1",
+ "status": "filtered",
+ "hash": "be6e2ae566759a37",
+ "draft_hash": "be6e2ae566759a37",
+ "description": "A girl with a head wider than her body has long, wavy brown hair, short bangs, and large black eyes. She wears a gray sweater with a red-and-yellow tie, a dark gray skirt, and black shoes. She holds a brown wand in one hand and a book in the other.",
+ "words": 50,
+ "lines": [
+  {
+   "id": "1",
+   "text": "The model depicts a girl.",
+   "of": null
+  },
+  {
+   "id": "2",
+   "text": "The girl has a head.",
+   "of": null
+  },
+  {
+   "id": "2.1",
+   "text": "Her head is wider than her body.",
+   "of": "2"
+  },
+  {
+   "id": "3",
+   "text": "The girl has hair.",
+   "of": null
+  },
+  {
+   "id": "3.1",
+   "text": "Her hair is long.",
+   "of": "3"
+  },
+  {
+   "id": "3.2",
+   "text": "Her hair is wavy.",
+   "of": "3"
+  },
+  {
+   "id": "3.3",
+   "text": "Her hair is brown.",
+   "of": "3"
+  },
+  {
+   "id": "4",
+   "text": "The girl has bangs.",
+   "of": null
+  },
+  {
+   "id": "4.1",
+   "text": "Her bangs are short.",
+   "of": "4"
+  },
+  {
+   "id": "5",
+   "text": "The girl has eyes.",
+   "of": null
+  },
+  {
+   "id": "5.1",
+   "text": "Her eyes are large.",
+   "of": "5"
+  },
+  {
+   "id": "5.2",
+   "text": "Her eyes are black.",
+   "of": "5"
+  },
+  {
+   "id": "6",
+   "text": "The girl wears a sweater.",
+   "of": null
+  },
+  {
+   "id": "6.1",
+   "text": "Her sweater is gray.",
+   "of": "6"
+  },
+  {
+   "id": "6.2",
+   "text": "Her sweater has a tie.",
+   "of": "6"
+  },
+  {
+   "id": "6.2.1",
+   "text": "Her tie is red and yellow.",
+   "of": "6.2"
+  },
+  {
+   "id": "7",
+   "text": "The girl wears a skirt.",
+   "of": null
+  },
+  {
+   "id": "7.1",
+   "text": "Her skirt is dark gray.",
+   "of": "7"
+  },
+  {
+   "id": "8",
+   "text": "The girl wears shoes.",
+   "of": null
+  },
+  {
+   "id": "8.1",
+   "text": "Her shoes are black.",
+   "of": "8"
+  },
+  {
+   "id": "9",
+   "text": "The girl holds a wand.",
+   "of": null
+  },
+  {
+   "id": "9.1",
+   "text": "Her wand is brown.",
+   "of": "9"
+  },
+  {
+   "id": "9.2",
+   "text": "She holds her wand in one hand.",
+   "of": "9"
+  },
+  {
+   "id": "10",
+   "text": "The girl holds a book.",
+   "of": null
+  },
+  {
+   "id": "10.1",
+   "text": "She holds her book in the other hand.",
+   "of": "10"
+  }
+ ]
+}

@@ -1,0 +1,165 @@
+{
+ "file": "6743-1",
+ "status": "filtered",
+ "hash": "48917b0347a463b5",
+ "draft_hash": "48917b0347a463b5",
+ "description": "A green sports car has a low hood, a short roof, and four black tires with silver wheels. A broad gray stripe bordered in white runs along the hood and roof. A rear wing spans the car’s width. Clear headlights, red and orange taillights, and yellow plates mark the ends.",
+ "words": 50,
+ "lines": [
+  {
+   "id": "1",
+   "text": "The model is a sports car.",
+   "of": null
+  },
+  {
+   "id": "1.1",
+   "text": "The car is green.",
+   "of": "1"
+  },
+  {
+   "id": "2",
+   "text": "The car has a hood.",
+   "of": null
+  },
+  {
+   "id": "2.1",
+   "text": "The hood is low.",
+   "of": "2"
+  },
+  {
+   "id": "3",
+   "text": "The car has a roof.",
+   "of": null
+  },
+  {
+   "id": "3.1",
+   "text": "The roof is short.",
+   "of": "3"
+  },
+  {
+   "id": "4",
+   "text": "The car has tires.",
+   "of": null
+  },
+  {
+   "id": "4.1",
+   "text": "There are four tires.",
+   "of": "4"
+  },
+  {
+   "id": "4.2",
+   "text": "The tires are black.",
+   "of": "4"
+  },
+  {
+   "id": "4.3",
+   "text": "The tires have wheels.",
+   "of": "4"
+  },
+  {
+   "id": "4.3.1",
+   "text": "The wheels are silver.",
+   "of": "4.3"
+  },
+  {
+   "id": "5",
+   "text": "The car has a stripe.",
+   "of": null
+  },
+  {
+   "id": "5.1",
+   "text": "The stripe is broad.",
+   "of": "5"
+  },
+  {
+   "id": "5.2",
+   "text": "The stripe is gray.",
+   "of": "5"
+  },
+  {
+   "id": "5.3",
+   "text": "The stripe runs along the hood.",
+   "of": "5"
+  },
+  {
+   "id": "5.4",
+   "text": "The stripe runs along the roof.",
+   "of": "5"
+  },
+  {
+   "id": "5.5",
+   "text": "The stripe has borders.",
+   "of": "5"
+  },
+  {
+   "id": "5.5.1",
+   "text": "The borders are white.",
+   "of": "5.5"
+  },
+  {
+   "id": "6",
+   "text": "The car has a wing.",
+   "of": null
+  },
+  {
+   "id": "6.1",
+   "text": "The wing is at the rear.",
+   "of": "6"
+  },
+  {
+   "id": "6.2",
+   "text": "The wing spans the car’s width.",
+   "of": "6"
+  },
+  {
+   "id": "7",
+   "text": "The car has headlights.",
+   "of": null
+  },
+  {
+   "id": "7.1",
+   "text": "The headlights are clear.",
+   "of": "7"
+  },
+  {
+   "id": "7.2",
+   "text": "The headlights mark the car’s ends.",
+   "of": "7"
+  },
+  {
+   "id": "8",
+   "text": "The car has taillights.",
+   "of": null
+  },
+  {
+   "id": "8.1",
+   "text": "The taillights have red coloring.",
+   "of": "8"
+  },
+  {
+   "id": "8.2",
+   "text": "The taillights have orange coloring.",
+   "of": "8"
+  },
+  {
+   "id": "8.3",
+   "text": "The taillights mark the car’s ends.",
+   "of": "8"
+  },
+  {
+   "id": "9",
+   "text": "The car has plates.",
+   "of": null
+  },
+  {
+   "id": "9.1",
+   "text": "The plates are yellow.",
+   "of": "9"
+  },
+  {
+   "id": "9.2",
+   "text": "The plates mark the car’s ends.",
+   "of": "9"
+  }
+ ]
+}

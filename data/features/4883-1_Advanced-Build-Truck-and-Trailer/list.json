@@ -1,0 +1,165 @@
+{
+ "file": "4883-1_Advanced-Build-Truck-and-Trailer",
+ "status": "filtered",
+ "hash": "d5b6d82244fa2d10",
+ "draft_hash": "d5b6d82244fa2d10",
+ "description": "A red truck pulls a long, low trailer. Its tall cab has a wide windshield, sloping roof, silver grille, and four round headlights. The truck and trailer each have six black wheels. The trailer has a dark flat bed and two upright red frames about half the cab’s height.",
+ "words": 49,
+ "lines": [
+  {
+   "id": "1",
+   "text": "The model has a truck.",
+   "of": null
+  },
+  {
+   "id": "1.1",
+   "text": "The truck is red.",
+   "of": "1"
+  },
+  {
+   "id": "2",
+   "text": "The model has a trailer.",
+   "of": null
+  },
+  {
+   "id": "2.1",
+   "text": "The truck pulls the trailer.",
+   "of": "2"
+  },
+  {
+   "id": "2.2",
+   "text": "The trailer is long.",
+   "of": "2"
+  },
+  {
+   "id": "2.3",
+   "text": "The trailer is low.",
+   "of": "2"
+  },
+  {
+   "id": "3",
+   "text": "The truck has a cab.",
+   "of": null
+  },
+  {
+   "id": "3.1",
+   "text": "The cab is tall.",
+   "of": "3"
+  },
+  {
+   "id": "4",
+   "text": "The cab has a windshield.",
+   "of": null
+  },
+  {
+   "id": "4.1",
+   "text": "The windshield is wide.",
+   "of": "4"
+  },
+  {
+   "id": "5",
+   "text": "The cab has a roof.",
+   "of": null
+  },
+  {
+   "id": "5.1",
+   "text": "The roof slopes.",
+   "of": "5"
+  },
+  {
+   "id": "6",
+   "text": "The cab has a grille.",
+   "of": null
+  },
+  {
+   "id": "6.1",
+   "text": "The grille is silver.",
+   "of": "6"
+  },
+  {
+   "id": "7",
+   "text": "The cab has headlights.",
+   "of": null
+  },
+  {
+   "id": "7.1",
+   "text": "There are four headlights.",
+   "of": "7"
+  },
+  {
+   "id": "7.2",
+   "text": "The headlights are round.",
+   "of": "7"
+  },
+  {
+   "id": "8",
+   "text": "The truck has wheels.",
+   "of": null
+  },
+  {
+   "id": "8.1",
+   "text": "The truck has six wheels.",
+   "of": "8"
+  },
+  {
+   "id": "8.2",
+   "text": "The truck’s wheels are black.",
+   "of": "8"
+  },
+  {
+   "id": "9",
+   "text": "The trailer has wheels.",
+   "of": null
+  },
+  {
+   "id": "9.1",
+   "text": "The trailer has six wheels.",
+   "of": "9"
+  },
+  {
+   "id": "9.2",
+   "text": "The trailer’s wheels are black.",
+   "of": "9"
+  },
+  {
+   "id": "10",
+   "text": "The trailer has a bed.",
+   "of": null
+  },
+  {
+   "id": "10.1",
+   "text": "The bed is dark.",
+   "of": "10"
+  },
+  {
+   "id": "10.2",
+   "text": "The bed is flat.",
+   "of": "10"
+  },
+  {
+   "id": "11",
+   "text": "The trailer has frames.",
+   "of": null
+  },
+  {
+   "id": "11.1",
+   "text": "There are two frames.",
+   "of": "11"
+  },
+  {
+   "id": "11.2",
+   "text": "The frames are upright.",
+   "of": "11"
+  },
+  {
+   "id": "11.3",
+   "text": "The frames are red.",
+   "of": "11"
+  },
+  {
+   "id": "11.4",
+   "text": "The frames are about half the cab’s height.",
+   "of": "11"
+  }
+ ]
+}

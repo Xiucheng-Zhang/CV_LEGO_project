@@ -1,0 +1,190 @@
+{
+ "file": "40180-1",
+ "status": "filtered",
+ "hash": "75a61cca4ef15c78",
+ "draft_hash": "75a61cca4ef15c78",
+ "description": "A small cinema has tan walls, a dark blue flat roof, and a tall white sign with four yellow lights. Two spotlights flank a gray entrance canopy. A short red carpet leads between two green plants in purple pots. A black post holds a white sign beside the front steps.",
+ "words": 50,
+ "lines": [
+  {
+   "id": "1",
+   "text": "The model is a cinema.",
+   "of": null
+  },
+  {
+   "id": "1.1",
+   "text": "The cinema is small.",
+   "of": "1"
+  },
+  {
+   "id": "2",
+   "text": "The cinema has walls.",
+   "of": null
+  },
+  {
+   "id": "2.1",
+   "text": "The walls are tan.",
+   "of": "2"
+  },
+  {
+   "id": "3",
+   "text": "The cinema has a roof.",
+   "of": null
+  },
+  {
+   "id": "3.1",
+   "text": "The roof is dark blue.",
+   "of": "3"
+  },
+  {
+   "id": "3.2",
+   "text": "The roof is flat.",
+   "of": "3"
+  },
+  {
+   "id": "4",
+   "text": "The cinema has a sign.",
+   "of": null
+  },
+  {
+   "id": "4.1",
+   "text": "The sign is tall.",
+   "of": "4"
+  },
+  {
+   "id": "4.2",
+   "text": "The sign is white.",
+   "of": "4"
+  },
+  {
+   "id": "4.3",
+   "text": "The sign has lights.",
+   "of": "4"
+  },
+  {
+   "id": "4.3.1",
+   "text": "There are four lights.",
+   "of": "4.3"
+  },
+  {
+   "id": "4.3.2",
+   "text": "The lights are yellow.",
+   "of": "4.3"
+  },
+  {
+   "id": "5",
+   "text": "The cinema has an entrance canopy.",
+   "of": null
+  },
+  {
+   "id": "5.1",
+   "text": "The entrance canopy is gray.",
+   "of": "5"
+  },
+  {
+   "id": "6",
+   "text": "The cinema has spotlights.",
+   "of": null
+  },
+  {
+   "id": "6.1",
+   "text": "There are two spotlights.",
+   "of": "6"
+  },
+  {
+   "id": "6.2",
+   "text": "The spotlights flank the entrance canopy.",
+   "of": "6"
+  },
+  {
+   "id": "7",
+   "text": "The cinema has a carpet.",
+   "of": null
+  },
+  {
+   "id": "7.1",
+   "text": "The carpet is short.",
+   "of": "7"
+  },
+  {
+   "id": "7.2",
+   "text": "The carpet is red.",
+   "of": "7"
+  },
+  {
+   "id": "8",
+   "text": "The cinema has plants.",
+   "of": null
+  },
+  {
+   "id": "8.1",
+   "text": "There are two plants.",
+   "of": "8"
+  },
+  {
+   "id": "8.2",
+   "text": "The plants are green.",
+   "of": "8"
+  },
+  {
+   "id": "8.3",
+   "text": "The carpet leads between the plants.",
+   "of": "8"
+  },
+  {
+   "id": "9",
+   "text": "The cinema has pots.",
+   "of": null
+  },
+  {
+   "id": "9.1",
+   "text": "The pots are purple.",
+   "of": "9"
+  },
+  {
+   "id": "9.2",
+   "text": "The plants are in the pots.",
+   "of": "9"
+  },
+  {
+   "id": "10",
+   "text": "The cinema has steps.",
+   "of": null
+  },
+  {
+   "id": "10.1",
+   "text": "The steps are at the front.",
+   "of": "10"
+  },
+  {
+   "id": "11",
+   "text": "The cinema has a post.",
+   "of": null
+  },
+  {
+   "id": "11.1",
+   "text": "The post is black.",
+   "of": "11"
+  },
+  {
+   "id": "12",
+   "text": "The cinema has another sign.",
+   "of": null
+  },
+  {
+   "id": "12.1",
+   "text": "This sign is white.",
+   "of": "12"
+  },
+  {
+   "id": "12.2",
+   "text": "The post holds this sign.",
+   "of": "12"
+  },
+  {
+   "id": "12.3",
+   "text": "This sign is beside the front steps.",
+   "of": "12"
+  }
+ ]
+}

@@ -202,55 +202,83 @@ become four), last the overall shape turns into a few large blocks.
 ### What it does
 
 Merge the parts of the original, step by step, into N boxes, where N is the part limit. The result is a rough shape of
-the original at that number of parts.
+the original.
 
 1. Take every part of the original that can be seen from outside as a box with its colour.
-2. At each step merge two neighbouring groups into one larger box (the box around both), cheapest pair first. The
-   cost is the sum of two terms: the empty volume the common box adds, and the loss from turning two colours into one.
-3. Stop when at most N boxes are left. Each box takes the colour that fills most of it.
-4. Draw the boxes in one picture (from above and from four sides) and put it in the agent's workspace. The task text
+2. One step merges two neighbouring groups into one box (the box around both), in one of their two colours.
+3. The cost of a step is how much farther the boxes then look from the original, seen from above and from the four
+   sides. A pixel counts 1 where the outline is wrong (a box where the original has nothing, or the reverse), and the
+   colour difference as the eye sees it where the colour is wrong (CIELAB distance divided by 100, so black against
+   white is 1). Of the two colours the box takes the one that costs less. The cheapest step is taken; steps that cost
+   the same are taken together.
+4. Stop when at most N boxes are left.
+5. Draw the boxes in one picture (from above and from four sides) and put it in the agent's workspace. The task text
    gains two lines that say what the picture is.
 
-The part limit decides only where the merging stops. Every level needs merging: n parts must become N boxes, so the
-fewer the parts, the coarser the shape.
+The cost has one term, how different it looks, and no weight set by hand. A merge that cannot be seen is free;
+covering a gap that shows costs its area.
 
-The agent gets this picture and nothing else: no numbers, shares or priorities, no score, no new command or
-requirement, and no statement that one box stands for one part.
+The part limit decides only where the merging stops. The agent gets this picture and nothing else: no numbers, shares
+or priorities, no score, no new command or requirement, and no statement that one box stands for one part.
 
 ### What we saw
 
-The 6 originals at one quarter and one eighth, one run each, 12 runs, compared by eye with the designs made without
-the reference picture. All were valid, and the runs took about as long as without it.
+The 6 originals at one quarter and one eighth, one run each, 12 runs. All were valid, and the runs took about as long
+as without the picture. Compared by eye with the designs made without it:
 
 | | 1/4 | 1/8 |
 |---|---|---|
-| Clearly better | Brandenburg Gate, plane | Brandenburg Gate |
-| Slightly better | Hermione | helicopter |
-| About the same | tanker, spaceship, helicopter | spaceship, plane |
-| Better in one way, worse in another | none | tanker, Hermione |
-| Clearly worse | none | none |
+| Clearly better | Brandenburg Gate | Brandenburg Gate |
+| Slightly better | none | plane |
+| About the same | plane, spaceship, helicopter, Hermione | tanker, Hermione |
+| Better in one way, worse in another | tanker | spaceship |
+| Worse | none | helicopter (tail rotor gone) |
 
-The gains are in proportions and layout.
+Mean overlap of outlines (a hint only; unreliable for thin shapes): at one quarter 0.71 without the picture and 0.72
+with it; at one eighth 0.66 and 0.67.
 
-**These conclusions are weak.** Each case was run once and judged by eye. The tanker was run a second time under the
-same conditions, and the two runs differ from each other as much as a run with the picture differs from a run without
-it. Only the Brandenburg Gate was clearly better at both levels.
+**These conclusions are weak.** Each case was run once and judged by eye. With the previous version of the method the
+tanker was run a second time under the same conditions, and the two runs differed from each other as much as a run
+with the picture differs from a run without it. One thing is stable: the Brandenburg Gate is clearly better at both
+levels, as it was with the previous version.
+
+### A finding that bears on the method: with fewer parts the design shrinks, and by how much follows from the part list
+
+Size of the 24 pilot designs relative to the original (cube root of the product of the three sides, median):
+
+| | 3/4 | 1/2 | 1/4 | 1/8 |
+|---|---|---|---|---|
+| Seen | 1.00 | 0.96 | 0.81 | 0.68 |
+| From the part list | 0.98 | 0.93 | 0.83 | 0.72 |
+
+The rule: take the N largest parts of the original; the share of all parts' volume they make up, to the power 1/3.
+No number is set by hand, and it is off by 0.06 on average (the cube root of the share of parts is off by 0.14). It
+was checked on 6 originals only.
+
+This points at a problem the reference picture has not solved: a box is not a part. The picture is as large as the
+original, and N parts cannot build something that large. The Brandenburg Gate looks almost like the original at 45
+boxes, so its picture is the same at one half, one quarter and one eighth.
 
 ### Tried and dropped
+
+The code of each is kept in `budget/tried/`, with a note on what it was.
 
 | Approach | Outcome | Lesson |
 |---|---|---|
 | Reduce the original to a coarse grid matched to the limit and give the agent a score of agreement with the grid | Proportions clearly better at one half; at one quarter and one eighth the agent gave up wheels and a statue to raise the score | Give the agent no score to chase |
 | Smooth the surface colours while keeping edges, then merge them into N colour areas | Hardly any help | An original has only 8 to 18 colour areas of its own, fewer than the part limit, so the merging did nothing. Few parts limit the shape, not the number of colours |
 | Add a table with each area's share of the surface | The helicopter's tail rotor (2%) was left out | Nothing in the material may read as a ranking |
+| Merge into N boxes with cost = empty volume added + a hand-set weight times the colour loss | At one eighth the picture's shape went wrong (a few large black blocks); the designs could not be told apart from those of the current version | Price a merge by how different it looks; the hand-set weight is gone |
+| Shrink the original to the size computed above and redraw it on the brick grid | The pictures break up: when the factor is not a whole number, part boundaries no longer fall on the grid | Do not resample on the grid; only the size rule was kept |
 
 ### Known faults of the method
 
-- A box can cover space it should not (the box around an L-shaped group of parts has one corner too many).
-- Two small things that mirror each other (two eyes) are sometimes merged differently, because the parts around them
-  are not exactly mirrored.
-- Two numbers were set by hand and not tuned: how a colour change is weighed against added empty volume, and how close
-  two groups must be to count as neighbours.
+- A box is not a part (see above). The picture says roughly what the original looks like, not what N parts can build.
+- A box can only cover more, never less: the box around an L-shaped group of parts has one corner too many.
+- Small things that matter are not protected: the window of the tanker's cab is merged away at one eighth.
+- Where the original is not exactly mirrored, two small things that look mirrored can be merged differently
+  (Hermione keeps one eye at 16 boxes).
+- One number was set by hand and not tuned: how close two groups must be to count as neighbours.
 
 ---
 

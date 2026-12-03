@@ -15,12 +15,24 @@ parts, is one connected object and passes BrickAgent's check (exact joins, no co
 | `data/originals/<file>/final.ldr`, `final.json` | each original and its part inventory |
 | `budget/run_pilot.py` | runs the agent (Codex CLI in its sandbox), judges, renders, writes a results page |
 | `budget/task.py` | the workspace and the prompt |
+| `budget/run_retry.py` | `run_pilot.py` with retries, for runs left alone for hours |
 | `budget/checks.py` | the checks, shared by the agent's `validate` and the judging |
 | `budget/agent_tools/` | the agent's commands: `validate`, `render` |
 | `budget/outside.py`, `client.py`, `viewer_client.py` | rendering and record keeping outside the sandbox |
-| `budget/parts_boxes.py` | current method: the original merged into N one-colour boxes, given as a reference picture |
-| `budget/blocks3d.py`, `coarse.py`, `look.py`, `parts_merge.py`, `blur_*.py` | earlier versions of the method, kept for the record |
-| `budget/show_runs.py`, `compare_runs.py` | side-by-side pictures of two or more sets of runs |
+| `budget/model.py` | an LDraw model as geometry: its parts, their boxes and colours, which part is seen where |
+| `budget/reference.py` | the method: the original merged into at most N one-colour boxes, given to the agent as one picture |
+| `budget/show_reference.py` | the reference picture of an original at each limit, side by side |
+| `budget/show_runs.py` | one picture per limit: every original and the designs of two or more sets of runs |
+| `budget/measure.py` | measures that call no model: outline overlap, size of a design, size expected from the part list |
+| `budget/pictures.py` | drawing helpers |
+| `budget/features.py` | evaluation: how many of the original's features a redesign keeps (a frozen list of facts per original, each asked on the redesign) |
+| `budget/features_page.py` | the page on which a person reads the lists and marks lines to delete |
+| `budget/features_compare.py` | tables from the feature answers: score per set of runs and level, one group of runs against another |
+| `budget/pairs.py` | evaluation: which of two redesigns looks more like the original, asked pairwise and fitted to one scale |
+| `budget/blind.py` | a person's blind choice between two redesigns, and how it agrees with the two automatic numbers |
+| `budget/ask.py` | one question to a vision model (Codex CLI, read-only sandbox); used by `features.py` and `pairs.py` |
+| `budget/night_report.py` | one page that puts a new set of runs next to the earlier ones: numbers on top, pictures below |
+| `budget/tried/` | earlier versions of the method, kept for the record; see its README for what each was and why it was dropped |
 | `budget/brickagent_scripts/` | BrickAgent's prompt and validator, copied unchanged (MIT, see its LICENSE) |
 | `render_omr.py` and `ldraw_*.py`, `deps_omr.py` | Blender renderer used for the result pictures |
 
@@ -45,13 +57,70 @@ cd budget
 ../.venv-brick/bin/python run_pilot.py --tag plain --originals 6695-1 --levels quarter,eighth --prepare
 # the plain task
 ../.venv-brick/bin/python run_pilot.py --tag plain --originals 6695-1 --levels quarter,eighth --jobs 2
-# the same with the reference picture (parts_boxes.py)
-../.venv-brick/bin/python run_pilot.py --tag guided --originals 6695-1 --levels quarter,eighth --guide boxes --jobs 2
+# the same with the reference picture
+../.venv-brick/bin/python run_pilot.py --tag guided --originals 6695-1 --levels quarter,eighth --reference --jobs 2
 # one picture per level: original, plain, guided
 ../.venv-brick/bin/python show_runs.py quarter,eighth plain=plain guided=guided
+# the reference picture alone, no model call
+../.venv-brick/bin/python reference.py 6695-1 --levels quarter,eighth
+../.venv-brick/bin/python show_reference.py 6695-1=left
+# how much the designs of a set of runs shrink, and the size expected from the part list
+../.venv-brick/bin/python measure.py sizes plain
+# two conditions, each run twice: the gap between two runs of one condition, and the gap between the conditions
+../.venv-brick/bin/python measure.py repeats plain_1,plain_2 guided_1,guided_2
+# the task text also gives the order of work (describe, decide, build, check); with retries for long runs
+../.venv-brick/bin/python run_retry.py -- --tag plan --originals 6695-1 --levels quarter,eighth --plan
 ```
 
+## The reference picture
+
+`reference.py` turns the original into at most N one-colour boxes, N being the part limit:
+
+1. Every part that can be seen from outside is a box in its own colour.
+2. One step merges two neighbouring groups of parts into one box, the box around both, in one of their two colours.
+3. The cost of a step is how much farther the boxes then look from the original, seen from above and from the four
+   sides: a pixel counts 1 where the outline is wrong, and the colour difference as the eye sees it (CIELAB) where the
+   colour is wrong. The cheapest step is taken; steps that cost the same are taken together.
+4. Merging stops at N boxes. The agent gets the five views as one picture, `target/boxes.png`, and two lines in the
+   task text that say what it is. It gets no numbers, no score and no new command.
+
 Results go to `data/budget_runs/<tag>/` (not in the repository).
+
+## Evaluation
+
+Two numbers per design, both from a vision model that sees eight pictures of the design, and a check of both
+against a person. No step calls a model unless it is given `--send`; without it the step writes what it would send
+and stops. `--fake` answers by chance, to test the scripts.
+
+```bash
+cd budget
+# eight pictures of every original and every design of a set of runs
+../.venv-brick/bin/python features.py views --tag plain
+# the list of each original: a description of at most 50 words, rewritten one fact per line
+../.venv-brick/bin/python features.py draft --tag plain --send
+# the list is asked on the original itself; lines answered no are dropped
+../.venv-brick/bin/python features.py filter --tag plain --send
+# a person reads the lists and deletes lines that should not be there, then the lists are final
+../.venv-brick/bin/python features_page.py page --tag plain
+../.venv-brick/bin/python features_page.py apply marks.json
+../.venv-brick/bin/python features.py freeze --tag plain
+# every design is asked the list of its original; the score is the share of lines that are true of it
+../.venv-brick/bin/python features.py judge --tag plain --send
+../.venv-brick/bin/python features.py judge --tag guided --send
+../.venv-brick/bin/python features_compare.py --a plain --b guided
+# pairwise: the original and two redesigns, the model says which looks more like it; every pair in both orders
+../.venv-brick/bin/python pairs.py ask --tags plain guided --send
+../.venv-brick/bin/python pairs.py fit --tags plain guided
+# a person's blind choice on the same pairs, and how often each number agrees with it
+../.venv-brick/bin/python blind.py page --name v1 --tags plain guided --levels quarter,eighth
+../.venv-brick/bin/python blind.py score --name v1 results.json
+```
+
+Lists are kept in `data/features/<file>/list.json`, answers next to each design under `data/budget_runs/`.
+
+The repository holds the lists of the 30 originals of the pilot (850 lines), the ones its scores were computed
+with. Their status is `filtered`: a person has not yet read them and frozen them, so the pilot was judged with
+`--allow-unfrozen`.
 
 ## Sources
 

@@ -1,9 +1,11 @@
-"""Run the redesign task: one agent, some originals, the three limits.
+"""Run the redesign task: one agent, some originals, some part limits.
 
     ../.venv-brick/bin/python run_pilot.py --tag pilot1 --originals 6695-1 --prepare     workspaces and prompts only
     ../.venv-brick/bin/python run_pilot.py --tag pilot1 --originals 6695-1 [--jobs 3]    run the agent, judge, render
     ../.venv-brick/bin/python run_pilot.py --tag pilot1 --originals 6695-1 --no-agent    judge and render what is there
-    ../.venv-brick/bin/python run_pilot.py --tag pilot1 --page                           rebuild the page only
+    ../.venv-brick/bin/python run_pilot.py --tag pilot1 --page                           rebuild the page only, runs nothing
+    ../.venv-brick/bin/python run_pilot.py --tag guided --originals 6695-1 --reference   the same task with the reference
+                                                                                         picture (reference.py)
 
 Each (original, limit) is one run in a workspace of its own; the limits of one original do not see each other.
 With --chain they are done one after another instead and a later one is given the earlier results.
@@ -12,7 +14,7 @@ A run that already has a result is skipped, so repeating a command never calls t
 Under data/budget_runs/<tag>/<file>/:
     original/               the original as given to the agent (model.mpd, views.png, parts.json: the judging copy)
     renders/original/       the original in our Blender pictures, for the page
-    <level>/work/           the agent's workspace
+    <level>/work/           the agent's workspace (with --reference it also holds target/boxes.png)
     <level>/log/            prompt.md, the agent's event stream (events.jsonl), its last message
     <level>/history/        every `validate` (source + report) and every picture the agent asked for, in order
     <level>/judge/          a copy of the final workspace, validation.json, model.ldr
@@ -52,11 +54,9 @@ PASS_ON = ("HOME", "USER", "LOGNAME", "TMPDIR", "LANG", "LC_ALL", "LC_CTYPE", "T
            "HTTPS_PROXY", "HTTP_PROXY", "ALL_PROXY", "NO_PROXY", "https_proxy", "http_proxy", "all_proxy", "no_proxy")
 
 
-def base_env(parts: Path, guide=None) -> dict:
+def base_env(parts: Path) -> dict:
     """The environment of the agent and of the judging: nothing of this machine's beyond what is needed to run."""
     first = f"{TOOLS}:{VENV / 'bin'}"
-    if guide == "grid":                       # the `compare` command belongs to the grid target only
-        first = f"{HERE / 'agent_tools_grid'}:{first}"
     env = {k: os.environ[k] for k in PASS_ON if k in os.environ}
     env.update(PATH=f"{first}:/usr/bin:/bin:/usr/sbin:/sbin", BUDGET_PATH=first, VIRTUAL_ENV=str(VENV),
                SHELL="/bin/zsh", ZDOTDIR=str(HERE / "shell"), PYTHONDONTWRITEBYTECODE="1",
@@ -64,8 +64,8 @@ def base_env(parts: Path, guide=None) -> dict:
     return env
 
 
-def agent_env(work: Path, queue: Path, lim: int, guide=None) -> dict:
-    return dict(base_env(work / "original" / "parts.json", guide), BRICKAGENT_VIEWER=str(HERE / "viewer_client.py"),
+def agent_env(work: Path, queue: Path, lim: int) -> dict:
+    return dict(base_env(work / "original" / "parts.json"), BRICKAGENT_VIEWER=str(HERE / "viewer_client.py"),
                 BUDGET_QUEUE=str(queue), BUDGET_WORK=str(work), BUDGET_LIMIT=str(lim))
 
 
@@ -77,7 +77,7 @@ def run_agent(a, work: Path, log: Path, text: str, queue: Path, lim: int) -> dic
     status = "ok"
     with open(log / "events.jsonl", "w") as out, open(log / "stderr.txt", "w") as err:
         p = subprocess.Popen(cmd, stdin=subprocess.PIPE, stdout=out, stderr=err, text=True,
-                             env=agent_env(work, queue, lim, a.guide), start_new_session=True)
+                             env=agent_env(work, queue, lim), start_new_session=True)
         p.stdin.write(text)
         p.stdin.close()
         try:
@@ -119,6 +119,8 @@ def read_log(log: Path, work: Path) -> dict:
 
 
 def read_history(hist: Path, work: Path) -> dict:
+    """What the history kept outside the sandbox says: how often the agent checked and looked, and whether the build.py
+    it left is the one it last checked."""
     kinds = []
     if (hist / "calls.jsonl").exists():
         kinds = [json.loads(ln)["kind"] for ln in open(hist / "calls.jsonl")]
@@ -129,9 +131,7 @@ def read_history(hist: Path, work: Path) -> dict:
         last_ok = bool(rep.get("ok"))
         final = work / "build.py"
         checked = final.exists() and rep.get("build_sha256") == hashlib.sha256(final.read_bytes()).hexdigest()
-    scores = [json.load(open(p)).get("agreement") for p in sorted(hist.glob("*.compare.json"))]
     return {"validates": kinds.count("snapshot"), "renders": sum(k in ("sheet", "angle", "view") for k in kinds),
-            "compares": len(scores), "compare_scores": scores,
             "last_validate_ok": last_ok, "final_source_was_validated": checked}
 
 
@@ -183,8 +183,9 @@ def run_one(a, file: str, lv: str, f: dict, earlier: tuple = ()) -> dict:
         rp.unlink(missing_ok=True)
         T.make_workspace(base / "original", work, {e: base / e / "judge" / "ws" for e in earlier})
         log.mkdir(parents=True)
-        tg = {"grid": T.add_target, "blocks": T.add_blocks, "boxes": T.add_boxes}[a.guide](work, f, lv) if a.guide else None
-        (log / "prompt.md").write_text(T.prompt(f, lv, earlier, tg))
+        if a.reference:
+            T.add_reference(work, lim)
+        (log / "prompt.md").write_text(T.prompt(f, lv, earlier, a.reference, a.plan))
     if a.prepare:
         print(f"[{file}] {lv}: prepared {work}", flush=True)
         return {}
@@ -192,7 +193,7 @@ def run_one(a, file: str, lv: str, f: dict, earlier: tuple = ()) -> dict:
         print(f"[{file}] {lv}: no workspace", flush=True)
         return {}
     res = json.load(open(rp)) if rp.exists() else {}
-    res.update(file=file, level=lv, limit=lim, earlier=list(earlier), guide=a.guide)
+    res.update(file=file, level=lv, limit=lim, earlier=list(earlier), reference=a.reference, plan=a.plan)
     if not a.no_agent:
         print(f"[{file}] {lv}: agent, limit {lim}", flush=True)
         queue = Path(tempfile.mkdtemp(prefix="budget-queue-"))
@@ -285,13 +286,14 @@ def main():
     ap.add_argument("--chain", action="store_true", help="do an original's limits one after another; a later one is "
                     "given the earlier results")
     ap.add_argument("--codex", default="/Applications/ChatGPT.app/Contents/Resources/codex-cli/bin/codex")
-    ap.add_argument("--guide", choices=("grid", "blocks", "boxes"), help="extra material in target/: 'boxes' = the original as N one-colour boxes (parts_boxes.py); 'blocks' = the original's "
-                    "look after a fixed blur, merged into as many one-colour areas as the limit (blocks3d.py); 'grid' = "
-                    "the earlier coarse-grid target with the `compare` command (coarse.py)")
+    ap.add_argument("--plan", action="store_true", help="the task text also gives the order of work: describe the "
+                    "original as a thing, decide from the description what to build, build, check against it")
+    ap.add_argument("--reference", action="store_true", help="also give the agent the reference picture: the original "
+                    "as at most N one-colour boxes, N being the part limit (reference.py)")
     ap.add_argument("--prepare", action="store_true", help="no model call: make the workspaces and prompts only")
     ap.add_argument("--no-agent", action="store_true", help="no model call: judge and render what is in the workspaces")
     ap.add_argument("--redo", action="store_true", help="run again what already has a result")
-    ap.add_argument("--page", action="store_true")
+    ap.add_argument("--page", action="store_true", help="rebuild the results page of --tag and do nothing else")
     a = ap.parse_args()
     if a.page:
         print(page(a.tag))

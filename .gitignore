@@ -6,3 +6,8 @@ data/budget_runs/
 __pycache__/
 *.pyc
 .DS_Store
+# evaluation: only the lists are kept; pictures, requests and replies are not
+data/features/*/*
+!data/features/*/list.json
+data/features_fake/
+data/blind_keys/

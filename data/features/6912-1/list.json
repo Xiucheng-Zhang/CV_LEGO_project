@@ -1,0 +1,150 @@
+{
+ "file": "6912-1",
+ "status": "filtered",
+ "hash": "4a42e99ecdfd0f24",
+ "draft_hash": "4a42e99ecdfd0f24",
+ "description": "A yellow jet has a pointed black nose, a smoky curved cockpit, and broad wings edged in dark blue with white tips. Gray engine housings flank the body. A white stripe leads to a tall yellow tail with a red tip. Two orange exhausts sit beneath smaller rear wings.",
+ "words": 49,
+ "lines": [
+  {
+   "id": "1",
+   "text": "The model is a jet.",
+   "of": null
+  },
+  {
+   "id": "2",
+   "text": "The model is yellow.",
+   "of": null
+  },
+  {
+   "id": "3",
+   "text": "The model has a nose.",
+   "of": null
+  },
+  {
+   "id": "3.1",
+   "text": "The nose is pointed.",
+   "of": "3"
+  },
+  {
+   "id": "3.2",
+   "text": "The nose is black.",
+   "of": "3"
+  },
+  {
+   "id": "4",
+   "text": "The model has a cockpit.",
+   "of": null
+  },
+  {
+   "id": "4.1",
+   "text": "The cockpit is smoky.",
+   "of": "4"
+  },
+  {
+   "id": "4.2",
+   "text": "The cockpit is curved.",
+   "of": "4"
+  },
+  {
+   "id": "5",
+   "text": "The model has wings.",
+   "of": null
+  },
+  {
+   "id": "5.1",
+   "text": "The wings are broad.",
+   "of": "5"
+  },
+  {
+   "id": "5.2",
+   "text": "The wings have dark blue edges.",
+   "of": "5"
+  },
+  {
+   "id": "5.3",
+   "text": "The wings have white tips.",
+   "of": "5"
+  },
+  {
+   "id": "6",
+   "text": "The model has engine housings.",
+   "of": null
+  },
+  {
+   "id": "6.1",
+   "text": "The engine housings are gray.",
+   "of": "6"
+  },
+  {
+   "id": "6.2",
+   "text": "The engine housings flank the body.",
+   "of": "6"
+  },
+  {
+   "id": "7",
+   "text": "The model has a stripe.",
+   "of": null
+  },
+  {
+   "id": "7.1",
+   "text": "The stripe is white.",
+   "of": "7"
+  },
+  {
+   "id": "7.2",
+   "text": "The stripe leads to the tail.",
+   "of": "7"
+  },
+  {
+   "id": "8",
+   "text": "The model has a tail.",
+   "of": null
+  },
+  {
+   "id": "8.1",
+   "text": "The tail is tall.",
+   "of": "8"
+  },
+  {
+   "id": "8.2",
+   "text": "The tail is yellow.",
+   "of": "8"
+  },
+  {
+   "id": "8.3",
+   "text": "The tail has a red tip.",
+   "of": "8"
+  },
+  {
+   "id": "9",
+   "text": "The model has rear wings.",
+   "of": null
+  },
+  {
+   "id": "9.1",
+   "text": "The rear wings are smaller than the broad wings.",
+   "of": "9"
+  },
+  {
+   "id": "10",
+   "text": "The model has exhausts.",
+   "of": null
+  },
+  {
+   "id": "10.1",
+   "text": "There are two exhausts.",
+   "of": "10"
+  },
+  {
+   "id": "10.2",
+   "text": "The exhausts are orange.",
+   "of": "10"
+  },
+  {
+   "id": "10.3",
+   "text": "The exhausts sit beneath the rear wings.",
+   "of": "10"
+  }
+ ]
+}

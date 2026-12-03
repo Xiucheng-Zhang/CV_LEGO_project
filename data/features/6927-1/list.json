@@ -1,0 +1,150 @@
+{
+ "file": "6927-1",
+ "status": "filtered",
+ "hash": "58dfa87c4f0659a7",
+ "draft_hash": "58dfa87c4f0659a7",
+ "description": "A six-wheeled space rover has a white body, a low, sloping blue windshield, and a blue cabin about twice as tall as its wheels. The cabin has yellow windows and a yellow roof carrying two gray dishes with green centers. Black antennas and two large rear funnels stick out.",
+ "words": 49,
+ "lines": [
+  {
+   "id": "1",
+   "text": "The model is a space rover.",
+   "of": null
+  },
+  {
+   "id": "2",
+   "text": "The model has wheels.",
+   "of": null
+  },
+  {
+   "id": "2.1",
+   "text": "There are six wheels.",
+   "of": "2"
+  },
+  {
+   "id": "3",
+   "text": "The model has a body.",
+   "of": null
+  },
+  {
+   "id": "3.1",
+   "text": "The body is white.",
+   "of": "3"
+  },
+  {
+   "id": "4",
+   "text": "The model has a windshield.",
+   "of": null
+  },
+  {
+   "id": "4.1",
+   "text": "The windshield is low.",
+   "of": "4"
+  },
+  {
+   "id": "4.2",
+   "text": "The windshield is sloping.",
+   "of": "4"
+  },
+  {
+   "id": "4.3",
+   "text": "The windshield is blue.",
+   "of": "4"
+  },
+  {
+   "id": "5",
+   "text": "The model has a cabin.",
+   "of": null
+  },
+  {
+   "id": "5.1",
+   "text": "The cabin is blue.",
+   "of": "5"
+  },
+  {
+   "id": "5.2",
+   "text": "The cabin is about twice as tall as its wheels.",
+   "of": "5"
+  },
+  {
+   "id": "6",
+   "text": "The cabin has windows.",
+   "of": null
+  },
+  {
+   "id": "6.1",
+   "text": "The windows are yellow.",
+   "of": "6"
+  },
+  {
+   "id": "7",
+   "text": "The cabin has a roof.",
+   "of": null
+  },
+  {
+   "id": "7.1",
+   "text": "The roof is yellow.",
+   "of": "7"
+  },
+  {
+   "id": "8",
+   "text": "The roof carries dishes.",
+   "of": null
+  },
+  {
+   "id": "8.1",
+   "text": "There are two dishes.",
+   "of": "8"
+  },
+  {
+   "id": "8.2",
+   "text": "The dishes are gray.",
+   "of": "8"
+  },
+  {
+   "id": "8.3",
+   "text": "The dishes have green centers.",
+   "of": "8"
+  },
+  {
+   "id": "9",
+   "text": "The model has antennas.",
+   "of": null
+  },
+  {
+   "id": "9.1",
+   "text": "The antennas are black.",
+   "of": "9"
+  },
+  {
+   "id": "9.2",
+   "text": "The antennas stick out.",
+   "of": "9"
+  },
+  {
+   "id": "10",
+   "text": "The model has funnels.",
+   "of": null
+  },
+  {
+   "id": "10.1",
+   "text": "There are two funnels.",
+   "of": "10"
+  },
+  {
+   "id": "10.2",
+   "text": "The funnels are large.",
+   "of": "10"
+  },
+  {
+   "id": "10.3",
+   "text": "The funnels are at the rear.",
+   "of": "10"
+  },
+  {
+   "id": "10.4",
+   "text": "The funnels stick out.",
+   "of": "10"
+  }
+ ]
+}

@@ -1,0 +1,150 @@
+{
+ "file": "3442-1",
+ "status": "filtered",
+ "hash": "e898a949895ae7c0",
+ "draft_hash": "e898a949895ae7c0",
+ "description": "A red and black semi-truck has a long hood, a tall cab, and six black wheels with white centers. Its pale blue windshield sits beneath a sloping black roof. Silver exhaust pipes flank the cab, with two horns above. A short gray frame extends behind, without a trailer.",
+ "words": 48,
+ "lines": [
+  {
+   "id": "1",
+   "text": "The model is a semi-truck.",
+   "of": null
+  },
+  {
+   "id": "2",
+   "text": "The model is red.",
+   "of": null
+  },
+  {
+   "id": "3",
+   "text": "The model is black.",
+   "of": null
+  },
+  {
+   "id": "4",
+   "text": "The model has a hood.",
+   "of": null
+  },
+  {
+   "id": "4.1",
+   "text": "The hood is long.",
+   "of": "4"
+  },
+  {
+   "id": "5",
+   "text": "The model has a cab.",
+   "of": null
+  },
+  {
+   "id": "5.1",
+   "text": "The cab is tall.",
+   "of": "5"
+  },
+  {
+   "id": "6",
+   "text": "The model has wheels.",
+   "of": null
+  },
+  {
+   "id": "6.1",
+   "text": "There are six wheels.",
+   "of": "6"
+  },
+  {
+   "id": "6.2",
+   "text": "The wheels are black.",
+   "of": "6"
+  },
+  {
+   "id": "6.3",
+   "text": "The wheels have white centers.",
+   "of": "6"
+  },
+  {
+   "id": "7",
+   "text": "The model has a windshield.",
+   "of": null
+  },
+  {
+   "id": "7.1",
+   "text": "The windshield is pale blue.",
+   "of": "7"
+  },
+  {
+   "id": "7.2",
+   "text": "The windshield sits beneath the roof.",
+   "of": "7"
+  },
+  {
+   "id": "8",
+   "text": "The model has a roof.",
+   "of": null
+  },
+  {
+   "id": "8.1",
+   "text": "The roof is sloping.",
+   "of": "8"
+  },
+  {
+   "id": "8.2",
+   "text": "The roof is black.",
+   "of": "8"
+  },
+  {
+   "id": "9",
+   "text": "The model has exhaust pipes.",
+   "of": null
+  },
+  {
+   "id": "9.1",
+   "text": "The exhaust pipes are silver.",
+   "of": "9"
+  },
+  {
+   "id": "9.2",
+   "text": "The exhaust pipes flank the cab.",
+   "of": "9"
+  },
+  {
+   "id": "10",
+   "text": "The model has horns.",
+   "of": null
+  },
+  {
+   "id": "10.1",
+   "text": "There are two horns.",
+   "of": "10"
+  },
+  {
+   "id": "10.2",
+   "text": "The horns are above the cab.",
+   "of": "10"
+  },
+  {
+   "id": "11",
+   "text": "The model has a frame.",
+   "of": null
+  },
+  {
+   "id": "11.1",
+   "text": "The frame is short.",
+   "of": "11"
+  },
+  {
+   "id": "11.2",
+   "text": "The frame is gray.",
+   "of": "11"
+  },
+  {
+   "id": "11.3",
+   "text": "The frame extends behind the truck.",
+   "of": "11"
+  },
+  {
+   "id": "12",
+   "text": "The model has no trailer.",
+   "of": null
+  }
+ ]
+}
