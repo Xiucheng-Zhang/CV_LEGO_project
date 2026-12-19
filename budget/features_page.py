@@ -131,12 +131,15 @@ def page(a) -> None:
 <p>每个原作：8 个视角的图、模型写的描述、由描述拆出的清单。勾选一条表示删掉它，它下面的条会一起删。只能删，不能改写。</p>
 <p>已标记 <b id="count">0</b> 条 <button id="save">保存标记（下载 marks.json）</button> <button id="clear">清空</button></p></header>
 {body}
-<div id="zoom"><img alt=""></div><script>{JS}</script></body></html>""")
+<div id="zoom"><img alt=""></div><script>{JS}</script></body></html>""", encoding="utf-8")
     print("wrote", OUT / "index.html", "for", len(files), "originals")
 
 
 def apply(a) -> None:
-    marks = json.load(open(a.marks))
+    try:
+        marks = json.loads(Path(a.marks).read_text(encoding="utf-8"))
+    except FileNotFoundError:
+        raise SystemExit(f"Marks file not found: {a.marks}. Export marks.json from the review page and pass its saved path.") from None
     for file, ids in sorted(marks.items()):
         cur = F.read_list(file)
         if not cur or not ids:

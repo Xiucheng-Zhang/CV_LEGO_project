@@ -43,16 +43,15 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 import ask as A
+from outside import EVALUATION_ANGLES as ANGLES
 import task as T
 
 ROOT = T.ROOT
 RUNS = T.DATA / "budget_runs"
 FEATURES = T.DATA / "features"     # lists and what was sent; data/features_fake under --fake
 ORIGINAL_VIEWS = T.DATA / "features"
-BLENDER = "/Applications/Blender.app/Contents/MacOS/Blender"
+BLENDER = T.BLENDER
 LEVELS = [lv for lv, _ in T.LEVELS]
-# (azimuth, elevation): the four corners looking down, then the four sides almost level
-ANGLES = ((35, 32), (125, 32), (215, 32), (305, 32), (0, 8), (90, 8), (180, 8), (270, 8))
 
 WORDS = 50   # the length limit of the description: the one number that decides how much goes into a list
 
@@ -104,11 +103,11 @@ def render_views(ldr: Path, out: Path) -> bool:
     with tempfile.TemporaryDirectory(prefix="budget-views-") as tmp:
         p = subprocess.run([BLENDER, "-b", "-P", str(ROOT / "render_omr.py"), "--", "--model", str(ldr), "--out", tmp,
                             "--no-steps", "--no-lines", "--angles", ";".join(f"{az},{el}" for az, el in ANGLES)],
-                           capture_output=True, text=True, cwd=ROOT)
+                           capture_output=True, encoding="utf-8", errors="replace", cwd=ROOT)
         made = [Path(tmp) / "final" / f"angle_{k}.png" for k in range(len(ANGLES))]
         if not all(m.exists() for m in made):
             out.mkdir(parents=True, exist_ok=True)
-            (out / "blender.log").write_text(p.stdout[-4000:] + "\n--- stderr\n" + p.stderr[-4000:])
+            (out / "blender.log").write_text(p.stdout[-4000:] + "\n--- stderr\n" + p.stderr[-4000:], encoding="utf-8")
             return False
         out.mkdir(parents=True, exist_ok=True)
         for k, m in enumerate(made):
@@ -163,13 +162,13 @@ def list_hash(lines: list) -> str:
 
 def read_list(file: str, where: str = "list.json") -> dict | None:
     p = FEATURES / file / where
-    return json.load(open(p)) if p.exists() else None
+    return json.loads(p.read_text(encoding="utf-8")) if p.exists() else None
 
 
 def write_list(file: str, status: str, lines: list, where: str = "list.json", **more) -> None:
     p = FEATURES / file / where
     p.parent.mkdir(parents=True, exist_ok=True)
-    json.dump({"file": file, "status": status, "hash": list_hash(lines), **more, "lines": lines}, open(p, "w"),
+    json.dump({"file": file, "status": status, "hash": list_hash(lines), **more, "lines": lines}, open(p, "w", encoding="utf-8"),
               indent=1, ensure_ascii=False)
 
 
@@ -222,7 +221,13 @@ def fake_answers(lines: list, seed: str) -> str:
 def files_of(a) -> list:
     if a.files:
         return a.files
-    return sorted(d.name for d in (RUNS / a.tag).iterdir() if (d / "facts.json").exists())
+    if not a.tag:
+        sys.exit("Specify a run with --tag or select originals with --files.")
+    run = RUNS / a.tag
+    if not run.is_dir():
+        available = sorted(d.name for d in RUNS.iterdir() if d.is_dir() and any(d.glob("*/facts.json"))) if RUNS.is_dir() else []
+        sys.exit(f"Run tag {a.tag!r} was not found in {RUNS}. Available tags: {', '.join(available) or 'none'}.")
+    return sorted(d.name for d in run.iterdir() if (d / "facts.json").exists())
 
 
 def each(a, jobs, fn) -> list:
@@ -238,6 +243,8 @@ def cmd_views(a) -> None:
                  for f, lv in designs(a.tag, files, a.levels)]
     todo = [j for j in jobs if not all(p.exists() for p in pictures(j[2]))]
     print(f"{len(jobs)} models, {len(todo)} to render")
+    if any(ldr.exists() for _, ldr, _ in todo) and not shutil.which(BLENDER):
+        sys.exit(f"Blender executable not found ({BLENDER!r}). Add Blender to PATH or set BLENDER to its full executable path.")
     bad = [name for name, ok in zip((j[0] for j in todo), each(a, todo, lambda j: render_views(j[1], j[2]))) if not ok]
     print("failed:", bad if bad else "none")
 
@@ -270,7 +277,7 @@ def cmd_draft(a) -> None:
             done, example = done + 1, example or keep / "describe"
         if not said.exists():
             continue   # nothing was sent: the second request needs the description
-        description = said.read_text().strip()
+        description = said.read_text(encoding="utf-8").strip()
         reply = send(a, DECOMPOSE.format(description=description), [], keep / "decompose", lambda: FAKE_LIST)
         done += 1
         if reply:
@@ -295,7 +302,8 @@ def cmd_filter(a) -> None:
         if ans is None:
             continue
         ok = kept(lines, {x["id"]: v for x, v in zip(lines, ans)})
-        json.dump([x for x in lines if not ok[x["id"]]], open(keep / "removed.json", "w"), indent=1, ensure_ascii=False)
+        json.dump([x for x in lines if not ok[x["id"]]], open(keep / "removed.json", "w", encoding="utf-8"),
+                  indent=1, ensure_ascii=False)
         write_list(f, "filtered", [x for x in lines if ok[x["id"]]], draft_hash=draft["hash"],
                    **{k: draft[k] for k in ("description", "words") if k in draft})
     report("filter", done, a, example)
@@ -336,8 +344,8 @@ def cmd_judge(a) -> None:
         lines = cur["lines"]
         text, had = judge_text(lines), keep / "reply.txt"
         reply = None
-        if had.exists() and not a.redo and (keep / "prompt.txt").exists() and (keep / "prompt.txt").read_text() == text:
-            reply = had.read_text()   # this very request was answered before: read it again instead of asking again
+        if had.exists() and not a.redo and (keep / "prompt.txt").exists() and (keep / "prompt.txt").read_text(encoding="utf-8", errors="replace") == text:
+            reply = had.read_text(encoding="utf-8")  # this request was answered before
         if not reply or parse_answers(reply, len(lines)) is None:
             reply = send(a, text, need_views(design_dir(a.tag, f, lv) / "views", f"{a.tag} {f} {lv}"), keep,
                          lambda: fake_answers(lines, f"{a.tag}/{f}/{lv}/{a.name}"))

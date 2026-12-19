@@ -7,6 +7,7 @@ BUDGET_QUEUE, a temporary folder both sides can reach.
 
 import json
 import os
+from pathlib import Path
 import time
 import uuid
 
@@ -16,11 +17,12 @@ def ask(payload: dict, wait: bool = True, timeout: float = 180) -> dict | None:
     if not queue:
         return None if not wait else {"returncode": 1, "stderr": "no renderer is running (BUDGET_QUEUE is not set)\n"}
     key = uuid.uuid4().hex
-    req = os.path.join(queue, key + ".json")
-    done = os.path.join(queue, key + ".done")
-    with open(req + ".tmp", "w") as f:
+    req = Path(queue) / (key + ".json")
+    done = req.with_suffix(".done")
+    tmp = req.with_suffix(".tmp")
+    with tmp.open("w", encoding="utf-8") as f:
         json.dump(dict(payload, cwd=os.getcwd(), wait=wait), f)
-    os.rename(req + ".tmp", req)
+    tmp.rename(req)
     if not wait:
         return None
     t0 = time.time()
