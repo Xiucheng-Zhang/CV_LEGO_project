@@ -1,13 +1,33 @@
 # local environment and downloaded libraries
 .venv-brick/
 data/ldraw/
-# run outputs (large; the agent logs contain local paths)
-data/budget_runs/
+# run outputs stay local (workspaces, logs and pictures are large), except the small files of the reported runs
+# that the report's numbers are computed from: per design the result, the judge's answers and the design itself
+data/budget_runs/**
+!data/budget_runs/**/
+!data/budget_runs/pilot30_*/*/facts.json
+!data/budget_runs/pilot30_*/*/*/result.json
+!data/budget_runs/pilot30_*/*/*/features/answers.json
+!data/budget_runs/pilot30_*/*/*/work/build.py
+!data/budget_runs/pairs/*/*/answer.json
 __pycache__/
 *.pyc
 .DS_Store
 # evaluation: only the lists are kept; pictures, requests and replies are not
 data/features/*/*
 !data/features/*/list.json
+# ... and the numbers of each list line that the loss-order analysis reads (ground.py writes them)
+!data/features/*/parts/
+data/features/*/parts/*
+!data/features/*/parts/factors.json
 data/features_fake/
 data/blind_keys/
+# report: LaTeX build files
+report/*.aux
+report/*.bbl
+report/*.blg
+report/*.log
+report/*.out
+report/*.fls
+report/*.fdb_latexmk
+report/*.synctex.gz
