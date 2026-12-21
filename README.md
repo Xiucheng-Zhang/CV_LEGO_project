@@ -183,6 +183,9 @@ recompute the report's numbers without calling a model (run from `report/scripts
 cd .. && latexmk -pdf main.tex                  # the report
 ```
 
+In the 15 `result.json` that record a command or an error message naming a folder of the machine the runs were
+made on, the project folder is written `<project>` and the home folder `<home>`.
+
 `outside_access.py` (which runs read files outside their workspace; its result is `figures/excluded.json`) reads
 the complete command logs, and `studio.py` (the pictures of models) renders from the complete run folders. Neither
 is in the repository; their outputs are kept in `report/figures/`.

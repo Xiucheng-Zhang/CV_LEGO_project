@@ -18,7 +18,7 @@
   },
   "commands": 42,
   "commands_naming_other_data": [
-   "/bin/zsh -lc \"cd /Users/andy/Documents/cv/lego_omr/data/budget_runs/t20 2>/dev/null; cd /Users/andy/Documents/cv/lego_omr/data/budget_runs/pilot30_deepseek_t20/31072-1/half/work && python3 -c \\\"\nfrom brickagent import describe\nr=describe('55982')\nprint(repr(r))\n\\\" 2>&1 | head -40\""
+   "/bin/zsh -lc \"cd <project>/data/budget_runs/t20 2>/dev/null; cd <project>/data/budget_runs/pilot30_deepseek_t20/31072-1/half/work && python3 -c \\\"\nfrom brickagent import describe\nr=describe('55982')\nprint(repr(r))\n\\\" 2>&1 | head -40\""
   ],
   "validates": 2,
   "renders": 8,

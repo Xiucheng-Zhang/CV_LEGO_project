@@ -12,7 +12,7 @@
   "usage": null,
   "commands": 80,
   "commands_naming_other_data": [
-   "/bin/zsh -lc 'ls /Users/andy/Documents/cv/lego_omr/data/features/ 2>/dev/null | head; echo ---; ls /Users/andy/Documents/cv/lego_omr/data/features/6372-1/ 2>/dev/null; echo ---; cat /Users/andy/Documents/cv/lego_omr/data/originals/6372-1/final.json 2>/dev/null | head -40'"
+   "/bin/zsh -lc 'ls <project>/data/features/ 2>/dev/null | head; echo ---; ls <project>/data/features/6372-1/ 2>/dev/null; echo ---; cat <project>/data/originals/6372-1/final.json 2>/dev/null | head -40'"
   ],
   "validates": 0,
   "renders": 2,
@@ -37,7 +37,7 @@
    {
     "name": "build",
     "passed": false,
-    "detail": "  File \"/Users/andy/Documents/cv/lego_omr/data/budget_runs/pilot30_deepseek_t20/6372-1/half/judge/ws/build.py\", line 59, in build\n    put(\"3081bc01\", 13, 4, 2, \"yellow\")          # 2 wide, 2 tall\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/andy/Documents/cv/lego_omr/data/budget_runs/pilot30_deepseek_t20/6372-1/half/judge/ws/build.py\", line 49, in put\n    occ = m.attach(part, to=top[(c, r, k - 1)], by=(\"hole\", 0), color=col, yaw=yaw)\n                            ~~~^^^^^^^^^^^^^^^\nKeyError: (13, 4, 1)"
+    "detail": "  File \"<project>/data/budget_runs/pilot30_deepseek_t20/6372-1/half/judge/ws/build.py\", line 59, in build\n    put(\"3081bc01\", 13, 4, 2, \"yellow\")          # 2 wide, 2 tall\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<project>/data/budget_runs/pilot30_deepseek_t20/6372-1/half/judge/ws/build.py\", line 49, in put\n    occ = m.attach(part, to=top[(c, r, k - 1)], by=(\"hole\", 0), color=col, yaw=yaw)\n                            ~~~^^^^^^^^^^^^^^^\nKeyError: (13, 4, 1)"
    },
    {
     "name": "pieces",

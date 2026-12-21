@@ -17,7 +17,7 @@
   },
   "commands": 22,
   "commands_naming_other_data": [
-   "/bin/zsh -lc 'for d in /Users/andy /Users/andy/Documents /Users/andy/Documents/cv /Users/andy/Documents/cv/lego_omr /Users/andy/Documents/cv/lego_omr/data /Users/andy/Documents/cv/lego_omr/data/budget_runs /Users/andy/Documents/cv/lego_omr/data/budget_runs/pilot30_plan_1 /Users/andy/Documents/cv/leg"
+   "/bin/zsh -lc 'for d in <home> <home>/Documents <home>/Documents/cv <project> <project>/data <project>/data/budget_runs <project>/data/budget_runs/pilot30_plan_1 <home>/Documents/cv/leg"
   ],
   "validates": 5,
   "renders": 2,

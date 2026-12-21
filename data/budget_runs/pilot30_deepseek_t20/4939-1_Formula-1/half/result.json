@@ -18,8 +18,8 @@
   },
   "commands": 58,
   "commands_naming_other_data": [
-   "/bin/zsh -lc 'cd /Users/andy/Documents/cv/lego_omr/data/budget_runs/pilot30_deepseek_t20/4939-1_Formula-1/half && find . -name \"*.md\" -o -name \"AGENTS*\" 2>/dev/null | head; echo \"===\"; ls -la /Users/andy/Documents/cv/lego_omr/ | head -40'",
-   "/bin/zsh -lc 'cd /Users/andy/Documents/cv/lego_omr/data/budget_runs/pilot30_deepseek_t20/4939-1_Formula-1/half && cat log/prompt.md | head -60; echo \"=== history ===\"; ls -la history/'"
+   "/bin/zsh -lc 'cd <project>/data/budget_runs/pilot30_deepseek_t20/4939-1_Formula-1/half && find . -name \"*.md\" -o -name \"AGENTS*\" 2>/dev/null | head; echo \"===\"; ls -la <project>/ | head -40'",
+   "/bin/zsh -lc 'cd <project>/data/budget_runs/pilot30_deepseek_t20/4939-1_Formula-1/half && cat log/prompt.md | head -60; echo \"=== history ===\"; ls -la history/'"
   ],
   "validates": 7,
   "renders": 3,

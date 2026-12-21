@@ -18,7 +18,7 @@
   },
   "commands": 27,
   "commands_naming_other_data": [
-   "/bin/zsh -lc \"cd /Users/andy/Documents/cv/lego_omr/data/budget_runs/pilot30_deepseek_t20/40183-1/eighth/work && python3 -c \\\"import brickagent,inspect; print([n for n in dir(brickagent) if not n.startswith('_')])\\\"; echo ---; ls /Users/andy/Documents/cv/lego_omr/data/budget_runs/pilot30_deepseek_t20"
+   "/bin/zsh -lc \"cd <project>/data/budget_runs/pilot30_deepseek_t20/40183-1/eighth/work && python3 -c \\\"import brickagent,inspect; print([n for n in dir(brickagent) if not n.startswith('_')])\\\"; echo ---; ls <project>/data/budget_runs/pilot30_deepseek_t20"
   ],
   "validates": 0,
   "renders": 28,

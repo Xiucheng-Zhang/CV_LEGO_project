@@ -18,7 +18,7 @@
   },
   "commands": 59,
   "commands_naming_other_data": [
-   "/bin/zsh -lc 'ls -la /Users/andy/Documents/cv/lego_omr/data/budget_runs/pilot30_deepseek_t20/40181-1/quarter/; echo \"---\"; find /Users/andy/Documents/cv/lego_omr/data/budget_runs/pilot30_deepseek_t20/40181-1/quarter -maxdepth 2 -name \"validate*\" -o -name \"*.py\" | head'"
+   "/bin/zsh -lc 'ls -la <project>/data/budget_runs/pilot30_deepseek_t20/40181-1/quarter/; echo \"---\"; find <project>/data/budget_runs/pilot30_deepseek_t20/40181-1/quarter -maxdepth 2 -name \"validate*\" -o -name \"*.py\" | head'"
   ],
   "validates": 2,
   "renders": 11,

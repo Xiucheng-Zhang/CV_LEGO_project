@@ -18,8 +18,8 @@
   },
   "commands": 60,
   "commands_naming_other_data": [
-   "/bin/zsh -lc 'cd /Users/andy/Documents/cv/lego_omr/data/budget_runs/pilot30_deepseek_t20/21013-1/ && ls -la && ls quarter && ls quarter/work && echo \"--- command -v\" && command -v validate render brickagent 2>&1'",
-   "/bin/zsh -lc 'cat /Users/andy/Documents/cv/lego_omr/data/budget_runs/pilot30_deepseek_t20/21013-1/facts.json; echo; ls /Users/andy/Documents/cv/lego_omr/budget/agent_tools/; echo \"--- render\"; cat /Users/andy/Documents/cv/lego_omr/budget/agent_tools/render; echo \"--- validate\"; cat /Users/andy/Docum"
+   "/bin/zsh -lc 'cd <project>/data/budget_runs/pilot30_deepseek_t20/21013-1/ && ls -la && ls quarter && ls quarter/work && echo \"--- command -v\" && command -v validate render brickagent 2>&1'",
+   "/bin/zsh -lc 'cat <project>/data/budget_runs/pilot30_deepseek_t20/21013-1/facts.json; echo; ls <project>/budget/agent_tools/; echo \"--- render\"; cat <project>/budget/agent_tools/render; echo \"--- validate\"; cat <home>/Docum"
   ],
   "validates": 7,
   "renders": 10,

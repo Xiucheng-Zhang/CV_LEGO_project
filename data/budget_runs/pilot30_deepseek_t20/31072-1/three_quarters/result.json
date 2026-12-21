@@ -18,7 +18,7 @@
   },
   "commands": 42,
   "commands_naming_other_data": [
-   "/bin/zsh -lc 'cd /Users/andy/Documents/cv/lego_omr/data/budget_runs/guided1/6912-1/half/work && sed -n 1,100p build.py'"
+   "/bin/zsh -lc 'cd <project>/data/budget_runs/guided1/6912-1/half/work && sed -n 1,100p build.py'"
   ],
   "validates": 0,
   "renders": 3,

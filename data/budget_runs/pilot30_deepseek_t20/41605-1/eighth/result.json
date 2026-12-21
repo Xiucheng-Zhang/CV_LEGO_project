@@ -18,9 +18,9 @@
   },
   "commands": 32,
   "commands_naming_other_data": [
-   "/bin/zsh -lc 'ls -R /Users/andy/Documents/cv/lego_omr/data/budget_runs/pilot30_deepseek_t20/41605-1/ | head -50; echo ===; ls /Users/andy/Documents/cv/lego_omr/data/features 2>/dev/null | head'",
-   "/bin/zsh -lc 'cd /Users/andy/Documents/cv/lego_omr/data/budget_runs/pilot30_deepseek_t20/41605-1 && cat log/prompt.md | head -40; echo ===; ls original renders 2>/dev/null'",
-   "/bin/zsh -lc \"cd /Users/andy/Documents/cv/lego_omr/data/budget_runs/pilot30_deepseek_t20/41605-1 && python3 -c \\\"\nimport json;d=json.load(open('facts.json'));print(json.dumps(d,indent=1)[:6000])\\\"\""
+   "/bin/zsh -lc 'ls -R <project>/data/budget_runs/pilot30_deepseek_t20/41605-1/ | head -50; echo ===; ls <project>/data/features 2>/dev/null | head'",
+   "/bin/zsh -lc 'cd <project>/data/budget_runs/pilot30_deepseek_t20/41605-1 && cat log/prompt.md | head -40; echo ===; ls original renders 2>/dev/null'",
+   "/bin/zsh -lc \"cd <project>/data/budget_runs/pilot30_deepseek_t20/41605-1 && python3 -c \\\"\nimport json;d=json.load(open('facts.json'));print(json.dumps(d,indent=1)[:6000])\\\"\""
   ],
   "validates": 2,
   "renders": 2,

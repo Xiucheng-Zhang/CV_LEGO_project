@@ -18,7 +18,7 @@
   },
   "commands": 36,
   "commands_naming_other_data": [
-   "/bin/zsh -lc 'python -c \"import brickagent; print(brickagent.__file__)\"; echo \"---\"; which validate render; echo \"---\"; ls /Users/andy/Documents/cv/lego_omr/data/budget_runs/pilot30_deepseek_t20/544-1_Ship/three_quarters/'"
+   "/bin/zsh -lc 'python -c \"import brickagent; print(brickagent.__file__)\"; echo \"---\"; which validate render; echo \"---\"; ls <project>/data/budget_runs/pilot30_deepseek_t20/544-1_Ship/three_quarters/'"
   ],
   "validates": 0,
   "renders": 6,

@@ -12,7 +12,7 @@
   "usage": null,
   "commands": 148,
   "commands_naming_other_data": [
-   "/bin/zsh -lc 'python -c \"import brickagent; print(brickagent.__file__)\" 2>&1; ls /Users/andy/Documents/cv/lego_omr/data/budget_runs/pilot30_deepseek_t20/6895-1/three_quarters/'"
+   "/bin/zsh -lc 'python -c \"import brickagent; print(brickagent.__file__)\" 2>&1; ls <project>/data/budget_runs/pilot30_deepseek_t20/6895-1/three_quarters/'"
   ],
   "validates": 1,
   "renders": 11,

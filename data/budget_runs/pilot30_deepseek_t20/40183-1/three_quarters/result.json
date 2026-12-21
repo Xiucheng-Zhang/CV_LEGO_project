@@ -18,7 +18,7 @@
   },
   "commands": 42,
   "commands_naming_other_data": [
-   "/bin/zsh -lc 'cat build.py; python3 -c \"import brickagent; print(brickagent.__file__)\"; ls /Users/andy/Documents/cv/lego_omr/data/budget_runs/pilot30_deepseek_t20/40183-1/three_quarters/'"
+   "/bin/zsh -lc 'cat build.py; python3 -c \"import brickagent; print(brickagent.__file__)\"; ls <project>/data/budget_runs/pilot30_deepseek_t20/40183-1/three_quarters/'"
   ],
   "validates": 4,
   "renders": 13,

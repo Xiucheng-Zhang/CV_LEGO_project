@@ -17,7 +17,7 @@
   },
   "commands": 14,
   "commands_naming_other_data": [
-   "/bin/zsh -lc \"cat build.py original/parts.json; head -70 original/model.mpd; rg --files -g 'AGENTS.md' /Users/andy/Documents/cv/lego_omr/data/budget_runs/pilot30_plan_1/6372-1/quarter /Users/andy/Documents/cv/lego_omr | head -30\""
+   "/bin/zsh -lc \"cat build.py original/parts.json; head -70 original/model.mpd; rg --files -g 'AGENTS.md' <project>/data/budget_runs/pilot30_plan_1/6372-1/quarter <project> | head -30\""
   ],
   "validates": 5,
   "renders": 2,
