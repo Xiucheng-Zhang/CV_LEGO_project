@@ -24,7 +24,9 @@ def refused(tag: str) -> list:
     for p in sorted((RUNS / tag).glob("*/*/result.json")):
         r = json.load(open(p))
         ag = r.get("agent") or {}
-        if ag.get("status", "ok") != "ok" and ag.get("status") != "timeout" and ag.get("seconds", 999) < 120:
+        # cli_error: the Claude Code CLI reported a service error (usage limit, overload), also in the middle of a run
+        if ag.get("status", "ok") != "ok" and ag.get("status") != "timeout" and (
+                ag.get("seconds", 999) < 120 or ag.get("cli_error")):
             out.append(p)
     return out
 

@@ -33,18 +33,20 @@ sys.path.insert(0, str(ROOT))
 
 
 def blender_command() -> str:
+    """Blender: $BLENDER if set; on macOS the application in /Applications (the one the reported pictures were made
+    with), then `blender` on PATH; elsewhere `blender` on PATH, then the usual install folder."""
     override = os.environ.get("BLENDER")
     if override:
         return shutil.which(override) or override
+    if sys.platform == "darwin":
+        for applications in (Path("/Applications"), Path.home() / "Applications"):
+            app = applications / "Blender.app/Contents/MacOS/Blender"
+            if shutil.which(str(app)):
+                return str(app)
     on_path = shutil.which("blender")
     if on_path:
         return on_path
-    if sys.platform == "darwin":
-        candidates = [
-            applications / "Blender.app/Contents/MacOS/Blender"
-            for applications in (Path("/Applications"), Path.home() / "Applications")
-        ]
-    elif os.name == "nt":
+    if os.name == "nt":
         program_files = Path(os.environ.get("ProgramW6432") or os.environ.get("ProgramFiles", r"C:\Program Files"))
         candidates = sorted((program_files / "Blender Foundation").glob("Blender*/blender.exe"), reverse=True)
     else:
@@ -163,8 +165,9 @@ def guide() -> str:
 
 
 def prompt(f: dict, level: str, earlier: tuple = (), reference: bool = False, plan: bool = False,
-           multiview: bool = False) -> str:
-    """The task text. Limits on the agent (time, calls) are not in it; they live in run_pilot.py.
+           multiview: bool = False, minutes: int = 0) -> str:
+    """The task text. Limits on the agent (time, calls) are not in it; they live in run_pilot.py. The one exception
+    is `minutes`: when given, the text says how long the agent has (run_pilot.py --tell-limit).
     `plan` adds the order of work: describe the original as a thing, decide from that description what to build
     with the pieces allowed, build it, then check the model against the description."""
     n, lim = f["n"], f["limits"][level]
@@ -209,6 +212,7 @@ Work in this order, and keep your notes in `plan.md`:
    across the eight views. If a revision fails, repair it or revert to the last passing build. Keep build.py
    self-contained and run `validate` again on the exact source you deliver.
 """
+    clock = f"\nYou have {minutes} minutes. When the time is up, `build.py` is taken as it is.\n" if minutes else ""
     return f"""Your task is to redesign an existing LEGO model so that it uses fewer pieces.
 
 The original model is in `original/` (read-only):
@@ -218,7 +222,7 @@ The original model is in `original/` (read-only):
 {look_text}
 Design a new model that looks as much like the original as possible and uses at most {lim} pieces. Write it in
 `build.py`, whose `build()` returns the model.
-{order}{before}
+{clock}{order}{before}
 {guide()}
 ## Commands
 - `validate` rebuilds the model from `build.py`, runs the official checks and prints a report. It exits 0 only when

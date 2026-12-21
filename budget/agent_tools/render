@@ -4,7 +4,6 @@
     render                           render.png: the four views that original/views.png shows of the original
     render --az A --el E             view.png: one view from that angle
     render --az A --el E --original  view.png: the original from that angle
-    render --compare                 comparison.png: eight original/candidate view pairs
 """
 
 import argparse
@@ -18,12 +17,19 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 import checks  # noqa: E402,F401  (puts BrickAgent's verify.py on the path)
 import client  # noqa: E402
 
+# `--compare` exists only in runs started with `run_pilot.py --multiview`; every other run has the three forms above.
+MULTIVIEW = os.environ.get("BUDGET_MULTIVIEW") == "1"
+if MULTIVIEW:
+    __doc__ = __doc__.rstrip() + "\n    render --compare                 comparison.png: eight original/candidate view pairs\n"
+
 ap = argparse.ArgumentParser(prog="render", description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
 ap.add_argument("--az", type=float)
 ap.add_argument("--el", type=float)
 ap.add_argument("--original", action="store_true")
-ap.add_argument("--compare", action="store_true")
+if MULTIVIEW:
+    ap.add_argument("--compare", action="store_true")
 a = ap.parse_args()
+a.compare = getattr(a, "compare", False)
 if a.compare and (a.original or a.az is not None or a.el is not None):
     ap.error("--compare takes no other options")
 if (a.az is None) != (a.el is None):

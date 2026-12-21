@@ -54,7 +54,6 @@ RUNS = ROOT / "data" / "budget_runs"
 BLENDER = T.BLENDER
 PASS_ON = ("HOME", "USER", "LOGNAME", "TMPDIR", "LANG", "LC_ALL", "LC_CTYPE", "TERM",
            "USERPROFILE", "APPDATA", "LOCALAPPDATA", "SYSTEMROOT", "COMSPEC", "TEMP", "TMP", "PATHEXT",
-           "OPENAI_API_KEY", "PYTHONUTF8",
            "HTTPS_PROXY", "HTTP_PROXY", "ALL_PROXY", "NO_PROXY", "https_proxy", "http_proxy", "all_proxy", "no_proxy")
 
 
@@ -63,10 +62,11 @@ def base_env(parts: Path) -> dict:
     first = os.pathsep.join((str(TOOLS), str(PY.parent)))
     env = {k: os.environ[k] for k in PASS_ON if k in os.environ}
     sys_path = os.environ.get("PATH", "") if IS_WIN else "/usr/bin:/bin:/usr/sbin:/sbin"
-    env.update(PATH=os.pathsep.join((first, sys_path)), BUDGET_PATH=first, VIRTUAL_ENV=sys.prefix, BUDGET_PYTHON=str(PY),
-               PYTHONDONTWRITEBYTECODE="1", PYTHONUTF8="1",
-               BRICKAGENT_SET=str(parts), BRICKAGENT_LDRAW=str(T.LDRAW))
-    if not IS_WIN:
+    env.update(PATH=os.pathsep.join((first, sys_path)), BUDGET_PATH=first, VIRTUAL_ENV=sys.prefix,
+               PYTHONDONTWRITEBYTECODE="1", BRICKAGENT_SET=str(parts), BRICKAGENT_LDRAW=str(T.LDRAW))
+    if IS_WIN:   # the .cmd wrappers of the agent's commands start this Python; BrickNet's catalog is UTF-8
+        env.update(BUDGET_PYTHON=str(PY), PYTHONUTF8="1")
+    else:
         env.update(SHELL="/bin/zsh", ZDOTDIR=str(HERE / "shell"))
     return env
 
@@ -77,15 +77,96 @@ def agent_env(work: Path, queue: Path, lim: int) -> dict:
                 BUDGET_QUEUE=str(queue), BUDGET_WORK=str(work), BUDGET_LIMIT=str(lim))
 
 
-def run_agent(a, work: Path, log: Path, text: str, queue: Path, lim: int) -> dict:
-    cmd = [a.codex, "exec", "--ignore-user-config", "--skip-git-repo-check", "--ephemeral", "-s", "danger-full-access" if IS_WIN else "workspace-write",
+def openai_key(env: dict) -> list:
+    """An OpenAI key of this machine's environment, for a codex CLI that is not logged in: handed to the CLI, and
+    kept out of the environment of the commands the model runs. Without such a key nothing changes."""
+    if "OPENAI_API_KEY" not in os.environ:
+        return []
+    env["OPENAI_API_KEY"] = os.environ["OPENAI_API_KEY"]
+    return ["-c", 'shell_environment_policy.exclude=["OPENAI_API_KEY"]']
+
+
+def other_provider(key: str, name: str, url: str, env_key: str) -> list:
+    return ["-c", f'model_provider="{key}"', "-c", f'model_providers.{key}.name="{name}"',
+            "-c", f'model_providers.{key}.base_url="{url}"', "-c", f'model_providers.{key}.env_key="{env_key}"',
+            "-c", f'model_providers.{key}.wire_api="responses"',
+            # the key is for the CLI only: it is kept out of the environment of the commands the model runs
+            "-c", f'shell_environment_policy.exclude=["{env_key}"]']
+
+
+# provider -> (settings for the codex CLI, name of the environment variable, file of the key).
+# The key files are outside the project; a key is never printed and never logged.
+PROVIDERS = {
+    "openrouter": (other_provider("openrouter", "OpenRouter", "https://openrouter.ai/api/v1", "OPENROUTER_API_KEY"),
+                   "OPENROUTER_API_KEY", Path.home() / ".config" / "openrouter" / "api_key"),
+    "deepseek": (other_provider("deepseek", "DeepSeek", "https://api.deepseek.com/v1", "DEEPSEEK_API_KEY"),
+                 "DEEPSEEK_API_KEY", Path.home() / ".config" / "deepseek" / "api_key"),
+}
+
+
+def codex_command(a, work: Path, log: Path) -> list:
+    """The agent as the codex CLI. With --provider openrouter or deepseek the same CLI talks to that service instead of
+    OpenAI."""
+    # On Windows the codex CLI has no workspace sandbox, so the agent is not confined there: runs made on Windows
+    # are for development and are not comparable with the reported ones.
+    cmd = [a.codex, "exec", "--ignore-user-config", "--skip-git-repo-check", "--ephemeral", "-s",
+           "danger-full-access" if IS_WIN else "workspace-write",
            "-C", str(work), "-m", a.model, "-c", f'model_reasoning_effort="{a.effort}"', "-c", 'web_search="disabled"',
-           "-c", 'shell_environment_policy.inherit="all"', "--json", "-o", str(log / "last.txt"), "-"]
+           "-c", 'shell_environment_policy.inherit="all"']
+    if a.provider in PROVIDERS:
+        cmd += PROVIDERS[a.provider][0]
+    return cmd + ["--json", "-o", str(log / "last.txt"), "-"]
+
+CLAUDE_TOOLS = "Bash,Read,Write,Edit,Glob,Grep"
+
+
+def claude_command(a, work: Path, log: Path, queue: Path, env: dict) -> list:
+    """The agent as the Claude Code CLI (`claude -p`), held to what the codex sandbox allows: commands run in the
+    CLI's own sandbox without network and may write only in the workspace and in the queue folder; the file tools may
+    write only in the workspace; reading is not restricted (as under codex). Nothing of the user's own setup is
+    loaded: no user settings, memory files, hooks, skills or MCP servers. The settings are written next to the log,
+    outside the workspace."""
+    settings = {
+        "env": {k: env[k] for k in ("PATH", "BUDGET_PATH", "BUDGET_QUEUE", "BUDGET_WORK", "BUDGET_LIMIT",
+                                    "BRICKAGENT_SET", "BRICKAGENT_LDRAW", "BRICKAGENT_VIEWER", "VIRTUAL_ENV",
+                                    "BUDGET_MULTIVIEW") if k in env},
+        "disableAllHooks": True,
+        "autoMemoryEnabled": False,
+        "permissions": {"allow": ["Bash", "Read", f"Edit(/{work}/**)"]},
+        "sandbox": {"enabled": True, "failIfUnavailable": True, "autoAllowBashIfSandboxed": True,
+                    "allowUnsandboxedCommands": False, "filesystem": {"allowWrite": [str(queue)]},
+                    "network": {"allowedDomains": []}, "excludedCommands": []},
+    }
+    (log / "claude_settings.json").write_text(json.dumps(settings, indent=1))
+    return [a.claude, "-p", "--model", a.model, "--effort", a.effort, "--output-format", "stream-json", "--verbose",
+            "--setting-sources", "project,local", "--settings", str(log / "claude_settings.json"),
+            "--strict-mcp-config", "--mcp-config", '{"mcpServers":{}}', "--disable-slash-commands",
+            "--permission-mode", "dontAsk", "--tools", CLAUDE_TOOLS, "--allowedTools", "Bash,Read",
+            "--disallowedTools", "WebFetch,WebSearch,Agent,TaskStop", "--no-session-persistence"]
+
+
+def run_agent(a, work: Path, log: Path, text: str, queue: Path, lim: int) -> dict:
+    env = agent_env(work, queue, lim)
+    if a.multiview:   # only this setting has `render --compare`; the others have the commands of the report
+        env["BUDGET_MULTIVIEW"] = "1"
+    if a.agent == "claude":
+        # the login of the chosen configuration folder and nothing else of the user's: no memory files, no API key
+        env.update(CLAUDE_CONFIG_DIR=str(Path(a.claude_config).expanduser()), CLAUDE_CODE_DISABLE_CLAUDE_MDS="1",
+                   CLAUDE_CODE_DISABLE_AUTO_MEMORY="1")
+        cmd = claude_command(a, work, log, queue, env)
+    else:
+        cmd = codex_command(a, work, log)
+        if a.provider in PROVIDERS:
+            _, env_key, key_file = PROVIDERS[a.provider]
+            env[env_key] = key_file.read_text().strip()
+        else:
+            cmd[-4:-4] = openai_key(env)
     t0 = time.time()
     status = "ok"
     with open(log / "events.jsonl", "w") as out, open(log / "stderr.txt", "w") as err:
         p = subprocess.Popen(cmd, stdin=subprocess.PIPE, stdout=out, stderr=err, encoding="utf-8",
-                             env=agent_env(work, queue, lim), start_new_session=not IS_WIN)
+                             cwd=work if a.agent == "claude" else None, env=env,
+                             start_new_session=not IS_WIN)
         p.stdin.write(text)
         p.stdin.close()
         try:
@@ -108,11 +189,36 @@ def read_log(log: Path, work: Path) -> dict:
     this machine it has no business with (other runs, the source data)."""
     usage, commands, elsewhere = None, 0, []
     own = str(work)
+    other = (str(RUNS), str(T.DATA / "originals"), "renders_orig", "omr_models")
+    extra = {}
     for line in (log / "events.jsonl").read_text(encoding="utf-8", errors="replace").splitlines():
         try:
             ev = json.loads(line)
         except ValueError:
             continue
+        if not isinstance(ev, dict):
+            continue
+        # --- the Claude Code CLI: tool calls sit in assistant messages, the totals in the last `result` event
+        if ev.get("type") == "system" and ev.get("subtype") == "init":
+            extra["cli_model"] = ev.get("model")
+            extra["cli_tools"] = ev.get("tools")
+            extra["cli_loaded"] = {k: ev.get(k) for k in ("mcp_servers", "plugins", "slash_commands", "skills") if ev.get(k)}
+        if ev.get("type") == "assistant":
+            for block in (ev.get("message") or {}).get("content") or []:
+                if isinstance(block, dict) and block.get("type") == "tool_use":
+                    commands += 1
+                    said = json.dumps(block.get("input") or {})
+                    if any(s in said.replace(own, "") for s in other):
+                        elsewhere.append(f"{block.get('name')}: {said[:300]}")
+        if ev.get("type") == "result":
+            usage = ev.get("usage")
+            extra.update(cli_error=bool(ev.get("is_error")), cost_usd=ev.get("total_cost_usd"), turns=ev.get("num_turns"),
+                         denials=len(ev.get("permission_denials") or []))
+            if ev.get("is_error"):
+                extra["cli_message"] = str(ev.get("result"))[:300]
+            if isinstance(ev.get("result"), str):
+                (log / "last.txt").write_text(ev["result"])
+        # --- the codex CLI
         if ev.get("type") == "turn.completed":
             usage = ev.get("usage")
         item = ev.get("item") or {}
@@ -121,9 +227,9 @@ def read_log(log: Path, work: Path) -> dict:
             c = str(item.get("command", ""))
             # codex itself looks for an AGENTS.md in every folder above the workspace; that is not a visit
             rest = re.sub(r"\S*/AGENTS\.md", "", c.replace(own, ""))
-            if any(s in rest for s in (str(RUNS), str(T.DATA / "originals"), "renders_orig", "omr_models")):
+            if any(s in rest for s in other):
                 elsewhere.append(c[:300])
-    return {"usage": usage, "commands": commands, "commands_naming_other_data": elsewhere[:10]}
+    return dict(extra, usage=usage, commands=commands, commands_naming_other_data=elsewhere[:10])
 
 
 def read_history(hist: Path, work: Path) -> dict:
@@ -237,7 +343,8 @@ def run_one(a, file: str, lv: str, f: dict, earlier: tuple = ()) -> dict:
         log.mkdir(parents=True)
         if a.reference:
             T.add_reference(work, lim)
-        (log / "prompt.md").write_text(T.prompt(f, lv, earlier, a.reference, a.plan, a.multiview), encoding="utf-8")
+        (log / "prompt.md").write_text(T.prompt(f, lv, earlier, a.reference, a.plan, a.multiview,
+                                                minutes=a.timeout // 60 if a.tell_limit else 0), encoding="utf-8")
     if a.prepare:
         print(f"[{file}] {lv}: prepared {work}", flush=True)
         return {}
@@ -246,7 +353,7 @@ def run_one(a, file: str, lv: str, f: dict, earlier: tuple = ()) -> dict:
         return {}
     res = json.load(open(rp)) if rp.exists() else {}
     res.update(file=file, level=lv, limit=lim, earlier=list(earlier), reference=a.reference, plan=a.plan,
-               multiview=a.multiview)
+               multiview=a.multiview, told_limit=a.tell_limit)
     if not a.no_agent:
         print(f"[{file}] {lv}: agent, limit {lim}", flush=True)
         queue = Path(tempfile.mkdtemp(prefix="budget-queue-"))
@@ -258,7 +365,12 @@ def run_one(a, file: str, lv: str, f: dict, earlier: tuple = ()) -> dict:
             server.close()
             shutil.rmtree(queue, ignore_errors=True)
         agent.update(read_log(log, work), **read_history(hist, work))
-        res.update(agent=agent, model=a.model, effort=a.effort, timeout=a.timeout, codex=a.codex_version,
+        if agent["status"] == "ok" and agent.get("cli_error"):
+            agent["status"] = "cli error"
+        res.update(agent=agent, model=a.model, effort=a.effort, timeout=a.timeout,
+                   codex=a.codex_version,
+                   provider="anthropic" if a.agent == "claude" else a.provider,
+                   cli=a.agent, cli_version=a.cli_version,
                    started=time.strftime("%Y-%m-%d %H:%M", time.localtime(time.time() - agent["seconds"])),
                    prompt_sha256=hashlib.sha256((log / "prompt.md").read_bytes()).hexdigest())
     parts = base / "original" / "parts.json"
@@ -344,9 +456,16 @@ def main():
     ap.add_argument("--chain", action="store_true", help="do an original's limits one after another; a later one is "
                     "given the earlier results")
     ap.add_argument("--codex", help="Path to the Codex CLI (defaults to codex on PATH)")
-    ap.add_argument("--guide", choices=("grid", "blocks", "boxes"), help="extra material in target/: 'boxes' = the original as N one-colour boxes (parts_boxes.py); 'blocks' = the original's "
-                    "look after a fixed blur, merged into as many one-colour areas as the limit (blocks3d.py); 'grid' = "
-                    "the earlier coarse-grid target with the `compare` command (coarse.py)")
+    ap.add_argument("--provider", choices=["openai", "openrouter", "deepseek"], default="openai",
+                    help="where the codex CLI sends its requests; openrouter and deepseek read the key from "
+                    "~/.config/<provider>/api_key")
+    ap.add_argument("--agent", choices=["codex", "claude"], default="codex", help="the CLI that runs the model: "
+                    "codex (OpenAI, or another service with --provider) or claude (Claude Code, on the login of "
+                    "--claude-config)")
+    ap.add_argument("--claude", default=str(Path.home() / ".local" / "bin" / "claude"))
+    ap.add_argument("--claude-config", default="~/.claude-nyu", help="the CLAUDE_CONFIG_DIR whose login is used")
+    ap.add_argument("--tell-limit", action="store_true", help="the task text says how many minutes the agent has "
+                    "(--timeout, in whole minutes)")
     ap.add_argument("--plan", action="store_true", help="the task text also gives the order of work: describe the "
                     "original as a thing, decide from the description what to build, build, check against it")
     ap.add_argument("--reference", action="store_true", help="also give the agent the reference picture: the original "
@@ -361,18 +480,23 @@ def main():
     if a.page:
         print(page(a.tag))
         return
-    if not a.prepare and a.codex is None:
-        a.codex = ask.codex_command()
-        if a.codex is None:
-            ap.error("Codex CLI was not found on PATH. Pass its executable path with --codex.")
+    a.codex_version = a.cli_version = ""
     if not a.prepare:
+        if a.codex is None:
+            a.codex = ask.codex_command()
+            if a.codex is None and a.agent == "codex":
+                ap.error("Codex CLI was not found on PATH. Pass its executable path with --codex.")
         if a.codex:
             a.codex = shutil.which(a.codex) or a.codex
-        try:
-            version = subprocess.run([a.codex, "--version"], capture_output=True, text=True, check=True)
-        except (OSError, subprocess.CalledProcessError) as exc:
-            ap.error(f"Could not run {a.codex!r} --version: {exc}")
-        a.codex_version = version.stdout.strip()
+            try:
+                version = subprocess.run([a.codex, "--version"], capture_output=True, text=True, check=True)
+                a.codex_version = version.stdout.strip()
+            except (OSError, subprocess.CalledProcessError) as exc:
+                if a.agent == "codex":
+                    ap.error(f"Could not run {a.codex!r} --version: {exc}")
+        a.cli_version = a.codex_version
+        if a.agent == "claude":
+            a.cli_version = subprocess.run([a.claude, "--version"], capture_output=True, text=True).stdout.strip()
     levels = [lv for lv in a.levels.split(",") if lv]
     order = [lv for lv, _ in T.LEVELS]
     jobs = []

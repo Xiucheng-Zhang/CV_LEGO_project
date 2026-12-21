@@ -15,6 +15,7 @@ Outputs in --out:
                        works with --dry)
 Run:  blender -b -P render_omr.py -- --model data/mpd/6741-1/6741-1_Jet.mpd --out renders/6741-1_Jet [--res 960 720]
       [--no-steps] [--samples 16] [--max-steps N] [--video] [--orbit] [--no-lines] [--hold 8] [--visibility] [--dry]
+      [--angles "35,32;0,8" [--studio]]
 """
 import json
 import math
@@ -615,9 +616,23 @@ if arg("--without"):
 if arg("--angles"):
     # Pictures of the finished model from given directions and nothing else: "--angles 35,32;0,8" (azimuth,elevation
     # in degrees) writes final/angle_0.png, angle_1.png, ...  Each picture is framed to fit the model.
+    # "--studio" (report figures only, never the judged pictures): every angle is written twice, angle_k.png with a
+    # transparent background and no ground, and angle_k_ground.png on a large white ground that carries the shadow,
+    # so that the model can be put on a white page with its shadow.
+    _studio = "--studio" in argv
+    if _studio:
+        scene.render.image_settings.color_mode = "RGBA"
+        ground.scale = (40, 40, 1)
+        gm.node_tree.nodes["Principled BSDF"].inputs["Base Color"].default_value = (0.8, 0.8, 0.8, 1)
     for k, pair in enumerate(arg("--angles").split(";")):
         _az, _el = (float(v) for v in pair.split(","))
         set_camera(_az, place_camera(_az, _el), _el)
+        if _studio:
+            scene.render.film_transparent, ground.hide_render = True, True
+            render(os.path.join(OUT, "final", "angle_%d.png" % k))
+            scene.render.film_transparent, ground.hide_render = False, False
+            render(os.path.join(OUT, "final", "angle_%d_ground.png" % k))
+            continue
         render(os.path.join(OUT, "final", "angle_%d.png" % k))
     print("done (angles):", OUT)
     sys.exit(0)
