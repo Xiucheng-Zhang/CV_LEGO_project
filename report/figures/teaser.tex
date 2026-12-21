@@ -1,0 +1,36 @@
+% Figure 1: the task on two sets, in the manner of BrickBench's teaser (models alone on white).
+% Pictures: scripts/studio.py. Designs and judged checklists: GPT, run 1 (counts as in scripts/overview_rows.py).
+\begin{tikzpicture}[x=\linewidth/14, y=1cm, font=\sffamily\footnotesize, text=ink]
+\def\colw{2.8}
+\node[anchor=south, inner sep=0, font=\sffamily\footnotesize\bfseries] at (1.4,0.34) {Official set};
+\draw[soft, line width=0.5pt, -{Stealth[length=4pt]}] (2.95,0.46) -- (13.9,0.46);
+\node[anchor=south, inner sep=0, fill=white, inner xsep=5pt, font=\sffamily\footnotesize\bfseries] at (8.4,0.34)
+  {Redesigned by a VLM under a part budget};
+\foreach \lab [count=\i] in {\Btq{} of the parts, \Bh, \Bq, \Be} {
+  \node[anchor=south, inner sep=0, text=soft] at (1.4+\colw*\i,-0.08) {\lab};
+}
+\node[anchor=south, inner sep=0, text=soft] at (1.4,-0.08) {all parts};
+% one row per set: name / parts / items of its checklist; per budget: parts / items retained / features first lost
+\foreach \key/\name/\n/\tot/\pa/\pb/\pc/\pd/\ka/\kb/\kc/\kd/\la/\lb/\lc/\ld [count=\r from 0] in {
+  speeder/Street Speeder/165/31/124/83/42/21/31/30/25/17/{}/{taillight color}/{taillights, roof stripe}/{wing, \mbox{headlights}, plates},
+  bakery/Bricktober Bakery/206/27/155/103/52/26/27/27/22/12/{}/{}/{awning, flowers}/{patio, umbrella, stools, \mbox{streetlamp}}} {
+  \pgfmathsetmacro{\yc}{-1.3-3.62*\r}
+  \node[inner sep=0] at (1.4,\yc) {\includegraphics[width=3.15cm,height=2.3cm,keepaspectratio]{studio/\key_orig.jpg}};
+  \node[anchor=base, inner sep=0, font=\sffamily\footnotesize\bfseries] at (1.4,\yc-1.5) {\name};
+  \node[anchor=base, inner sep=0, text=soft] at (1.4,\yc-1.88) {\n{} parts $\cdot$ \tot{} items};
+  \foreach \lv/\p/\k/\lost [count=\i] in {three_quarters/\pa/\ka/\la, half/\pb/\kb/\lb, quarter/\pc/\kc/\lc, eighth/\pd/\kd/\ld} {
+    \pgfmathsetmacro{\xc}{1.4+\colw*\i}
+    \node[inner sep=0] at (\xc,\yc) {\includegraphics[width=3.15cm,height=2.3cm,keepaspectratio]{studio/\key_gpt_\lv.jpg}};
+    \node[anchor=base, inner sep=0] at (\xc,\yc-1.5) {\p{} parts};
+    % share of checklist items retained
+    \fill[keptc!60, rounded corners=1.2pt] (\xc-0.85,\yc-1.86) rectangle (\xc+0.25,\yc-1.74);
+    \fill[cgpt, rounded corners=1.2pt] (\xc-0.85,\yc-1.86) rectangle ({\xc-0.85+1.1*\k/\tot},\yc-1.74);
+    \node[anchor=base west, inner sep=0, font=\sffamily\scriptsize] at (\xc+0.35,\yc-1.88) {\k/\tot};
+    \edef\lostx{\lost}%
+    \ifx\lostx\empty\else
+      \node[anchor=north, inner sep=0, text width=3.3cm, align=center, font=\sffamily\scriptsize, text=soft] at (\xc,\yc-2.03)
+        {\hyphenpenalty=10000 \textit{lost:} \lost};
+    \fi
+  }
+}
+\end{tikzpicture}

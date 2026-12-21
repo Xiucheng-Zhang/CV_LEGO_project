@@ -1,0 +1,251 @@
+{
+ "pilot30_base_1__pilot30_plan_1": {
+  "three_quarters": {
+   "a": 21,
+   "b": 7,
+   "split": 2,
+   "n": 30
+  },
+  "half": {
+   "a": 15,
+   "b": 8,
+   "split": 7,
+   "n": 30
+  },
+  "quarter": {
+   "a": 12,
+   "b": 11,
+   "split": 7,
+   "n": 30
+  },
+  "eighth": {
+   "a": 13,
+   "b": 12,
+   "split": 5,
+   "n": 30
+  }
+ },
+ "pilot30_base_2__pilot30_plan_1": {
+  "three_quarters": {
+   "a": 20,
+   "b": 7,
+   "split": 3,
+   "n": 30
+  },
+  "half": {
+   "a": 14,
+   "b": 10,
+   "split": 6,
+   "n": 30
+  },
+  "quarter": {
+   "a": 18,
+   "b": 7,
+   "split": 5,
+   "n": 30
+  },
+  "eighth": {
+   "a": 13,
+   "b": 13,
+   "split": 4,
+   "n": 30
+  }
+ },
+ "pilot30_base_1__pilot30_base_2": {
+  "three_quarters": {
+   "a": 2,
+   "b": 0,
+   "split": 2,
+   "n": 4
+  },
+  "half": {
+   "a": 2,
+   "b": 2,
+   "split": 0,
+   "n": 4
+  },
+  "quarter": {
+   "a": 4,
+   "b": 5,
+   "split": 3,
+   "n": 12
+  },
+  "eighth": {
+   "a": 5,
+   "b": 4,
+   "split": 1,
+   "n": 10
+  }
+ },
+ "kinds": {
+  "boat": 1,
+  "building": 6,
+  "car": 3,
+  "figure": 3,
+  "helicopter": 1,
+  "landmark": 2,
+  "plane": 2,
+  "portrait": 1,
+  "space vehicle": 2,
+  "spaceship": 2,
+  "train": 1,
+  "truck": 6
+ },
+ "parts": {
+  "min": 100,
+  "median": 137.5,
+  "max": 362
+ },
+ "names": {
+  "544-1_Ship": [
+   "Basic Set",
+   "boat",
+   109
+  ],
+  "40181-1": [
+   "Bricktober Pizza Place",
+   "building",
+   107
+  ],
+  "40143-1": [
+   "Bricktober Bakery",
+   "building",
+   206
+  ],
+  "40144-1": [
+   "Bricktober Toys R Us Store",
+   "building",
+   134
+  ],
+  "6372-1": [
+   "Town House",
+   "building",
+   218
+  ],
+  "40183-1": [
+   "Bricktober Town Hall",
+   "building",
+   150
+  ],
+  "40180-1": [
+   "Bricktober Theater",
+   "building",
+   135
+  ],
+  "4939-1_Formula-1": [
+   "Cool Cars",
+   "car",
+   131
+  ],
+  "31072-1": [
+   "Extreme Engines",
+   "car",
+   109
+  ],
+  "6743-1": [
+   "Street Speeder",
+   "car",
+   165
+  ],
+  "41616-1": [
+   "Hermione Granger",
+   "figure",
+   127
+  ],
+  "40380-1": [
+   "Sheep",
+   "figure",
+   192
+  ],
+  "41605-1": [
+   "Thanos",
+   "figure",
+   105
+  ],
+  "722-1_Helicopter": [
+   "Universal Building Set",
+   "helicopter",
+   115
+  ],
+  "21011-1": [
+   "Brandenburg Gate",
+   "landmark",
+   362
+  ],
+  "21013-1": [
+   "Big Ben",
+   "landmark",
+   346
+  ],
+  "6912-1": [
+   "Super Soarer",
+   "plane",
+   127
+  ],
+  "5935-1": [
+   "Island Hopper",
+   "plane",
+   190
+  ],
+  "40391-1": [
+   "First Order Stormtrooper",
+   "portrait",
+   153
+  ],
+  "6927-1": [
+   "All-Terrain Vehicle",
+   "space vehicle",
+   163
+  ],
+  "6895-1": [
+   "Spy-Trak 1",
+   "space vehicle",
+   140
+  ],
+  "6886-1": [
+   "Galactic Peace Keeper",
+   "spaceship",
+   113
+  ],
+  "6981-1": [
+   "Aerial Intruder",
+   "spaceship",
+   232
+  ],
+  "40138-1": [
+   "Christmas Train",
+   "train",
+   209
+  ],
+  "6695-1": [
+   "Shell Tanker",
+   "truck",
+   101
+  ],
+  "4883-1_Advanced-Build-Truck-and-Trailer": [
+   "Gear Grinders",
+   "truck",
+   202
+  ],
+  "107-2": [
+   "Canada Post Mail Truck",
+   "truck",
+   133
+  ],
+  "60059-1": [
+   "Logging Truck",
+   "truck",
+   182
+  ],
+  "3442-1": [
+   "LEGOLAND California Truck",
+   "truck",
+   100
+  ],
+  "3179-1": [
+   "Repair Truck",
+   "truck",
+   104
+  ]
+ }
+}

@@ -1,0 +1,108 @@
+% The whole benchmark on one original (Street Speeder, GPT run 1), in the manner of BrickBench's figures.
+% Pictures: scripts/studio.py and make_images.py. Rows and counts: scripts/overview_rows.py (overview_rows.tex).
+\begin{tikzpicture}[x=\linewidth/14, y=1cm, font=\sffamily\scriptsize, text=ink,
+  hd/.style={font=\sffamily\footnotesize\bfseries, inner sep=0},
+  tx/.style={inner sep=0},
+  arr/.style={soft, line width=0.5pt, -{Stealth[length=4pt]}},
+  thin/.style={soft!50, line width=0.3pt}]
+\definecolor{card}{HTML}{F3F4F6}
+\definecolor{band}{HTML}{E6F4E9}
+\newcommand{\code}[1]{{\fontsize{6}{7}\selectfont\ttfamily #1}}
+\newcommand{\q}{\textquotesingle}
+\newcommand{\tick}[1]{\textcolor{cgpt}{$\checkmark$}\hspace{2.5pt}#1}
+% columns of the table: four designs, then survival and the four covariates; rows
+\def\ovxa{4.55}\def\ovpitch{1.33}\def\ovxs{9.62}\def\ovxn{10.5}\def\ovnp{0.92}
+\def\ovya{-5.62}\def\ovrp{0.31}
+\newcommand{\ovdot}[2]{%
+  \ifnum#2=1 \fill[cgpt] (\ovxa+\ovpitch*#1,\ovy) circle[radius=0.085cm];
+  \else \draw[soft, line width=0.5pt] (\ovxa+\ovpitch*#1,\ovy) circle[radius=0.075cm];\fi}
+\def\ovdots#1#2#3#4{\ovdot{0}{#1}\ovdot{1}{#2}\ovdot{2}{#3}\ovdot{3}{#4}}
+\newcommand{\ovrow}[9]{}\input{figures/overview_rows.tex}% first pass: only the counts
+\renewcommand{\ovrow}[9]{%
+  \pgfmathsetmacro{\ovy}{\ovya-\ovrp*#1}%
+  \ifnum#2=1 \fill[band] (0,\ovy+0.155) rectangle (14,\ovy-0.155);\fi
+  \node[tx, anchor=base west] at (0.1,\ovy-0.085) {#3};
+  \ovdots#4
+  \node[tx, anchor=base] at (\ovxs,\ovy-0.085) {#5};
+  \node[tx, anchor=base] at (\ovxn,\ovy-0.085) {#6};
+  \node[tx, anchor=base] at (\ovxn+\ovnp,\ovy-0.085) {#7};
+  \node[tx, anchor=base] at (\ovxn+2*\ovnp,\ovy-0.085) {#8};
+  \node[tx, anchor=base] at (\ovxn+3*\ovnp,\ovy-0.085) {#9};}
+
+% ---------------------------------------------------------------------------------------------- the task
+\node[hd, anchor=base west] at (0,-0.22) {Official set\hspace{4pt}{\normalfont\sffamily\scriptsize\textcolor{soft}{one of 30}}};
+\node[inner sep=0] at (1.75,-1.52) {\includegraphics[width=3.1cm,height=2.2cm,keepaspectratio]{studio/speeder_orig.jpg}};
+\node[tx, anchor=base] at (1.75,-2.8) {Street Speeder, 165 parts};
+\draw[arr] (3.55,-1.52) -- (4.25,-1.52);
+
+\node[hd, anchor=base west] (ah) at (4.4,-0.22) {A VLM redesigns it as a coding agent};
+\node[tx, anchor=base west, text=soft] at (4.4,-0.55)
+  {with at most \Btq, \Bh, \Bq{} or \Be{} of its parts: four tasks, each starting from the set};
+\fill[card, rounded corners=3pt] (4.4,-0.76) rectangle (14,-2.98);
+\node[tx, anchor=base west] at (4.6,-1.08) {\textbf{sees}\enspace the set as a model file, four views of it, and its part list};
+\node[tx, anchor=base west] at (4.6,-1.46) {\textbf{writes}\enspace{\ttfamily build.py}};
+\foreach \l [count=\i from 0] in {{roof = model.attach(\q 3032\q,}, {\ \ to=glass.stud[0],}, {\ \ by=(\q hole\q, 0),},
+    {\ \ orient=ID, color=\q green\q)}} {
+  \node[tx, anchor=base west] at (4.6,-1.76-0.23*\i) {\code{\l}};
+}
+\node[tx, anchor=base west, text=soft] at (4.6,-2.78) {parts join through named connectors};
+\draw[arr] (8.35,-1.9) -- (8.95,-1.9);
+\draw[arr] (8.95,-2.14) -- (8.35,-2.14);
+\node[tx, anchor=base west] at (9.2,-1.46) {\textbf{runs}\enspace{\ttfamily validate}\enspace\textcolor{soft}{seven checks}};
+\foreach \a/\b [count=\i from 0] in {{\ttfamily build.py} runs/exact joins, at most $N$ parts/no collisions,
+    only its parts/stable} {
+  \node[tx, anchor=base west] at (9.2,-1.75-0.24*\i) {\tick{\a}};
+  \node[tx, anchor=base west] at (11.7,-1.75-0.24*\i) {\tick{\b}};
+}
+\node[tx, anchor=base west] at (9.2,-2.47) {\tick{one connected object}};
+\node[tx, anchor=base west] at (9.2,-2.78) {{\ttfamily render}\enspace\textcolor{soft}{its design from any angle}};
+
+% ------------------------------------------------------------------------------------- the four designs
+\draw[arr] (\ovxa+1.5*\ovpitch,-3.04) -- (\ovxa+1.5*\ovpitch,-3.44);
+\node[tx, anchor=base west, text=soft] at (\ovxa+1.5*\ovpitch+0.15,-3.3) {valid if all seven pass};
+\foreach \lv/\lab/\n [count=\i from 0] in {three_quarters/\Btq/\ovpartsa, half/\Bh/\ovpartsb, quarter/\Bq/\ovpartsc,
+    eighth/\Be/\ovpartsd} {
+  \node[tx, anchor=base] at (\ovxa+\ovpitch*\i,-3.76) {\textbf{\lab}};
+  \node[inner sep=0] at (\ovxa+\ovpitch*\i,-4.33) {\includegraphics[width=1.3cm,height=0.92cm,keepaspectratio]{studio/speeder_gpt_\lv.jpg}};
+  \node[tx, anchor=base, text=soft] at (\ovxa+\ovpitch*\i,-5.0) {\n{} parts};
+}
+
+% ------------------------------------------------------------------------------- checklist and numbers
+\draw[arr] (0.25,-3.04) -- (0.25,-3.44);
+\node[hd, anchor=base west] at (0.5,-3.3) {Feature checklist of the set};
+\node[tx, anchor=north west, text width=3.75cm, align=left] at (0.1,-3.6)
+  {\textcolor{soft}{described in at most 50 words:}\\[1pt]
+   \textit{``A green sports car has a low hood, a short roof, and four black tires \ldots''}};
+
+\node[hd, anchor=base west] at (9.7,-3.3) {Items are grounded in parts};
+\node[inner sep=0] at (10.85,-4.17) {\includegraphics[width=1.8cm]{speeder_wing.png}};
+\node[tx, anchor=north west, text width=2.0cm, align=left] at (11.95,-3.75)
+  {\textit{``The car has a wing.''}\\[1pt]\textcolor{soft}{\ovmarkparts{} parts}};
+
+% ------------------------------------------------------------------------------------------- the table
+\node[tx, anchor=base west, text=soft] at (0.1,-5.0) {\ovshown{} of its \ovlines{} atomic items};
+\node[tx, anchor=base, text=soft] at (\ovxs,-5.0) {\textit{survival}};
+\foreach \h [count=\i from 0] in {area, order, offset, contrast} {
+  \node[tx, anchor=base, text=soft] at (\ovxn+\ovnp*\i,-5.0) {\textit{\h}};
+}
+\draw[thin] (0,-5.2) -- (14,-5.2);
+\input{figures/overview_rows.tex}
+\draw[thin] (0,-8.02) -- (14,-8.02);
+\node[tx, anchor=base west] at (0.1,-8.32) {retained, of all \ovlines{} items};
+\foreach \k [count=\i from 0] in {\ovkepta, \ovkeptb, \ovkeptc, \ovkeptd} {
+  \node[tx, anchor=base] at (\ovxa+\ovpitch*\i,-8.32) {\textbf{\k}};
+}
+\fill[cgpt] (9.62,-8.24) circle[radius=0.085cm];
+\node[tx, anchor=base west, text=soft] at (9.79,-8.32) {retained};
+\draw[soft, line width=0.5pt] (11.12,-8.24) circle[radius=0.075cm];
+\node[tx, anchor=base west, text=soft] at (11.29,-8.32) {lost};
+
+% ------------------------------------------------------------------------------- the two measurements
+\foreach \xa/\xb/\name/\what in {
+    3.85/9.1/Feature retention/{a judge answers each item on eight views},
+    9.25/13.95/Loss order/{which covariates predict survival?}} {
+  \draw[soft, line width=0.4pt] (\xa,-8.78) -- (\xb,-8.78) (\xa,-8.86) -- (\xa,-8.70) (\xb,-8.86) -- (\xb,-8.70);
+  \node[fill=white, inner xsep=5pt, inner ysep=1pt, font=\ttfamily\bfseries\footnotesize] at ({(\xa+\xb)/2},-8.78) {\name};
+  \node[tx, anchor=base, text=soft] at ({(\xa+\xb)/2},-9.16) {\what};
+}
+\end{tikzpicture}

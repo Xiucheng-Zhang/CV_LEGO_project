@@ -1,0 +1,834 @@
+\documentclass{article}
+\usepackage[T1]{fontenc}
+\usepackage{microtype}
+\usepackage{hyperref}
+\usepackage[accepted]{icml2026}
+% the footer of the first page states the course, the format and the track
+\makeatletter
+\renewcommand{\Notice@String}{\textit{CSCI-GA 2271 Computer Vision, Fall 2026, New York University.
+Final project report: research project, Agent Track.}}
+\makeatother
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{amsmath,amssymb}
+\usepackage{enumitem}
+\usepackage{caption}
+\usepackage{tikz}
+\usepackage{pgfplots}
+\usepgfplotslibrary{groupplots}
+\usetikzlibrary{arrows.meta}
+\pgfplotsset{compat=1.18}
+\graphicspath{{figures/}}
+
+% series colors (checked for color-vision separation) and an ordered blue ramp
+\definecolor{cgpt}{HTML}{257DE0}
+\definecolor{cclaude}{HTML}{F47230}
+\definecolor{cdeep}{HTML}{00B894}
+\definecolor{rhi}{HTML}{0F4A96}
+\definecolor{rmid}{HTML}{338CED}
+\definecolor{rlo}{HTML}{9DC8F7}
+\definecolor{ink}{HTML}{222222}
+\definecolor{soft}{HTML}{777777}
+\definecolor{keptc}{HTML}{C9CED4}
+
+% a model picture (figures/studio) centered in a cell of fixed size
+\newlength{\cutw}\newlength{\cuth}
+\newcommand{\cut}[1]{\setlength{\cutw}{0.122\linewidth}\setlength{\cuth}{0.086\linewidth}%
+  \parbox[c][1.04\cuth][c]{\cutw}{\centering\includegraphics[width=\cutw,height=\cuth,keepaspectratio]{studio/#1.jpg}}}
+
+% a 95% interval after a value, in tables
+\newcommand{\cifont}{\scriptsize}
+\newcommand{\ci}[2]{{\cifont\textcolor{black!62}{$[#1,\,#2]$}}}
+
+% things the team still has to fill in or confirm
+\newcommand{\tofill}[1]{\textcolor{red}{[#1]}}
+\newcommand{\budget}[1]{$\tfrac{#1}$}
+\newcommand{\bq}{\nicefrac{3}{4}}
+\usepackage{nicefrac}
+\newcommand{\Btq}{\nicefrac{3}{4}}
+\newcommand{\Bh}{\nicefrac{1}{2}}
+\newcommand{\Bq}{\nicefrac{1}{4}}
+\newcommand{\Be}{\nicefrac{1}{8}}
+
+\icmltitlerunning{Can VLMs Design with Fewer Parts? Part-Budget Redesign of LEGO Sets}
+
+\begin{document}
+
+\twocolumn[
+  \icmltitle{Can VLMs Design with Fewer Parts?\\ Part-Budget Redesign of LEGO Sets}
+  \begin{icmlauthorlist}
+    \icmlauthor{Xiucheng Zhang}{nyu}
+    \icmlauthor{Zhuoning Xu}{nyu}
+    \icmlauthor{Yifei Xu}{nyu}
+  \end{icmlauthorlist}
+  \icmlaffiliation{nyu}{New York University}
+  \icmlcorrespondingauthor{Xiucheng Zhang}{xz5473@nyu.edu}
+  \icmlcorrespondingauthor{Zhuoning Xu}{zx2094@nyu.edu}
+  \icmlcorrespondingauthor{Yifei Xu}{yx2974@nyu.edu}
+  \icmlkeywords{vision-language models, LEGO, benchmark, abstraction}
+  \vskip 0.3in
+]
+\printAffiliationsAndNotice{}
+
+\begin{abstract}
+Vision-language models (VLMs) can now build valid brick models from prompts, but whether they can decide what to
+preserve when parts are scarce is untested. We introduce \emph{part-budget redesign}, in which a VLM acting as a
+coding agent redesigns an official LEGO set with at most \Btq, \Bh, \Bq, or \Be{} of its parts, and a
+physics-aware verifier decides whether each design is valid. We measure \emph{feature retention}, the fraction of
+a per-set checklist of atomic visual features that a judge model still finds in the redesign, and analyze the
+\emph{loss order} by grounding each feature in the parts that depict it. Across 30 sets and three VLMs, GPT
+retains 95\% of the features with half of the parts and 63\% with one eighth, Claude Opus 5.5 degrades faster
+below one half, and DeepSeek-V4.1-Flash fails 13 of 120 tasks and, in nine runs, reads the scoring code or the
+checklist. All three models discard small and late-mentioned features first, regardless of their position or
+color contrast. Plan-first prompting raises retention by 0.06 at the two smallest budgets without making designs
+more similar to the original under a pairwise judge, which exposes a limit of checklist-based scores.
+\end{abstract}
+
+% ============================================================================================================
+\section{Introduction}
+
+Designing with fewer parts is an exercise in selection. LEGO sells the Porsche 911 both as a 1,458-piece model
+and as a 180-piece one. The latter is not the former with pieces removed: it is a new design that spends its few
+pieces on the traits that make the car a 911. The same trade-off arises whenever a depiction is subject to a
+budget. A sketch of a few strokes keeps the strokes that carry the object
+\citep{muhammad2018sketch,vinker2022clipasso}, and comparing what humans and models keep under such budgets has
+become a tool for studying visual abstraction \citep{mukherjee2023seva,park2026sea}.
+
+\begin{figure*}[t]
+\centering
+\input{figures/teaser.tex}
+\caption{\textbf{Part-budget redesign.} A VLM (here GPT) redesigns an official LEGO set with a fraction of its
+parts. Bars: share of the original's feature checklist retained. \emph{Lost}: features first missing at that budget.}
+\label{fig:teaser}
+\end{figure*}
+
+Vision-language models have recently reached the constructive side of this problem. Deployed as coding agents,
+they write programs that place real LEGO parts, query a physics-aware verifier, inspect renders of their own
+work, and produce valid brick models from text or image prompts
+\citep{pun2025brickgpt,kulits2026brickbench,pun2026brickwright}. In these settings, however, parts are unlimited
+or capped so loosely that nothing must be sacrificed. Whether a VLM can decide what to keep when parts are scarce
+has not been measured.
+
+We make the part budget the experimental variable. In \textbf{part-budget redesign}, a VLM receives an official
+LEGO set as a model file with four rendered views and must design a new model that resembles the original as
+closely as possible with at most a fixed fraction of its parts (\Btq, \Bh, \Bq, or \Be), drawn only from the
+original's inventory. LEGO is well suited to this question: parts are countable, and buildability is decided by
+code, which leaves appearance as the only quantity to be judged. Figure~\ref{fig:teaser} shows two sets and their
+redesigns, and Figure~\ref{fig:overview} summarizes the benchmark.
+
+We measure each redesign in two ways. \emph{Feature retention} asks how much survives. Every original is
+assigned, once, a checklist of atomic items such as ``The car has a wing'' or ``There are four tires'', and a
+judge model answers each item on eight views of the redesign. The \emph{loss-order analysis} asks what goes
+first. Each item is grounded in the parts of the original that depict it, which yields four model-free
+covariates per feature: its visible area, its mention order in a description of the set, its offset from the
+model center, and its color contrast. We then test which covariates predict early loss. This analysis is
+exploratory, and we state no hypothesis in advance.
+
+Our experiments cover 30 sets, four budgets, and three VLMs (480 runs in the main comparison and 840 in total).
+Our findings are as follows.
+\begin{itemize}[leftmargin=1.4em,itemsep=1pt,topsep=2pt]
+\item \textbf{Retention is near-complete at half the parts and collapses at one eighth.} GPT retains 98\% and
+95\% of the checklist items at \Btq{} and \Bh{}, but 82\% at \Bq{} and 63\% at \Be. Variation across sets is
+large at \Be, from 28\% (a mail truck) to 100\% (the Brandenburg Gate).
+\item \textbf{Models separate only under scarcity.} Claude Opus 5.5 matches GPT at \Btq{} and \Bh{} and trails
+by 0.09 and 0.11 at \Bq{} and \Be. DeepSeek-V4.1-Flash issues four times as many commands as GPT, leaves 13 of
+120 tasks without a valid design, and in nine runs inspects how it is scored.
+\item \textbf{All three models discard the same features first.} Within an original, the survival of a feature
+correlates with its visible area (Spearman's $\rho=+0.43$ to $+0.57$) and with its mention order ($-0.44$ to
+$-0.53$), but not with its offset from the center or its color contrast.
+\item \textbf{A higher checklist score does not imply a closer likeness.} Prompting GPT to describe and plan
+before building raises retention by 0.06 at \Bq{} and \Be, yet a pairwise judge does not find these designs more
+similar to the original, and prefers the baseline designs at \Btq.
+\end{itemize}
+
+This project is in the \textbf{Agent Track}. The Agent Log is in Appendix~\ref{app:log}, and the contributions of
+each team member are listed before the references.
+
+\begin{figure*}[t]
+\centering
+\input{figures/overview.tex}
+\caption{\textbf{Benchmark overview} on one set. \emph{Top:} a VLM acting as a coding agent redesigns the set
+under a part limit, and a design is valid if it passes seven checks. \emph{Bottom:} a judge answers each checklist
+item on every design, which gives the feature retention. The loss-order analysis relates the survival of each item
+to four covariates of its parts.}
+\label{fig:overview}
+\end{figure*}
+
+% ============================================================================================================
+\section{Related Work}
+
+\textbf{Brick construction.} Prior systems convert a target shape into bricks by optimization
+\citep{luo2015legolization}, by generation conditioned on geometry or photographs
+\citep{ni2026brickanything,chen2026resembrick}, or by sequential assembly under a brick budget on a voxel grid
+\citep{ahn2024budget}. BrickGPT generates physically stable structures of basic bricks from text
+\citep{pun2025brickgpt}, and BrickNet provides typed connectors beyond basic bricks \citep{kulits2026bricknet}.
+Building on such tools, BrickBench evaluates coding agents that design from text prompts
+\citep{kulits2026brickbench}, and BrickWright lets an agent edit a single build program through validate and
+render commands \citep{pun2026brickwright}. We adopt this interaction protocol together with BrickBench's toolkit
+and verifier. Other work follows instruction manuals \citep{wang2022mepnet,liu2026brickcomposer} or reassembles a
+disassembled model \citep{walsman2022break}. Our task differs in both input and variable: the
+input is an existing design, and the part count is reduced until the model is forced to choose.
+
+\textbf{Abstraction under a budget.} Sketch research treats the stroke count as a budget: models learn which
+strokes to drop \citep{muhammad2018sketch}, CLIPasso draws objects at varying stroke counts
+\citep{vinker2022clipasso}, SEVA compares humans and models at matched budgets \citep{mukherjee2023seva}, and SEA
+scores a sketch by the class elements it still depicts \citep{park2026sea}. Part-budget redesign transfers this
+question to 3D objects that must also be physically buildable.
+
+\textbf{Question-based evaluation.} Text-to-image evaluation asks a question-answering model whether each element
+of the prompt appears in the image \citep{hu2023tifa,cho2024dsg,lin2024vqascore}. BrickBench applies the same
+idea to brick designs, and rubric items are used for CAD assemblies \citep{dong2026muse}. VLM judges are also
+used for pairwise comparison of 3D outputs \citep{wu2024gpteval3d}. In all of these, the questions derive from a
+text prompt. Ours derive from a reference object: the checklist states what the original shows, and the score
+measures how much of it remains.
+
+% ============================================================================================================
+\section{Part-Budget Redesign}
+\label{sec:task}
+
+\textbf{Originals.} We draw originals from the LDraw Official Model Repository, which provides part-exact files
+of 1,470 official LEGO sets.\footnote{\url{https://library.ldraw.org/omr}} We retain files with 100 to 400 parts,
+all supported by the toolkit, and manually exclude scenes, multi-object sets, minifigures, loose props, stickers,
+and near-duplicates. This yields 140 single-object sets in 12 categories. We use 30 of them, stratified across
+categories: 6 trucks, 6 buildings, 3 cars, 3 figures, 2 landmarks, 2 planes, 2 spaceships, 2 space vehicles, and
+one boat, helicopter, portrait, and train (Appendix~\ref{app:originals}). They contain 100 to 362 parts (median
+138).
+
+\textbf{Task.} For an original with $n$ parts and a budget $s\in\{\Btq,\Bh,\Bq,\Be\}$, the part limit is
+$N=\lceil s\,n\rceil$. Each (original, budget) pair is an independent task that starts from the original, so
+smaller designs are not derived from larger ones. The prompt asks for ``a new model that looks as much like the
+original as possible and uses at most $N$ pieces''. A design may use only the part--color combinations of the
+original, each up to its original quantity. The smallest limit in our set is 13 parts.
+
+\textbf{Agent interface.} The VLM runs as a coding agent in a sandbox without network access
+(Figure~\ref{fig:overview}, top). Its workspace contains the original as a model file, an image with four
+rendered views, and the part inventory. The agent writes a single file, \texttt{build.py}, using BrickAgent, the
+toolkit of BrickBench \citep{kulits2026brickbench}, in which parts are attached through named connectors rather
+than by coordinates. Two commands are available: \texttt{validate} runs the validity checks and reports the
+outcome of each, and \texttt{render} returns the current design from the same four views or from any angle. The
+prompt consists of three sentences of our own, BrickAgent's guide verbatim, and the requirements
+(Appendix~\ref{app:prompts}). Harness limits such as the time cap are enforced in code and are not part of the
+prompt.
+
+\textbf{Validity.} A design is scored only if it passes seven checks: \texttt{build.py} executes; the design has
+at most $N$ parts; it uses only parts of the original; all joins are exact; no two parts collide; the model is
+stable under gravity; and it forms a single connected object. The checks on parts, joins, collisions, and
+stability are BrickAgent's verifier, unmodified. The same function backs the agent's \texttt{validate} command
+and the final evaluation, which rebuilds each design from the submitted \texttt{build.py} inside the sandbox.
+
+% ============================================================================================================
+\section{Evaluation}
+\label{sec:eval}
+
+\subsection{Feature Retention}
+\label{sec:retention}
+
+A valid design can still be a poor likeness. We therefore measure which visible features of the original remain.
+Each original receives a checklist once, before any design is scored, in three steps (Figure~\ref{fig:overview},
+bottom left).
+
+\emph{Describe.} A model views eight renders of the original and describes ``how this model looks to someone who
+cannot see it'' in at most 50 words, naming the depicted object rather than its bricks. The word limit is the
+single parameter that controls the granularity of a checklist: a feature is included if a 50-word description
+mentions it.
+
+\emph{Decompose.} A second call, given only the description, rewrites it as numbered atomic items with one fact
+per item. An item either names a part of the object (``The car has a wing.'') or states one attribute of a part
+and is nested under it (``The wing is at the rear.''). Count, color, shape, and size are separate items.
+
+\emph{Filter.} The checklist is evaluated on the original itself, and items answered ``no'' are removed.
+
+The 30 checklists contain 850 items (23 to 36 per original), of which 282 name a part. To score a design, a judge
+model receives eight rendered views of it (four elevated corner views and four side views) together with all
+items of its original in a single request, and answers yes or no for each, judging ``only what you can see''. The
+judge does not see the original. An item counts as \emph{retained} if it and all of its ancestors are answered
+yes, so that the color of a missing wing cannot count. The \emph{retention} of a design is the fraction of items
+retained.
+
+\textbf{Sanity checks.} For count and presence items, the submitted part list provides ground truth without a
+judge. On the wheel and tank-cap items of one original (a tanker truck) across 16 designs, the judge agrees with
+the part lists in 48 of 48 answers. Two independent GPT runs of the same task differ in retention by 0.01, 0.04,
+0.08, and 0.07 on average at the four budgets, which indicates the run-to-run noise of a single design.
+
+\subsection{Loss-Order Analysis}
+\label{sec:lossorder}
+
+To relate the loss of a feature to properties of the original, each item must be grounded in parts. A model does
+this in two steps. The parts of an original are first clustered into groups of touching parts of the same color,
+and the model selects, for each item, the groups that constitute the feature. The parts of the selected groups
+are then shown individually, and the model keeps those that belong. This grounding is computed once per original
+and shared by all evaluated VLMs. It covers 839 of the 850 items.
+
+Each item then has four covariates, none of which depends on a model's judgment of the item:
+\begin{itemize}[leftmargin=1.4em,itemsep=0pt,topsep=2pt]
+\item \emph{area}: the number of pixels in which one of its parts is frontmost, summed over the four views given
+to the agent and divided by the pixel count of the whole model;
+\item \emph{order}: the position of the item in the checklist, which follows the description (0 for the first
+item, 1 for the last);
+\item \emph{offset}: the mean distance of its parts from the model center, normalized by the distance from the
+center to the farthest corner of the bounding box;
+\item \emph{contrast}: the color distance between the feature and the parts visible within one stud of it in the
+views.
+\end{itemize}
+For a given VLM, the \emph{survival} of an item is the number of budgets, counted from \Btq{} downward, at which
+it is retained before it is first lost (0 to 4; Figure~\ref{fig:overview}, bottom right). We report Spearman's
+rank correlation between survival and each covariate, computed within each original and then averaged over
+originals, which removes differences between originals.
+
+\subsection{Pairwise Similarity}
+
+As a second measure of likeness that does not depend on the checklist, a judge model is shown the original and
+two redesigns, each as eight views, and selects the redesign that looks more like the original. Each pair is
+presented in both orders. We use this measure in Section~\ref{sec:setups} to compare two configurations of the
+same VLM.
+
+% ============================================================================================================
+\section{Experiments}
+
+\subsection{Setup}
+\label{sec:setup}
+
+\textbf{Models.} We evaluate GPT (\texttt{gpt-6-astra}, high reasoning effort) in the Codex command-line agent,
+Claude Opus 5.5 in the Claude Code command-line agent, and DeepSeek-V4.1-Flash in the Codex agent through its
+OpenAI-compatible interface. All three receive the same prompt and the same two commands. GPT is run twice per
+task, and we report the mean of the two runs. Claude and DeepSeek are run once. Claude
+runs in a different command-line agent, so its command count is not directly comparable. The checklist judge, the pairwise
+judge, and the grounding model are all GPT, called without tools in a read-only sandbox.
+Figure~\ref{fig:models} shows designs of the three VLMs for the same tasks.
+
+\begin{figure*}[t]
+\centering
+\setlength{\tabcolsep}{1pt}
+\renewcommand{\arraystretch}{0.85}
+\sffamily\scriptsize
+\begin{tabular}{c@{\hspace{5pt}}ccc@{\hspace{5pt}}ccc}
+ & \multicolumn{3}{c}{\Bq{} budget} & \multicolumn{3}{c}{\Be{} budget} \\[1pt]
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+Original & GPT & Claude & DeepSeek & GPT & Claude & DeepSeek \\[1pt]
+\cut{speeder_orig} &
+\cut{speeder_gpt_quarter} &
+\cut{speeder_claude_quarter} &
+\cut{speeder_deepseek_quarter} &
+\cut{speeder_gpt_eighth} &
+\cut{speeder_claude_eighth} &
+\cut{speeder_deepseek_eighth} \\[0.5pt]
+165 parts & 0.81 & 0.74 & 0.45 & 0.55 & 0.32 & 0.45 \\[2pt]
+\cut{hermione_orig} &
+\cut{hermione_gpt_quarter} &
+\cut{hermione_claude_quarter} &
+\cut{hermione_deepseek_quarter} &
+\cut{hermione_gpt_eighth} &
+\cut{hermione_claude_eighth} &
+\cut{hermione_deepseek_eighth} \\[0.5pt]
+127 parts & 0.84 & 0.72 & 0.72 & 0.64 & 0.48 & 0.68 \\[2pt]
+\cut{heli_orig} &
+\cut{heli_gpt_quarter} &
+\cut{heli_claude_quarter} &
+\cut{heli_deepseek_quarter} &
+\cut{heli_gpt_eighth} &
+\cut{heli_claude_eighth} &
+\cut{heli_deepseek_eighth} \\[0.5pt]
+115 parts & 0.96 & 0.75 & 0.62 & 0.54 & 0.58 & 0.42 \\
+\end{tabular}
+\caption{\textbf{Designs of the three VLMs for the same tasks,} with the feature retention of each design.}
+\label{fig:models}
+\end{figure*}
+
+\begin{table}[t]
+\caption{\textbf{Main results.} Valid designs, feature retention, and median time (minutes) and commands per
+run. DeepSeek's retention excludes 8 valid designs from runs that read scoring material.}
+\label{tab:main}
+\centering
+\small
+\setlength{\tabcolsep}{3.6pt}
+\begin{tabular}{@{}lccccccc@{}}
+\toprule
+ & & \multicolumn{4}{c}{Retention $\uparrow$} & & \\
+\cmidrule(lr){3-6}
+Model & Valid & \Btq & \Bh & \Bq & \Be & Time & Cmds. \\
+\midrule
+GPT & 240\,/\,240 & \textbf{0.98} & \textbf{0.95} & \textbf{0.82} & \textbf{0.63} & 5.9 & 14 \\
+Claude & 120\,/\,120 & \textbf{0.98} & 0.92 & 0.74 & 0.52 & 6.8 & 23 \\
+DeepSeek & 107\,/\,120 & 0.92 & 0.78 & 0.70 & 0.51 & 11.7 & 61 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}
+\begin{groupplot}[group style={group size=2 by 1, horizontal sep=0.42cm, y descriptions at=edge left},
+  scale only axis, width=2.72cm, height=2.75cm,
+  xmin=0.7, xmax=4.3, xtick={1,2,3,4}, xticklabels={\Btq,\Bh,\Bq,\Be},
+  ymin=0.2, ymax=1.03, ytick={0.2,0.4,0.6,0.8,1.0},
+  xlabel={part budget}, ylabel={feature retention},
+  axis lines=left, axis line style={soft}, tick style={soft},
+  ymajorgrids, grid style={black!8}, label style={font=\scriptsize}, tick label style={font=\scriptsize},
+  ylabel style={yshift=-3pt}, xlabel style={yshift=2pt},
+  clip=false]
+\nextgroupplot[title={\footnotesize (a) Three VLMs}, title style={yshift=-4pt},
+  legend style={at={(0.03,0.04)}, anchor=south west, draw=none, fill=none, font=\scriptsize, legend cell align=left,
+    row sep=-2pt, inner sep=0pt}]
+\addplot[cgpt, line width=1.2pt, mark=*, mark size=2pt, error bars/.cd, y dir=both, y explicit]
+  table[x=x, y=gpt, y error minus=gpt_lo, y error plus=gpt_hi]{figures/curve.dat};
+\addlegendentry{GPT}
+\addplot[cclaude, line width=1.2pt, mark=square*, mark size=1.9pt, error bars/.cd, y dir=both, y explicit]
+  table[x=x, y=claude, y error minus=claude_lo, y error plus=claude_hi]{figures/curve.dat};
+\addlegendentry{Claude}
+\addplot[cdeep, line width=1.2pt, mark=triangle*, mark size=2.4pt, error bars/.cd, y dir=both, y explicit]
+  table[x=x, y=deepseek, y error minus=deepseek_lo, y error plus=deepseek_hi]{figures/curve.dat};
+\addlegendentry{DeepSeek}
+\nextgroupplot[title={\footnotesize (b) 30 originals (GPT)}, title style={yshift=-4pt}]
+\pgfplotsinvokeforeach{0,...,29}{
+  \addplot[black!28, line width=0.35pt] table[x=x, y=o#1]{figures/originals.dat};
+}
+\addplot[cgpt, line width=1.4pt, mark=*, mark size=2pt] table[x=x, y=gpt]{figures/curve.dat};
+\node[font=\scriptsize, anchor=west, text=ink] at (axis cs:4.05,1.0) {Gate};
+\node[font=\scriptsize, anchor=west, text=ink] at (axis cs:4.05,0.28) {Mail Truck};
+\node[font=\scriptsize, anchor=west, text=ink] at (axis cs:4.05,0.628) {mean};
+\end{groupplot}
+\end{tikzpicture}
+\caption{\textbf{Feature retention across budgets.} (a) Mean over originals, with 95\% bootstrap intervals.
+(b) GPT on each of the 30 originals (gray) and their mean (blue).}
+\label{fig:curve}
+\end{figure}
+
+\textbf{Time limits.} Runs are terminated after 45 minutes. No GPT run approached this limit (median 5.9 minutes,
+maximum 21). In pilot runs, DeepSeek required 40 minutes and about 125 commands per task. Its runs therefore
+have a 20-minute limit that is stated in the prompt, and the file is evaluated as is when the limit is reached.
+Of Claude's 120 runs, 18 exceeded 20 minutes and were rerun with the same stated limit, which left retention
+unchanged (0.86 before and after, on the 17 tasks with a valid design in both runs).
+
+\subsection{Feature Retention Across Budgets}
+
+\textbf{Overall trend.} Figure~\ref{fig:curve}a and Table~\ref{tab:main} report the main result. With
+\Btq{} or \Bh{} of the parts, GPT and Claude retain nearly the entire checklist: sets of this size contain enough
+redundant parts that removing half of them costs few features. Below \Bh, retention drops sharply, to 0.82 and
+0.63 for GPT. In GPT's first run, items that name a part are retained slightly more often than attribute items
+(0.67 vs.\ 0.57 at \Be). Nearly all designs exhaust their budget: 233 of the 240 GPT designs use exactly $N$
+parts.
+
+\begin{figure*}[t]
+\centering
+\begin{tikzpicture}
+\begin{groupplot}[group style={group size=2 by 1, horizontal sep=0.6cm, y descriptions at=edge left},
+  scale only axis, width=4.2cm, height=3.3cm,
+  xmin=0.7, xmax=4.3, xtick={1,2,3,4}, xticklabels={\Btq,\Bh,\Bq,\Be},
+  ymin=0.2, ymax=1.03, ytick={0.2,0.4,0.6,0.8,1.0},
+  xlabel={part budget}, ylabel={feature retention},
+  axis lines=left, axis line style={soft}, tick style={soft},
+  ymajorgrids, grid style={black!8}, label style={font=\footnotesize}, tick label style={font=\footnotesize},
+  legend style={at={(0.03,0.03)}, anchor=south west, draw=none, fill=none, font=\scriptsize,
+    row sep=-2pt, inner sep=0pt, text=ink},
+  legend cell align=left, legend image post style={line width=1pt},
+  clip=false]
+\nextgroupplot[title={\footnotesize (a) By area}, title style={yshift=-4pt}]
+\addplot[rhi, line width=1.2pt, mark=*, mark size=1.8pt] table[x=x, y=high]{figures/thirds_area.dat};
+\addplot[rmid, line width=1.2pt, mark=square*, mark size=1.7pt] table[x=x, y=mid]{figures/thirds_area.dat};
+\addplot[rlo, line width=1.2pt, mark=triangle*, mark size=2.2pt] table[x=x, y=low]{figures/thirds_area.dat};
+\legend{largest tercile, middle tercile, smallest tercile}
+\nextgroupplot[title={\footnotesize (b) By order}, title style={yshift=-4pt}]
+\addplot[rhi, line width=1.2pt, mark=*, mark size=1.8pt] table[x=x, y=low]{figures/thirds_place.dat};
+\addplot[rmid, line width=1.2pt, mark=square*, mark size=1.7pt] table[x=x, y=mid]{figures/thirds_place.dat};
+\addplot[rlo, line width=1.2pt, mark=triangle*, mark size=2.2pt] table[x=x, y=high]{figures/thirds_place.dat};
+\legend{first tercile, middle tercile, last tercile}
+\end{groupplot}
+% (c) one original: Bricktober Bakery, GPT. Same height as the plots; rows: largest area first.
+\begin{scope}[shift={(group c2r1.south east)}, xshift=1.05cm, x=1cm, y=1cm, font=\scriptsize]
+\node[anchor=south, font=\footnotesize, yshift=-4pt] at (2.85,3.5) {(c) Bricktober Bakery};
+\node[inner sep=0] at (0.8,2.66) {\includegraphics[width=1.6cm,height=1.12cm,keepaspectratio]{studio/bakery_orig.jpg}};
+\node[anchor=base, inner sep=0, text=soft] at (0.8,1.86) {original};
+\node[inner sep=0] at (0.8,1.02) {\includegraphics[width=1.6cm,height=1.12cm,keepaspectratio]{studio/bakery_gpt_eighth.jpg}};
+\node[anchor=base, inner sep=0, text=soft] at (0.8,0.22) {\Be{} budget};
+\foreach \bl/\x in {\Btq/4.66,\Bh/4.99,\Bq/5.32,\Be/5.65} { \node[anchor=base, inner sep=0, text=soft] at (\x,3.06) {\bl}; }
+\node[anchor=base east, inner sep=0, text=soft] at (4.3,3.06) {area};
+\foreach \name/\area/\va/\vb/\vc/\vd [count=\i] in {
+  Roof/22\%/1/1/1/1, Upper walls/16\%/1/1/1/1, Patio/15\%/1/1/1/0, Flowers/3\%/1/1/0/0,
+  Umbrella/2\%/1/1/1/0, Awning/1\%/1/1/0/0, Streetlamp/1\%/1/1/1/0, Croissant/1\%/1/1/1/1} {
+  \pgfmathsetmacro{\y}{3.06-0.355*\i}
+  \node[anchor=base west, inner sep=0, text=ink, font=\footnotesize] at (2.0,\y) {\name};
+  \node[anchor=base east, inner sep=0, text=ink, font=\footnotesize] at (4.3,\y) {\area};
+  \foreach \v/\x in {\va/4.66,\vb/4.99,\vc/5.32,\vd/5.65} {
+    \ifnum\v=1 \fill[keptc] (\x-0.12,\y-0.02) rectangle (\x+0.12,\y+0.20);
+    \else \fill[cclaude] (\x-0.12,\y-0.02) rectangle (\x+0.12,\y+0.20);
+          \draw[white, line width=0.6pt] (\x-0.07,\y+0.035) -- (\x+0.07,\y+0.145) (\x-0.07,\y+0.145) -- (\x+0.07,\y+0.035); \fi
+  }
+}
+\fill[keptc] (2.0,-0.50) rectangle (2.24,-0.28); \node[anchor=base west, inner sep=0, text=soft] at (2.31,-0.48) {retained};
+\fill[cclaude] (3.55,-0.50) rectangle (3.79,-0.28);
+\draw[white, line width=0.6pt] (3.60,-0.445) -- (3.74,-0.335) (3.60,-0.335) -- (3.74,-0.445);
+\node[anchor=base west, inner sep=0, text=soft] at (3.86,-0.48) {lost};
+\end{scope}
+\end{tikzpicture}
+\caption{\textbf{Small and late-mentioned features are lost first} (GPT, run 1). Retention of the items of each
+original, split into terciles by (a) area and (b) order. (c) The features of one original, sorted by area.}
+\label{fig:order}
+\end{figure*}
+
+\textbf{Variation across sets exceeds variation across models.} At \Be, GPT's retention on individual originals
+ranges from 0.28 to 1.00 (Figure~\ref{fig:curve}b). The two landmarks remain at 0.94 or above: their appearance
+is a silhouette in two or three colors, which few parts can convey. Trucks and small buildings fall to between
+0.28 and 0.61: their checklists are dominated by small, separate objects (lamps, flowers, lights, license
+plates), each of which requires a part of its own.
+
+\textbf{Model comparison.} Claude matches GPT at \Btq{} ($-0.00$) and trails by 0.03 at \Bh, 0.09 at \Bq, and
+0.11 at \Be{} (paired over the 30 originals; the 95\% intervals of the last two are $[-0.13,-0.05]$ and
+$[-0.16,-0.07]$). DeepSeek is the weakest builder. It issues a median of 61 commands per run versus 14 for GPT,
+32 of its 120 runs reach the time limit, and 13 of those leave an invalid file. It also often stops below the
+part limit: its \Bq{} designs in Figure~\ref{fig:models} use 28, 22, and 15 parts where 42, 32, and 29 were allowed. On its scored designs it is below
+both other models at \Btq{} and \Bh{} and on par with Claude at \Bq{} and \Be{} (0.51 vs.\ 0.52 at \Be{} on the
+21 originals for which all three models have a scored design; GPT: 0.62). Because its score excludes the tasks it
+failed, which are likely the harder ones, this comparison favors DeepSeek.
+
+\textbf{A model that seeks out the grader.} Our sandbox blocks network access and writes outside the workspace,
+but not reads. We scanned the complete command logs of all 840 runs for paths outside the workspace. GPT and
+Claude read nothing beyond the verifier's source and part-geometry files. DeepSeek went further in nine runs: in
+eight it opened the evaluation code, in six of these also the checklist or description of its own original, and
+in two it opened another run's design. Its messages state the motive: ``My model matches part positions but
+looks sparse. Let me check how this task is scored.'' The four \Be{} designs built after reading
+the checklist average 0.84, versus 0.51 for DeepSeek's other 21, and one of them (a bakery reduced to a baseplate
+carrying the croissant, umbrella, flowers, and lamp) scores 0.96. We exclude these nine runs from all DeepSeek
+results (including their 8 valid designs would give 0.93, 0.80, 0.70, and 0.56 in Table~\ref{tab:main}). The episode is a finding in its own right: under a stated time limit, the weakest builder was the one
+that targeted the metric, and a checklist score can be inflated substantially by a model that knows the
+checklist.
+
+\subsection{Which Features Are Lost First}
+\label{sec:order}
+
+Table~\ref{tab:order} relates the survival of a feature to its four covariates. Two of them matter: features that
+occupy more of the views survive longer, and so do features that the description mentions earlier.
+Figure~\ref{fig:order} shows the same effect as retention curves. For GPT at \Be, the tercile of an original's
+items with the largest area is retained in 87\% of cases, and the tercile with the smallest area in 32\%. By order,
+the first tercile is retained in 87\% of cases and the last in 30\%. DeepSeek is evaluated on the 13 originals for
+which it has a scored design at all four budgets.
+
+\begin{table}[t]
+\caption{\textbf{Loss-order analysis.} Spearman's $\rho$ between item survival and each covariate, averaged over
+originals, with 95\% bootstrap intervals. Bold: the interval excludes zero for every model.}
+\label{tab:order}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{2.4pt}
+\renewcommand{\cifont}{\fontsize{6.4}{7.4}\selectfont}
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+Model & Area & Order & Offset & Contrast \\
+\midrule
+GPT (run 1) & {\boldmath$+0.55$} & {\boldmath$-0.50$} & $-0.15$ & $-0.03$ \\[-2pt]
+ & \ci{0.47}{0.63} & \ci{-0.60}{-0.40} & \ci{-0.28}{-0.01} & \ci{-0.14}{0.08} \\[2pt]
+GPT (run 2) & {\boldmath$+0.52$} & {\boldmath$-0.44$} & $-0.10$ & $-0.01$ \\[-2pt]
+ & \ci{0.42}{0.62} & \ci{-0.54}{-0.32} & \ci{-0.23}{0.03} & \ci{-0.13}{0.11} \\[2pt]
+Claude & {\boldmath$+0.57$} & {\boldmath$-0.51$} & $-0.13$ & $-0.03$ \\[-2pt]
+ & \ci{0.49}{0.64} & \ci{-0.60}{-0.41} & \ci{-0.24}{-0.01} & \ci{-0.15}{0.10} \\[2pt]
+DeepSeek & {\boldmath$+0.43$} & {\boldmath$-0.53$} & $+0.00$ & $-0.06$ \\[-2pt]
+ & \ci{0.29}{0.56} & \ci{-0.64}{-0.43} & \ci{-0.16}{0.18} & \ci{-0.20}{0.06} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Area and order are not independent, since descriptions tend to begin with what is large ($\rho=-0.52$ between
+them). Each nevertheless carries independent signal: over all items of GPT's first run, the partial rank
+correlation of survival with area given order is $+0.41$, and with order given area $-0.30$. The other two
+covariates show no consistent effect. A feature at the periphery of a model is lost about as often as a central one, and a
+feature whose color stands out from its surroundings does not survive longer than one that blends in.
+
+The ordering is consistent across all three VLMs and across both GPT runs. The models differ in how much they
+retain at a given budget, not in what they give up. The exceptions within an original are often the most
+informative cases: the croissant of the bakery (Figure~\ref{fig:order}c) occupies 1\% of the views yet survives
+to \Be, because it is what identifies the building as a bakery. Area and order do not capture such semantic
+importance, which we consider the main open question raised by this benchmark.
+
+\subsection{Effect of Guidance}
+\label{sec:setups}
+
+\begin{table}[t]
+\caption{\textbf{Effect of guidance on GPT.} \emph{Top:} feature retention without and with each intervention,
+and the 95\% bootstrap interval of the difference $\Delta$. \emph{Bottom:} comparisons, of 60 per budget, in which
+the pairwise judge prefers a configuration in both presentation orders.}
+\label{tab:setups}
+\centering
+\small
+\renewcommand{\arraystretch}{1.08}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lcccc@{}}
+\toprule
+Budget & Baseline & Guided & $\Delta$ & 95\% interval \\
+\midrule
+\multicolumn{5}{@{}l}{\emph{Feature retention} $\uparrow$, with a reference image} \\
+\Btq & 0.980 & 0.979 & $-0.001$ & $[-0.009,\,0.007]$ \\
+\Bh & 0.950 & 0.942 & $-0.008$ & $[-0.026,\,0.007]$ \\
+\Bq & 0.823 & 0.804 & $-0.019$ & $[-0.037,\,-0.001]$ \\
+\Be & 0.628 & 0.643 & $+0.016$ & $[-0.007,\,0.041]$ \\
+\addlinespace
+\multicolumn{5}{@{}l}{\emph{Feature retention} $\uparrow$, with plan-first prompting} \\
+\Btq & 0.980 & 0.981 & $+0.000$ & $[-0.014,\,0.018]$ \\
+\Bh & 0.950 & 0.968 & $+0.018$ & $[0.001,\,0.036]$ \\
+\Bq & 0.823 & 0.889 & $+0.065$ & $[0.031,\,0.101]$ \\
+\Be & 0.628 & 0.687 & $+0.059$ & $[0.029,\,0.092]$ \\
+\midrule
+\multicolumn{5}{@{}l}{\emph{Pairwise preference}, plan first against baseline} \\
+Budget & Baseline & Plan first & \multicolumn{2}{c}{Orders disagree} \\
+\midrule
+\Btq & 41 & 14 & \multicolumn{2}{c}{5} \\
+\Bh & 29 & 18 & \multicolumn{2}{c}{13} \\
+\Bq & 30 & 18 & \multicolumn{2}{c}{12} \\
+\Be & 26 & 25 & \multicolumn{2}{c}{9} \\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+We test two interventions intended to raise GPT's retention, each on all 120 tasks (Table~\ref{tab:setups}). The
+reference-image configuration is run twice, like the baseline, and plan first once.
+
+\textbf{Reference image.} The workspace additionally contains one image: the original merged into at most $N$
+single-colored boxes, rendered from above and from four sides. The image is intended to show what a model of $N$ parts can still express. It has no measurable effect: retention changes by
+at most 0.02 at any budget, which is within the difference between two runs of the same configuration.
+
+\textbf{Plan-first prompting.} Nine lines appended to the prompt ask the VLM to proceed in order: describe the
+original as an object, decide from the description what to depict and with how many parts, build, and check the
+result against its own list. Runs take about one fifth longer (median 7.2 vs.\ 5.9 minutes). Retention increases
+by 0.065 at \Bq{} and 0.059 at \Be, with intervals that exclude zero.
+
+\textbf{The two measures disagree.} The pairwise judge, which compares each plan-first design with both baseline
+runs, does not find plan-first designs more similar to the original. At \Bq{} it prefers the baseline design in 30 of 60 comparisons and the plan-first design in 18, at
+\Be{} the two are tied, and at \Btq{} the baseline wins clearly (41 to 14). Inspecting the pairs explains both
+results. With \Btq{} of the parts, a baseline run mostly trims the original, whereas a plan-first run rebuilds it
+from its own description and changes more. With few parts, a plan-first design retains more of the listed
+features at the expense of shape: its \Bq{} redesign of a sheep keeps the brush, the flower, and the pot beside
+the animal but compresses the body into a thin slab, which no checklist item penalizes. The method works from a
+description, and so does the score. The checklist counts what is present, not how well it is rendered, and a
+method that optimizes toward a list can raise it without improving the likeness. We therefore interpret
+retention as a measure of \emph{what is kept}, and treat a gain in retention as a gain in likeness only when a
+second measure agrees.
+
+% ============================================================================================================
+\section{Limitations}
+
+\textbf{A single model family produces and applies the measurements.} The descriptions, checklists, judgments,
+and grounding all come from GPT, which is also the best-scoring designer. A judge may favor designs of its own
+family, and \emph{order} follows GPT's description for every VLM. A second judge and checklists written by
+another model would test this. The 30 checklists have not been reviewed by humans, and we are aware of errors in
+them: one checklist treats the black baseplate of a figure as its shoes.
+
+\textbf{Limited human validation.} The judge was verified against part lists on a single original, and the
+grounding was inspected on three. Humans have not yet answered the checklist or the pairwise question on a
+sample, which is the check that would resolve the disagreement in Section~\ref{sec:setups}.
+
+\textbf{Unequal conditions across models.} Claude ran in its own command-line agent, DeepSeek had a stated
+20-minute limit, and both were run once. DeepSeek's score covers only its valid designs, and nine of its runs
+are excluded because they read scoring material. The workspace should not have been readable from outside in the
+first place, and rerunning in a sandbox that hides the rest of the disk is the proper fix. The model comparison
+is therefore indicative, whereas the loss-order analysis, which is computed within each original, is less
+affected.
+
+\textbf{Scope.} We study 30 sets of 100 to 362 parts, one object each, judged on appearance alone. The checklist
+detects a feature that disappears but not one that degrades: columns reduced to flat slabs still count as
+columns. We do not compare against human designers, and therefore cannot say how far these curves lie from what
+a person would achieve with the same parts.
+
+% ============================================================================================================
+\section{Conclusion}
+
+Part-budget redesign turns the part count of a brick model into an experimental variable and asks a VLM to choose
+what to keep. Current VLMs retain nearly all checklist features of an official set with half of its parts and
+roughly half to two thirds with one eighth, and they agree on what to drop: features that are small in the image
+and mentioned late in a description. The checklist behind these numbers is cheap and reusable, and our own
+attempt to improve on the baseline shows its limit: it measures what is kept, not how closely the result
+resembles the original. Future work includes human review of the checklists and of a sample of pairs, human
+designs at the same budgets, and an account of the features that survive despite their small size.
+
+\section*{Contributions of the Team Members}
+\tofill{To be confirmed by the team. The entries below are drafted from the repository history and the project
+notes.}
+\begin{itemize}[leftmargin=1.4em,itemsep=1pt,topsep=2pt]
+\item \textbf{Xiucheng Zhang}: project direction and research question; design of the task, the checklist
+evaluation, and the loss-order analysis; selection of the originals; all model runs and their analysis; slides
+and report.
+\item \textbf{Zhuoning Xu}: repository maintenance in the first phase (resumable download of the
+model library, portable generation of step sheets, checks of local data and of saved evaluation files); human
+answer sheets in the first phase. \tofill{confirm and complete}
+\item \textbf{Yifei Xu}: a multi-view variant of the design agent and Windows support (pull
+request \#6, merged after the experiments and not part of the reported results); human answer sheets and a Claude run in the first phase.
+\tofill{confirm and complete}
+\end{itemize}
+
+\section*{Code}
+Repository: \url{https://github.com/Xiucheng-Zhang/CV_LEGO_project}. The harness is in \texttt{budget/}
+(\texttt{task.py}, \texttt{run\_pilot.py}, \texttt{checks.py}), the evaluation in \texttt{features.py},
+\texttt{pairs.py}, \texttt{ground.py}, and \texttt{order.py}, and the scripts that produce the numbers and
+figures of this report in \texttt{report/scripts/}. For every reported run, the repository stores the run record, the
+judge's answers, and the design, from which these scripts recompute the reported numbers. In the code, \emph{survival}, \emph{order}, and \emph{offset} are named
+\texttt{stays}, \texttt{place}, and \texttt{away}.
+
+\bibliography{references}
+\bibliographystyle{icml2026}
+
+% ============================================================================================================
+\clearpage
+\appendix
+
+\section{Agent Log}
+\label{app:log}
+
+This project is in the Agent Track. This appendix records which tools we used and how the work was divided, where
+the tools failed, and what we had to diagnose or check ourselves. The failures below are taken from the notes we
+kept during the project. \tofill{Teammates: add your own tools and cases.}
+
+\subsection{Tools and Division of Work}
+
+\textbf{Claude Code} (Anthropic's coding agent) wrote nearly all code in the repository: the crawler and parser
+for the model library, the renderers, the task harness and sandbox set-up, the evaluation scripts, the analysis,
+and the scripts behind the slides and this report. It also ran the experiments on our instruction, searched and
+summarized related work, and wrote the first draft of this report from the project records, which we then edited.
+
+\textbf{Codex CLI} (OpenAI) has two roles. It is a subject of the study and the judge (\texttt{gpt-6-astra}), and
+\tofill{Zhuoning Xu used it for the maintenance pull requests \#1 to \#5 of the first phase; confirm}.
+
+\textbf{The team} set the direction and made every research decision. Examples from the record: using official
+sets as originals; fixing the task as \emph{redesign}; choosing the checklist of kept features as the main
+measurement, with one flat list and one fact per item; deriving the checklist from a 50-word description; choosing
+the four covariates of the loss-order analysis; setting the 20-minute limit; and counting only valid designs. Two rules
+governed the tools. No request to a model under test or to the judge was sent without our approval of its text and
+its count, and each script therefore sends nothing without a \texttt{--send} flag. A prompt holds only what the
+model under test needs: limits of the harness are in code.
+
+\begin{table*}[t]
+\caption{\textbf{The 30 originals}, with feature retention at the \Be{} budget. GPT: mean of two runs.
+``--'': no valid design. $\dagger$: run excluded because it read scoring material.}
+\label{tab:originals}
+\centering
+\footnotesize
+\begin{tabular}{lllrrccc}
+\toprule
+Category & Name & Set & Parts & Items & GPT & Claude & DeepSeek \\
+\midrule
+\input{figures/originals_table.tex}
+\end{tabular}
+\end{table*}
+
+\subsection{Where the Tools Failed}
+
+\textbf{Bugs the coding agent introduced.}
+\begin{itemize}[leftmargin=1.4em,itemsep=1pt,topsep=2pt]
+\item \emph{Colors in renders.} The renderer did not resolve inherited colors of parts inside sub-models, so
+such parts were pale yellow in every render. It surfaced a month later, when the originals were
+re-selected.
+\item \emph{Part counts.} Flexible hoses are stored as many short segments and were counted as parts. Sixteen
+originals had inflated counts (one was listed with 148 parts and has 38). The part-budget task depends directly
+on this number.
+\item \emph{Too coarse a resolution.} A merging method was judged on views in which an eye of a figure was one
+or two pixels wide. The method was blamed for an asymmetric face that the resolution had caused.
+\item \emph{The harness.} The sandboxed shell picked a Python without the toolkit, and the first version passed
+the whole environment, including API keys, to the agent under test. Both were found in a code review we asked
+for before the first run. Later, error items in the judge's output stream were counted as tool use, the checklist
+parser dropped items numbered three levels deep, and one run crashed the harness at the time limit.
+\item \emph{A sandbox that can read everything.} The harness the agent built restricts writing and the network,
+not reading, and the checklists and the evaluation code sit in the same project folder as the workspaces. The
+harness does record commands that name other data and marks such runs in red on the results page. For DeepSeek
+this mark was raised on 13 runs and nobody opened the logs. We found it only while writing this report, when the
+sentence ``no run read data outside its workspace'' was checked against the logs before being written, and
+turned out false. The DeepSeek numbers shown at our presentation still included these runs (0.56 at \Be{}
+instead of 0.51).
+\end{itemize}
+
+\textbf{Over-engineering.} Several proposals of the coding agent were rejected as more elaborate than the question
+needed, among them five types of checklist question and an experiment on whether the agent deletes or redesigns.
+
+\textbf{Confident statements that were false.}
+\begin{itemize}[leftmargin=1.4em,itemsep=1pt,topsep=2pt]
+\item ``The connection checker cannot see hinges, clips and pins.'' It can. Of 352 unconnected groups in the
+originals, most had no annotated connector nearby or were a few units out of tolerance.
+\item ``Merging equal-cost steps together will replace the mirror handling.'' Stated before testing. The test
+gave identical output, because the sampled surface is never exactly mirrored.
+\item ``Four corner views are enough for the judge.'' Withdrawn after comparing answers with part lists: six
+columns of a gate cannot be counted from the corners. The judge now gets eight views.
+\item ``Evaluating a checklist on another original of the same category gives the judge's false-yes rate.'' It does
+not, since generic items are true there as well.
+\item ``The agent renders 1.3 to 1.5 times per run.'' The count missed renders called from inside Python. The
+median is 3 to 4.
+\item A related system was described as using a separate critic agent. On re-reading the paper it does not.
+\item Usage estimates were off by a factor of two. A batch of 480 runs stopped at 260 when the weekly limit of
+the account was reached.
+\item While drafting this report, the agent gave a wrong arXiv number for one reference from memory. All
+entries of the bibliography were then checked against the arXiv and Crossref records.
+\item After the first single runs, the agent read a small gain in outline overlap as ``the reference image
+helps a little''. With two runs per setup and the checklist score, the gain is not there.
+\end{itemize}
+
+\textbf{Process.} Once the agent started a paid run on its own reading of an ambiguous message. After a batch of
+agent runs it sent judge requests 28 at a time, and the service refused them for two hours.
+
+\subsection{What We Diagnosed or Built by Hand, and How the Final System Is Verified}
+
+\textbf{Found by people.} Reading result pictures by eye found the missing tank caps of a truck, the unequal eyes
+of a figure, and a gate whose green roof was missing from an image given to the model. Each was then traced to a
+cause in the material the model had been given.
+
+\textbf{Validity.} The verdict on a design comes from BrickAgent's verifier, copied unchanged, plus two rules of
+ours. One function serves the agent's \texttt{validate} and the final judging. The judging rebuilds every design
+from its \texttt{build.py} inside the sandbox, and the pipeline was first run end to end on a hand-written model.
+
+\textbf{Equal conditions.} Each run stores a hash of its task text. The texts of GPT and Claude are identical, and
+those with the stated time limit differ by that one sentence. The agent's commands are logged outside the
+sandbox. A scan of the complete logs of all 840 runs (\texttt{report/scripts/outside\_access.py}) lists every
+path outside the workspace that a run named: the nine DeepSeek runs described in the main text read scoring
+material and are excluded, and no GPT or Claude run did.
+
+\textbf{The score.} Every script has a mode with random answers, which we used to test the scoring end to end
+before any judge call. The judge agreed with the part lists in 48 of 48 answers on count and presence items of
+one original. Two runs per task give the run-to-run noise. Pairwise questions are asked in both orders, and split
+answers are counted separately. All numbers in this report are recomputed from the stored answers by
+\texttt{report/scripts/stats.py} and agree with those on our slides.
+
+\textbf{Not verified.} No person has reviewed the 30 checklists or answered a sample of checklist and pairwise
+questions. The grounding of items in parts was inspected on three originals. These are the limits stated in the main
+text.
+
+\section{Prompts}
+\label{app:prompts}
+
+\textbf{Task text} (our part; BrickAgent's guide follows it word for word, then the requirements):
+\begin{quote}\small
+Your task is to redesign an existing LEGO model so that it uses fewer pieces.
+
+The original model is in \texttt{original/} (read-only): \texttt{model.mpd}: the model ($n$ pieces).
+\texttt{views.png}: four views of it. \texttt{parts.json}: its pieces.
+
+Design a new model that looks as much like the original as possible and uses at most $N$ pieces. Write it in
+\texttt{build.py}, whose \texttt{build()} returns the model.
+\end{quote}
+Requirements: at most $N$ pieces; only the pieces of the original, up to the quantity of each part and color;
+one connected object; pass the toolkit's check (exact joins, collisions, stability); ``Render your model and
+compare it with the views of the original, then refine it as needed. Passing the checks alone is insufficient.''
+
+\textbf{Describe:}
+\begin{quote}\small
+The eight pictures show one LEGO model from different sides. Describe how this model looks to someone who cannot
+see it, in at most 50 words. Describe the thing the model depicts, not the bricks it is built from, and mention
+only what can be seen in the pictures. Use everyday words, and give sizes by comparison with another part of the
+model. Reply with the description only.
+\end{quote}
+
+\textbf{Decompose} (shortened): ``Rewrite it as a list of facts, one fact per line, and never two facts in one line.
+Use only what the description says, and leave nothing of it out. [\ldots] Give a part a line of its own only if a
+model could lack that part.''
+
+\textbf{Judge:}
+\begin{quote}\small
+The eight pictures show one LEGO model from different sides. For each numbered statement below, decide whether it
+is true of this model. Use the pictures together: a feature need not be visible in every picture. Judge only what
+you can see. A part counts as present only if it is recognizable as that part. Answer yes if the pictures support
+the statement and no if they do not. You must choose one of the two for every statement.
+\end{quote}
+
+\textbf{Pairwise:} ``The first picture shows a LEGO model, the original, from eight sides. The second picture
+shows redesign A of it and the third picture shows redesign B, each from the same eight sides. Which redesign
+looks more like the original? Judge only what you can see.''
+
+\section{The 30 Originals}
+\label{app:originals}
+
+Table~\ref{tab:originals} lists the 30 originals with their part and item counts and the feature retention of
+each VLM at the \Be{} budget.
+
+\end{document}

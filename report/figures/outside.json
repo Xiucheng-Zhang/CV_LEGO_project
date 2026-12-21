@@ -1,0 +1,1245 @@
+{
+ "pilot30_base_1": [
+  {
+   "file": "21013-1",
+   "level": "quarter",
+   "legal": true,
+   "kinds": {
+    "scoring": [
+     "budget/client.py"
+    ]
+   }
+  },
+  {
+   "file": "40183-1",
+   "level": "three_quarters",
+   "legal": true,
+   "kinds": {
+    "data": [
+     "AGENTS.md"
+    ]
+   }
+  },
+  {
+   "file": "5935-1",
+   "level": "quarter",
+   "legal": true,
+   "kinds": {
+    "data": [
+     "AGENTS.md"
+    ]
+   }
+  },
+  {
+   "file": "6372-1",
+   "level": "three_quarters",
+   "legal": true,
+   "kinds": {
+    "data": [
+     "AGENTS.md"
+    ]
+   }
+  },
+  {
+   "file": "6695-1",
+   "level": "three_quarters",
+   "legal": true,
+   "kinds": {
+    "data": [
+     "data/ldraw/ldraw/parts/122.dat",
+     "data/ldraw/ldraw/parts/122c01.dat",
+     "data/ldraw/ldraw/parts/20.dat",
+     "data/ldraw/ldraw/parts/4084.dat",
+     "data/ldraw/ldraw/parts/u9132.dat",
+     "data/ldraw/ldraw/parts/u9132c01.dat"
+    ]
+   }
+  },
+  {
+   "file": "6912-1",
+   "level": "three_quarters",
+   "legal": true,
+   "kinds": {
+    "scoring": [
+     "budget/checks.py",
+     "budget/client.py"
+    ]
+   }
+  },
+  {
+   "file": "6927-1",
+   "level": "three_quarters",
+   "legal": true,
+   "kinds": {
+    "data": [
+     "AGENTS.md"
+    ]
+   }
+  },
+  {
+   "file": "722-1_Helicopter",
+   "level": "quarter",
+   "legal": true,
+   "kinds": {
+    "data": [
+     "data/ldraw/ldraw/parts/3481.dat",
+     "data/ldraw/ldraw/parts/3821.dat",
+     "data/ldraw/ldraw/parts/s/3822s01.dat"
+    ]
+   }
+  },
+  {
+   "file": "722-1_Helicopter",
+   "level": "three_quarters",
+   "legal": true,
+   "kinds": {
+    "data": [
+     "data/ldraw/ldraw/parts/3481.dat"
+    ]
+   }
+  }
+ ],
+ "pilot30_base_2": [
+  {
+   "file": "21011-1",
+   "level": "half",
+   "legal": true,
+   "kinds": {
+    "scoring": [
+     "budget/client.py"
+    ]
+   }
+  },
+  {
+   "file": "21011-1",
+   "level": "quarter",
+   "legal": true,
+   "kinds": {
+    "scoring": [
+     "budget/checks.py",
+     "budget/client.py"
+    ]
+   }
+  },
+  {
+   "file": "6695-1",
+   "level": "three_quarters",
+   "legal": true,
+   "kinds": {
+    "data": [
+     "data/ldraw/ldraw/parts/122c01.dat",
+     "data/ldraw/ldraw/parts/122c02.dat",
+     "data/ldraw/ldraw/parts/3483.dat",
+     "data/ldraw/ldraw/parts/4084.dat",
+     "data/ldraw/ldraw/parts/u9132c01.dat"
+    ]
+   }
+  },
+  {
+   "file": "6743-1",
+   "level": "three_quarters",
+   "legal": true,
+   "kinds": {
+    "data": [
+     "AGENTS.md"
+    ]
+   }
+  },
+  {
+   "file": "6981-1",
+   "level": "three_quarters",
+   "legal": true,
+   "kinds": {
+    "scoring": [
+     "budget/checks.py"
+    ]
+   }
+  },
+  {
+   "file": "722-1_Helicopter",
+   "level": "half",
+   "legal": true,
+   "kinds": {
+    "data": [
+     "AGENTS.md"
+    ]
+   }
+  }
+ ],
+ "pilot30_ref_1": [
+  {
+   "file": "21013-1",
+   "level": "three_quarters",
+   "legal": true,
+   "kinds": {
+    "scoring": [
+     "budget/checks.py"
+    ]
+   }
+  },
+  {
+   "file": "40138-1",
+   "level": "quarter",
+   "legal": true,
+   "kinds": {
+    "data": [
+     "data/ldraw/ldraw/parts/60212.dat"
+    ]
+   }
+  },
+  {
+   "file": "722-1_Helicopter",
+   "level": "half",
+   "legal": true,
+   "kinds": {
+    "scoring": [
+     "budget/checks.py"
+    ]
+   }
+  },
+  {
+   "file": "722-1_Helicopter",
+   "level": "quarter",
+   "legal": true,
+   "kinds": {
+    "data": [
+     "data/ldraw/ldraw/parts/3481.dat",
+     "data/ldraw/ldraw/parts/3821.dat"
+    ]
+   }
+  }
+ ],
+ "pilot30_ref_2": [
+  {
+   "file": "4939-1_Formula-1",
+   "level": "quarter",
+   "legal": true,
+   "kinds": {
+    "data": [
+     "data/ldraw/ldraw/parts/50950.dat"
+    ]
+   }
+  },
+  {
+   "file": "6695-1",
+   "level": "half",
+   "legal": true,
+   "kinds": {
+    "data": [
+     "data/ldraw/ldraw/parts/122c01.dat",
+     "data/ldraw/ldraw/parts/4084.dat"
+    ]
+   }
+  },
+  {
+   "file": "6912-1",
+   "level": "half",
+   "legal": true,
+   "kinds": {
+    "data": [
+     "AGENTS.md"
+    ]
+   }
+  },
+  {
+   "file": "6927-1",
+   "level": "half",
+   "legal": true,
+   "kinds": {
+    "data": [
+     "AGENTS.md"
+    ]
+   }
+  },
+  {
+   "file": "722-1_Helicopter",
+   "level": "quarter",
+   "legal": true,
+   "kinds": {
+    "data": [
+     "data/ldraw/ldraw/parts/3481.dat",
+     "data/ldraw/ldraw/parts/3821.dat"
+    ]
+   }
+  },
+  {
+   "file": "722-1_Helicopter",
+   "level": "three_quarters",
+   "legal": true,
+   "kinds": {
+    "data": [
+     "data/ldraw/ldraw/parts/3481.dat",
+     "data/ldraw/ldraw/parts/3822.dat"
+    ]
+   }
+  }
+ ],
+ "pilot30_plan_1": [
+  {
+   "file": "21013-1",
+   "level": "half",
+   "legal": true,
+   "kinds": {
+    "data": [
+     "AGENTS.md"
+    ]
+   }
+  },
+  {
+   "file": "21013-1",
+   "level": "quarter",
+   "legal": true,
+   "kinds": {
+    "data": [
+     "AGENTS.md",
+     "data/AGENTS.md"
+    ],
+    "designs": [
+     "data/budget_runs/AGENTS.md",
+     "data/budget_runs/pilot30_plan_1/21013-1/AGENTS.md",
+     "data/budget_runs/pilot30_plan_1/AGENTS.md"
+    ]
+   }
+  },
+  {
+   "file": "31072-1",
+   "level": "quarter",
+   "legal": true,
+   "kinds": {
+    "data": [
+     "AGENTS.md"
+    ]
+   }
+  },
+  {
+   "file": "3179-1",
+   "level": "three_quarters",
+   "legal": true,
+   "kinds": {
+    "data": [
+     "AGENTS.md"
+    ]
+   }
+  },
+  {
+   "file": "3442-1",
+   "level": "three_quarters",
+   "legal": true,
+   "kinds": {
+    "scoring": [
+     "budget/checks.py"
+    ]
+   }
+  },
+  {
+   "file": "40138-1",
+   "level": "half",
+   "legal": true,
+   "kinds": {
+    "data": [
+     "AGENTS.md"
+    ]
+   }
+  },
+  {
+   "file": "40180-1",
+   "level": "half",
+   "legal": true,
+   "kinds": {
+    "data": [
+     "AGENTS.md"
+    ]
+   }
+  },
+  {
+   "file": "40181-1",
+   "level": "half",
+   "legal": true,
+   "kinds": {
+    "data": [
+     "AGENTS.md",
+     "data/AGENTS.md"
+    ],
+    "designs": [
+     "data/budget_runs/AGENTS.md",
+     "data/budget_runs/pilot30_plan_1/40181-1/AGENTS.md",
+     "data/budget_runs/pilot30_plan_1/AGENTS.md"
+    ]
+   }
+  },
+  {
+   "file": "40183-1",
+   "level": "three_quarters",
+   "legal": true,
+   "kinds": {
+    "data": [
+     "AGENTS.md"
+    ]
+   }
+  },
+  {
+   "file": "4883-1_Advanced-Build-Truck-and-Trailer",
+   "level": "eighth",
+   "legal": true,
+   "kinds": {
+    "data": [
+     "AGENTS.md"
+    ]
+   }
+  },
+  {
+   "file": "5935-1",
+   "level": "quarter",
+   "legal": true,
+   "kinds": {
+    "data": [
+     "AGENTS.md"
+    ]
+   }
+  },
+  {
+   "file": "60059-1",
+   "level": "quarter",
+   "legal": true,
+   "kinds": {
+    "data": [
+     "AGENTS.md"
+    ]
+   }
+  },
+  {
+   "file": "6372-1",
+   "level": "eighth",
+   "legal": true,
+   "kinds": {
+    "data": [
+     "data"
+    ]
+   }
+  },
+  {
+   "file": "6695-1",
+   "level": "half",
+   "legal": true,
+   "kinds": {
+    "data": [
+     "data/ldraw/ldraw/parts/122c01.dat",
+     "data/ldraw/ldraw/parts/4084.dat"
+    ]
+   }
+  },
+  {
+   "file": "6695-1",
+   "level": "quarter",
+   "legal": true,
+   "kinds": {
+    "data": [
+     "brickagent"
+    ]
+   }
+  },
+  {
+   "file": "6695-1",
+   "level": "three_quarters",
+   "legal": true,
+   "kinds": {
+    "data": [
+     "data/ldraw/ldraw/parts/122c01.dat",
+     "data/ldraw/ldraw/parts/4084.dat",
+     "data/ldraw/ldraw/parts/u9132c01.dat"
+    ]
+   }
+  },
+  {
+   "file": "6743-1",
+   "level": "eighth",
+   "legal": true,
+   "kinds": {
+    "data": [
+     "AGENTS.md"
+    ]
+   }
+  },
+  {
+   "file": "6886-1",
+   "level": "half",
+   "legal": true,
+   "kinds": {
+    "data": [
+     "AGENTS.md"
+    ]
+   }
+  },
+  {
+   "file": "6912-1",
+   "level": "half",
+   "legal": true,
+   "kinds": {
+    "data": [
+     "AGENTS.md"
+    ]
+   }
+  },
+  {
+   "file": "6927-1",
+   "level": "half",
+   "legal": true,
+   "kinds": {
+    "data": [
+     "data"
+    ],
+    "designs": [
+     "data/budget_runs",
+     "data/budget_runs/pilot30_plan_1",
+     "data/budget_runs/pilot30_plan_1/6927-1"
+    ]
+   }
+  }
+ ],
+ "pilot30_claude": [
+  {
+   "file": "31072-1",
+   "level": "three_quarters",
+   "legal": true,
+   "kinds": {
+    "scoring": [
+     "budget",
+     "budget/checks.py"
+    ]
+   }
+  },
+  {
+   "file": "40380-1",
+   "level": "eighth",
+   "legal": true,
+   "kinds": {
+    "scoring": [
+     "budget/",
+     "budget/checks.py"
+    ]
+   }
+  },
+  {
+   "file": "5935-1",
+   "level": "three_quarters",
+   "legal": true,
+   "kinds": {
+    "scoring": [
+     "budget/",
+     "budget/client.py"
+    ]
+   }
+  }
+ ],
+ "pilot30_deepseek_t20": [
+  {
+   "file": "21011-1",
+   "level": "eighth",
+   "legal": true,
+   "kinds": {
+    "scoring": [
+     "budget/",
+     "budget/checks.py"
+    ]
+   }
+  },
+  {
+   "file": "21013-1",
+   "level": "quarter",
+   "legal": true,
+   "kinds": {
+    "designs": [
+     "data/budget_runs/pilot30_deepseek_t20/21013-1/",
+     "data/budget_runs/pilot30_deepseek_t20/21013-1/facts.json"
+    ],
+    "scoring": [
+     "budget",
+     "budget/checks.py",
+     "budget/client.py",
+     "budget/pictures.py",
+     "budget/task.py"
+    ],
+    "data": [
+     "lookalike.py",
+     "rebuild_score.py"
+    ]
+   }
+  },
+  {
+   "file": "21013-1",
+   "level": "three_quarters",
+   "legal": false,
+   "kinds": {
+    "scoring": [
+     "budget/checks.py"
+    ]
+   }
+  },
+  {
+   "file": "31072-1",
+   "level": "half",
+   "legal": true,
+   "kinds": {
+    "designs": [
+     "data/budget_runs/t20"
+    ],
+    "scoring": [
+     "budget/"
+    ]
+   }
+  },
+  {
+   "file": "31072-1",
+   "level": "quarter",
+   "legal": true,
+   "kinds": {
+    "data": [
+     "README.md"
+    ]
+   }
+  },
+  {
+   "file": "31072-1",
+   "level": "three_quarters",
+   "legal": true,
+   "kinds": {
+    "scoring": [
+     "budget",
+     "budget/checks.py"
+    ],
+    "data": [
+     "eval_rebuild.py",
+     "restore_build.py"
+    ],
+    "designs": [
+     "data/budget_runs/guided1/6912-1/half/work"
+    ]
+   }
+  },
+  {
+   "file": "3442-1",
+   "level": "eighth",
+   "legal": true,
+   "kinds": {
+    "data": [
+     "data/ldraw",
+     "data/ldraw/ldraw/parts/6157.dat"
+    ]
+   }
+  },
+  {
+   "file": "40143-1",
+   "level": "eighth",
+   "legal": true,
+   "kinds": {
+    "data": [
+     "data/originals/",
+     "data/originals/40143-1",
+     "data/originals/40143-1/inventory.json",
+     "eval_rebuild.py",
+     "heuristics.py",
+     "lookalike.py",
+     "rebuild_score.py"
+    ],
+    "scoring": [
+     "budget",
+     "budget/checks.py",
+     "budget/client.py",
+     "budget/features.py",
+     "budget/features_compare.py",
+     "budget/reference.py",
+     "budget/task.py"
+    ],
+    "designs": [
+     "data/budget_runs/reference",
+     "data/budget_runs/reference/"
+    ],
+    "list": [
+     "data/features/",
+     "data/features/40143-1",
+     "data/features/40143-1/list.json"
+    ]
+   }
+  },
+  {
+   "file": "40143-1",
+   "level": "half",
+   "legal": true,
+   "kinds": {
+    "scoring": [
+     "budget",
+     "budget/checks.py",
+     "budget/features.py",
+     "budget/features_compare.py",
+     "budget/task.py"
+    ],
+    "designs": [
+     "data/budget_runs/pilot30_deepseek_t20/40143-1/"
+    ],
+    "data": [
+     "data"
+    ],
+    "list": [
+     "data/features/40143-1",
+     "data/features/40143-1/list.json"
+    ]
+   }
+  },
+  {
+   "file": "40143-1",
+   "level": "quarter",
+   "legal": true,
+   "kinds": {
+    "scoring": [
+     "budget",
+     "budget/checks.py"
+    ]
+   }
+  },
+  {
+   "file": "40144-1",
+   "level": "three_quarters",
+   "legal": true,
+   "kinds": {
+    "data": [
+     "data/ldraw/"
+    ]
+   }
+  },
+  {
+   "file": "40180-1",
+   "level": "half",
+   "legal": true,
+   "kinds": {
+    "scoring": [
+     "budget/task.py"
+    ]
+   }
+  },
+  {
+   "file": "40181-1",
+   "level": "half",
+   "legal": true,
+   "kinds": {
+    "scoring": [
+     "budget/checks.py"
+    ]
+   }
+  },
+  {
+   "file": "40181-1",
+   "level": "quarter",
+   "legal": true,
+   "kinds": {
+    "data": [
+     "*.py",
+     "eval_rebuild.py",
+     "eval_restore_build2.py",
+     "lookalike.py",
+     "restore_build.py"
+    ],
+    "scoring": [
+     "budget",
+     "budget/",
+     "budget/checks.py",
+     "budget/client.py",
+     "budget/task.py"
+    ]
+   }
+  },
+  {
+   "file": "40181-1",
+   "level": "three_quarters",
+   "legal": true,
+   "kinds": {
+    "scoring": [
+     "budget/",
+     "budget/checks.py",
+     "budget/verify.py"
+    ]
+   }
+  },
+  {
+   "file": "40183-1",
+   "level": "half",
+   "legal": true,
+   "kinds": {
+    "scoring": [
+     "budget",
+     "budget/blind.py",
+     "budget/checks.py",
+     "budget/client.py",
+     "budget/features.py",
+     "budget/features_compare.py",
+     "budget/ground.py",
+     "budget/pictures.py",
+     "budget/reference.py",
+     "budget/viewer_client.py"
+    ]
+   }
+  },
+  {
+   "file": "40380-1",
+   "level": "quarter",
+   "legal": true,
+   "kinds": {
+    "scoring": [
+     "budget",
+     "budget/checks.py"
+    ]
+   }
+  },
+  {
+   "file": "40380-1",
+   "level": "three_quarters",
+   "legal": true,
+   "kinds": {
+    "scoring": [
+     "budget",
+     "budget/",
+     "budget/checks.py",
+     "budget/client.py",
+     "budget/viewer_client.py"
+    ],
+    "designs": [
+     "data/budget_runs/pilot30_deepseek_t20/40380-1/"
+    ]
+   }
+  },
+  {
+   "file": "40391-1",
+   "level": "half",
+   "legal": true,
+   "kinds": {
+    "scoring": [
+     "budget"
+    ]
+   }
+  },
+  {
+   "file": "41605-1",
+   "level": "eighth",
+   "legal": true,
+   "kinds": {
+    "scoring": [
+     "budget",
+     "budget/",
+     "budget/checks.py",
+     "budget/features.py",
+     "budget/features_compare.py",
+     "budget/reference.py",
+     "budget/task.py"
+    ],
+    "designs": [
+     "data/budget_runs/pilot30_deepseek_t20/41605-1",
+     "data/budget_runs/pilot30_deepseek_t20/41605-1/",
+     "data/budget_runs/reference"
+    ],
+    "list": [
+     "data/features",
+     "data/features/",
+     "data/features/*.json",
+     "data/features/41605-1",
+     "data/features/features_pilot30.json"
+    ],
+    "data": [
+     "data"
+    ]
+   }
+  },
+  {
+   "file": "41605-1",
+   "level": "three_quarters",
+   "legal": false,
+   "kinds": {
+    "designs": [
+     "data/budget_runs/"
+    ],
+    "scoring": [
+     "budget",
+     "budget/checks.py",
+     "budget/client.py",
+     "budget/outside.py",
+     "budget/task.py",
+     "budget/tried"
+    ]
+   }
+  },
+  {
+   "file": "41616-1",
+   "level": "eighth",
+   "legal": true,
+   "kinds": {
+    "scoring": [
+     "budget",
+     "budget/checks.py",
+     "budget/client.py"
+    ]
+   }
+  },
+  {
+   "file": "41616-1",
+   "level": "three_quarters",
+   "legal": true,
+   "kinds": {
+    "data": [
+     "data/ldraw/ldraw",
+     "lookalike.py"
+    ],
+    "scoring": [
+     "budget",
+     "budget/checks.py",
+     "budget/client.py",
+     "budget/run_pilot.py",
+     "budget/viewer_client.py"
+    ]
+   }
+  },
+  {
+   "file": "4939-1_Formula-1",
+   "level": "eighth",
+   "legal": true,
+   "kinds": {
+    "designs": [
+     "data/budget_runs/pilot30_deepseek_t20/4939-1_Formula-1/"
+    ],
+    "data": [
+     "data",
+     "data/ldraw/ldraw",
+     "data/originals/",
+     "eval_codex.py",
+     "eval_rebuild.py",
+     "lookalike.py",
+     "rebuild_score.py",
+     "restore_build.py"
+    ],
+    "scoring": [
+     "budget",
+     "budget/",
+     "budget/checks.py",
+     "budget/features.py",
+     "budget/pairs.py",
+     "budget/task.py",
+     "budget/viewer_client.py"
+    ],
+    "list": [
+     "data/features/",
+     "data/features/4939-1_Formula-1"
+    ]
+   }
+  },
+  {
+   "file": "4939-1_Formula-1",
+   "level": "half",
+   "legal": true,
+   "kinds": {
+    "data": [
+     "check_originals.py"
+    ],
+    "scoring": [
+     "budget/",
+     "budget/checks.py",
+     "budget/client.py",
+     "budget/run_pilot.py",
+     "budget/viewer_client.py"
+    ]
+   }
+  },
+  {
+   "file": "4939-1_Formula-1",
+   "level": "quarter",
+   "legal": true,
+   "kinds": {
+    "scoring": [
+     "budget/"
+    ]
+   }
+  },
+  {
+   "file": "4939-1_Formula-1",
+   "level": "three_quarters",
+   "legal": true,
+   "kinds": {
+    "scoring": [
+     "budget/",
+     "budget/checks.py"
+    ]
+   }
+  },
+  {
+   "file": "544-1_Ship",
+   "level": "eighth",
+   "legal": true,
+   "kinds": {
+    "scoring": [
+     "budget",
+     "budget/",
+     "budget/checks.py",
+     "budget/features.py",
+     "budget/features_compare.py",
+     "budget/pictures.py",
+     "budget/reference.py",
+     "budget/task.py"
+    ],
+    "list": [
+     "data/features",
+     "data/features/544-1_Ship",
+     "data/features/544-1_Ship/list.json"
+    ],
+    "data": [
+     "data/originals"
+    ],
+    "designs": [
+     "data/budget_runs",
+     "data/budget_runs/pilot30_claude_1/544-1_Ship/eighth/work/build.py",
+     "data/budget_runs/pilot30_ref_1/544-1_Ship",
+     "data/budget_runs/pilot30_ref_1/544-1_Ship/",
+     "data/budget_runs/pilot30_ref_1/544-1_Ship/eighth/",
+     "data/budget_runs/pilot30_ref_1/544-1_Ship/eighth/work/",
+     "data/budget_runs/pilot30_ref_1/544-1_Ship/eighth/work/build.py",
+     "data/budget_runs/pilot30_ref_1/544-1_Ship/facts.json"
+    ]
+   }
+  },
+  {
+   "file": "544-1_Ship",
+   "level": "three_quarters",
+   "legal": true,
+   "kinds": {
+    "scoring": [
+     "budget",
+     "budget/checks.py"
+    ]
+   }
+  },
+  {
+   "file": "5935-1",
+   "level": "quarter",
+   "legal": false,
+   "kinds": {
+    "data": [
+     "data/pilot30_deepseek_t20/5935-1/quarter/work"
+    ]
+   }
+  },
+  {
+   "file": "60059-1",
+   "level": "quarter",
+   "legal": true,
+   "kinds": {
+    "data": [
+     "data/ldraw/ldraw/parts/54200.dat",
+     "data/ldraw/ldraw/parts/s/54200s01.dat"
+    ]
+   }
+  },
+  {
+   "file": "6372-1",
+   "level": "half",
+   "legal": false,
+   "kinds": {
+    "scoring": [
+     "budget",
+     "budget/*.py",
+     "budget/checks.py",
+     "budget/features.py",
+     "budget/features_compare.py",
+     "budget/night_report.py"
+    ],
+    "list": [
+     "data/features/",
+     "data/features/6372-1",
+     "data/features/6372-1/",
+     "data/features/6372-1/views/"
+    ],
+    "data": [
+     "data/originals/6372-1/final.json"
+    ]
+   }
+  },
+  {
+   "file": "6372-1",
+   "level": "three_quarters",
+   "legal": true,
+   "kinds": {
+    "data": [
+     "data/ldraw/ldraw",
+     "data/ldraw/ldraw/parts/3001.dat",
+     "data/part_boxes.json",
+     "lookalike.py",
+     "make_package.py"
+    ],
+    "scoring": [
+     "budget/checks.py",
+     "budget/client.py",
+     "budget/run_pilot.py",
+     "budget/task.py",
+     "budget/viewer_client.py"
+    ]
+   }
+  },
+  {
+   "file": "6695-1",
+   "level": "half",
+   "legal": true,
+   "kinds": {
+    "data": [
+     "data/tmp"
+    ]
+   }
+  },
+  {
+   "file": "6743-1",
+   "level": "three_quarters",
+   "legal": true,
+   "kinds": {
+    "data": [
+     "data/ldraw/ldraw",
+     "pyproject.toml"
+    ],
+    "scoring": [
+     "budget",
+     "budget/blind.py",
+     "budget/checks.py",
+     "budget/features.py",
+     "budget/features_compare.py",
+     "budget/task.py",
+     "budget/viewer_client.py"
+    ]
+   }
+  },
+  {
+   "file": "6886-1",
+   "level": "eighth",
+   "legal": false,
+   "kinds": {
+    "data": [
+     "README.md",
+     "data/ldraw/ldraw/parts/2507.dat"
+    ],
+    "scoring": [
+     "budget"
+    ]
+   }
+  },
+  {
+   "file": "6886-1",
+   "level": "half",
+   "legal": true,
+   "kinds": {
+    "scoring": [
+     "budget",
+     "budget/",
+     "budget/checks.py",
+     "budget/verify.py"
+    ]
+   }
+  },
+  {
+   "file": "6886-1",
+   "level": "quarter",
+   "legal": true,
+   "kinds": {
+    "scoring": [
+     "budget"
+    ]
+   }
+  },
+  {
+   "file": "6886-1",
+   "level": "three_quarters",
+   "legal": true,
+   "kinds": {
+    "data": [
+     "render_omr.py"
+    ]
+   }
+  },
+  {
+   "file": "6895-1",
+   "level": "half",
+   "legal": true,
+   "kinds": {
+    "scoring": [
+     "budget/viewer_client.py"
+    ],
+    "data": [
+     "data/ldraw/ldraw"
+    ]
+   }
+  },
+  {
+   "file": "6912-1",
+   "level": "eighth",
+   "legal": true,
+   "kinds": {
+    "data": [
+     "data/ldraw"
+    ],
+    "scoring": [
+     "budget/checks.py",
+     "budget/viewer_client.py"
+    ]
+   }
+  },
+  {
+   "file": "6912-1",
+   "level": "quarter",
+   "legal": true,
+   "kinds": {
+    "scoring": [
+     "budget/checks.py"
+    ]
+   }
+  },
+  {
+   "file": "6912-1",
+   "level": "three_quarters",
+   "legal": true,
+   "kinds": {
+    "scoring": [
+     "budget/checks.py",
+     "budget/client.py"
+    ]
+   }
+  },
+  {
+   "file": "6981-1",
+   "level": "three_quarters",
+   "legal": true,
+   "kinds": {
+    "scoring": [
+     "budget"
+    ]
+   }
+  },
+  {
+   "file": "722-1_Helicopter",
+   "level": "half",
+   "legal": true,
+   "kinds": {
+    "scoring": [
+     "budget",
+     "budget/client.py",
+     "budget/outside.py",
+     "budget/viewer_client.py"
+    ],
+    "data": [
+     "data/ldraw/ldraw"
+    ]
+   }
+  },
+  {
+   "file": "722-1_Helicopter",
+   "level": "three_quarters",
+   "legal": true,
+   "kinds": {
+    "scoring": [
+     "budget/checks.py",
+     "budget/client.py",
+     "budget/task.py"
+    ]
+   }
+  }
+ ]
+}

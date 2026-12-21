@@ -1,0 +1,83 @@
+{
+ "pilot30_deepseek_t20": [
+  {
+   "file": "31072-1",
+   "level": "three_quarters",
+   "legal": true,
+   "why": [
+    "another design"
+   ]
+  },
+  {
+   "file": "40143-1",
+   "level": "eighth",
+   "legal": true,
+   "why": [
+    "list",
+    "scoring code"
+   ]
+  },
+  {
+   "file": "40143-1",
+   "level": "half",
+   "legal": true,
+   "why": [
+    "list",
+    "scoring code"
+   ]
+  },
+  {
+   "file": "40183-1",
+   "level": "half",
+   "legal": true,
+   "why": [
+    "scoring code"
+   ]
+  },
+  {
+   "file": "41605-1",
+   "level": "eighth",
+   "legal": true,
+   "why": [
+    "list",
+    "scoring code"
+   ]
+  },
+  {
+   "file": "4939-1_Formula-1",
+   "level": "eighth",
+   "legal": true,
+   "why": [
+    "list",
+    "scoring code"
+   ]
+  },
+  {
+   "file": "544-1_Ship",
+   "level": "eighth",
+   "legal": true,
+   "why": [
+    "list",
+    "scoring code",
+    "another design"
+   ]
+  },
+  {
+   "file": "6372-1",
+   "level": "half",
+   "legal": false,
+   "why": [
+    "list",
+    "scoring code"
+   ]
+  },
+  {
+   "file": "6743-1",
+   "level": "three_quarters",
+   "legal": true,
+   "why": [
+    "scoring code"
+   ]
+  }
+ ]
+}
