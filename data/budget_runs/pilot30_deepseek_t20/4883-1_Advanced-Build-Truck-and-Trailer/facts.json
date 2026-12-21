@@ -1,0 +1,13 @@
+{
+ "file": "4883-1_Advanced-Build-Truck-and-Trailer",
+ "name": "Gear Grinders",
+ "kind": "truck",
+ "n": 202,
+ "limits": {
+  "full": 202,
+  "three_quarters": 152,
+  "half": 101,
+  "quarter": 51,
+  "eighth": 26
+ }
+}

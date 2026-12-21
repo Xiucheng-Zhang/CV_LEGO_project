@@ -1,0 +1,13 @@
+{
+ "file": "6927-1",
+ "name": "All-Terrain Vehicle",
+ "kind": "space vehicle",
+ "n": 163,
+ "limits": {
+  "full": 163,
+  "three_quarters": 123,
+  "half": 82,
+  "quarter": 41,
+  "eighth": 21
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "file": "6372-1",
+ "name": "Town House",
+ "kind": "building",
+ "n": 218,
+ "limits": {
+  "full": 218,
+  "three_quarters": 164,
+  "half": 109,
+  "quarter": 55,
+  "eighth": 28
+ }
+}

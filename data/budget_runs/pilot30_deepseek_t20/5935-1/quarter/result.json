@@ -1,0 +1,75 @@
+{
+ "file": "5935-1",
+ "level": "quarter",
+ "limit": 48,
+ "earlier": [],
+ "reference": false,
+ "plan": false,
+ "told_limit": true,
+ "agent": {
+  "status": "timeout",
+  "seconds": 1200,
+  "usage": null,
+  "commands": 118,
+  "commands_naming_other_data": [],
+  "validates": 0,
+  "renders": 10,
+  "last_validate_ok": null,
+  "final_source_was_validated": false
+ },
+ "model": "deepseek-flash",
+ "effort": "high",
+ "timeout": 1200,
+ "codex": "codex-cli 0.163.0-alpha.11",
+ "provider": "deepseek",
+ "cli": "codex",
+ "cli_version": "codex-cli 0.163.0-alpha.11",
+ "started": "2026-12-08 16:53",
+ "prompt_sha256": "5955501331702333fdef706605b37105ebc7750cc5bcff7d7f46c4e172ca2b0e",
+ "judge": {
+  "ok": false,
+  "pieces": 19,
+  "limit": 48,
+  "build_sha256": "48424686c148fc0ce89b16a494db6980847c85afa5a9da35a1e41ba111af1c9d",
+  "distinct_parts": 14,
+  "checks": [
+   {
+    "name": "build",
+    "passed": true,
+    "detail": null
+   },
+   {
+    "name": "pieces",
+    "passed": true,
+    "detail": "19 pieces, limit 48"
+   },
+   {
+    "name": "inventory",
+    "passed": false,
+    "detail": "stock: 3039, color 4: used 1, available 0"
+   },
+   {
+    "name": "joins",
+    "passed": true,
+    "detail": null
+   },
+   {
+    "name": "collisions",
+    "passed": false,
+    "detail": "8 collision pairs\ncollision: #4 3037 in seaplane[4] at (-20.0, -32.0, 10.0) LDU; attached hole[5] to seaplane[2].stud[5] <> #7 2437 in seaplane[7] at (20.0, -40.0, -10.0) LDU; attached hole[0] to seaplane[3].stud[5]; bounds overlap 40 x 28 x 40 LDU\ncollision: #6 3004 in seaplane[6] at (-60.0, -80.0, 10.0) LDU; attached hole[1] to seaplane[5].stud[0] <> #8 30355 in seaplane[8] at (-120.0, -64.0, 0.0) LDU; attached hole[36] to seaplane[5].stud[0]; bounds overlap 40 x 12 x 20 LDU\ncollision: #8 30355 in seaplane[8] at (-120.0, -64.0, 0.0) LDU; attached hole[36] to seaplane[5].stud[0] <> #9 30356 in seaplane[9] at (80.0, -64.0, 0.0) LDU; attached hole[32] to seaplane[5].stud[1]; bounds overlap 40 x 12 x 120 LDU\ncollision: #8 30355 in seaplane[8] at (-120.0, -64.0, 0.0) LDU; attached hole[36] to seaplane[5].stud[0] <> #10 2743 in seaplane[10] at (-110.0, -88.0, 20.0) LDU; attached hole[5] to seaplane[8].stud[38]; bounds overlap 20 x 12 x 80 LDU; #10 reaches 8 LDU past the hole[5] it hangs by\ncollision: #8 30355 in seaplane[8] at (-120.0, -64.0, 0.0) LDU; attached hole[36] to seaplane[5].stud[0] <> #12 30332 in seaplane[12] at (-88.0, -78.0, 0.0) LDU; attached socket[0] to seaplane[11].pin[1]; bounds overlap 16 x 12 x 120 LDU\ncollision: #9 30356 in seaplane[9] at (80.0, -64.0, 0.0) LDU; attached hole[32] to seaplane[5].stud[1] <> #13 2743 in seaplane[13] at (110.0, -88.0, 20.0) LDU; attached hole[5] to seaplane[9].stud[22]; bounds overlap 20 x 12 x 80 LDU; #13 reaches 8 LDU past the hole[5] it hangs by\ncollision: #9 30356 in seaplane[9] at (80.0, -64.0, 0.0) LDU; attached hole[32] to seaplane[5].stud[1] <> #15 30332 in seaplane[15] at (132.0, -78.0, 0.0) LDU; attached socket[0] to seaplane[14].pin[1]; bounds overlap 16 x 12 x 120 LDU\ncollision: #9 30356 in seaplane[9] at (80.0, -64.0, 0.0) LDU; attached hole[32] to seaplane[5].stud[1] <> #18 6239 in seaplane[18] at (10.0, -32.0, 60.0) LDU; attached hole[2] to seaplane[16].stud[1]; bounds overlap 80 x 12 x 20 LDU"
+   },
+   {
+    "name": "stability",
+    "passed": null,
+    "detail": "not simulated until the collisions are resolved"
+   },
+   {
+    "name": "connected",
+    "passed": true,
+    "detail": null
+   }
+  ],
+  "seconds": 0.69
+ },
+ "rendered": true
+}

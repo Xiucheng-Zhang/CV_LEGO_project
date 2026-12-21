@@ -1,0 +1,13 @@
+{
+ "file": "21011-1",
+ "name": "Brandenburg Gate",
+ "kind": "landmark",
+ "n": 362,
+ "limits": {
+  "full": 362,
+  "three_quarters": 272,
+  "half": 181,
+  "quarter": 91,
+  "eighth": 46
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "file": "6981-1",
+ "name": "Aerial Intruder",
+ "kind": "spaceship",
+ "n": 232,
+ "limits": {
+  "full": 232,
+  "three_quarters": 174,
+  "half": 116,
+  "quarter": 58,
+  "eighth": 29
+ }
+}

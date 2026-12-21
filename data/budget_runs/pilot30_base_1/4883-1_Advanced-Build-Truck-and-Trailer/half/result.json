@@ -1,0 +1,76 @@
+{
+ "file": "4883-1_Advanced-Build-Truck-and-Trailer",
+ "level": "half",
+ "limit": 101,
+ "earlier": [],
+ "reference": false,
+ "agent": {
+  "status": "ok",
+  "seconds": 341,
+  "usage": {
+   "input_tokens": 962299,
+   "cached_input_tokens": 905472,
+   "cache_write_input_tokens": 0,
+   "output_tokens": 9764,
+   "reasoning_output_tokens": 5733
+  },
+  "commands": 16,
+  "commands_naming_other_data": [],
+  "validates": 4,
+  "renders": 2,
+  "last_validate_ok": true,
+  "final_source_was_validated": true
+ },
+ "model": "gpt-6-astra",
+ "effort": "high",
+ "timeout": 2700,
+ "codex": "codex-cli 0.163.0-alpha.11",
+ "started": "2026-11-30 21:30",
+ "prompt_sha256": "bf94356609f79d51cc002b72f7fbe1f5b05fe03ba1b8bcb6f88c7a182cef2dda",
+ "judge": {
+  "ok": true,
+  "pieces": 101,
+  "limit": 101,
+  "build_sha256": "e287651f2010e5fe94e8e719b1bf9312eb7f9cca287a862cec57e252352b29b3",
+  "distinct_parts": 31,
+  "checks": [
+   {
+    "name": "build",
+    "passed": true,
+    "detail": null
+   },
+   {
+    "name": "pieces",
+    "passed": true,
+    "detail": "101 pieces, limit 101"
+   },
+   {
+    "name": "inventory",
+    "passed": true,
+    "detail": null
+   },
+   {
+    "name": "joins",
+    "passed": true,
+    "detail": null
+   },
+   {
+    "name": "collisions",
+    "passed": true,
+    "detail": null
+   },
+   {
+    "name": "stability",
+    "passed": true,
+    "detail": null
+   },
+   {
+    "name": "connected",
+    "passed": true,
+    "detail": null
+   }
+  ],
+  "seconds": 4.9
+ },
+ "rendered": true
+}

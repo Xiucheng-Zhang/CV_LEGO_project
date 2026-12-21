@@ -1,0 +1,13 @@
+{
+ "file": "40180-1",
+ "name": "Bricktober Theater",
+ "kind": "building",
+ "n": 135,
+ "limits": {
+  "full": 135,
+  "three_quarters": 102,
+  "half": 68,
+  "quarter": 34,
+  "eighth": 17
+ }
+}

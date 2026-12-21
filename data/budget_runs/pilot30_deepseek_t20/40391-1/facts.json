@@ -1,0 +1,13 @@
+{
+ "file": "40391-1",
+ "name": "First Order Stormtrooper",
+ "kind": "portrait",
+ "n": 153,
+ "limits": {
+  "full": 153,
+  "three_quarters": 115,
+  "half": 77,
+  "quarter": 39,
+  "eighth": 20
+ }
+}

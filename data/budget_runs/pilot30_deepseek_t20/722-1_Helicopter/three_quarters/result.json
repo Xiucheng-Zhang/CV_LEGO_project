@@ -1,0 +1,81 @@
+{
+ "file": "722-1_Helicopter",
+ "level": "three_quarters",
+ "limit": 87,
+ "earlier": [],
+ "reference": false,
+ "plan": false,
+ "told_limit": true,
+ "agent": {
+  "status": "ok",
+  "seconds": 622,
+  "usage": {
+   "input_tokens": 5521482,
+   "cached_input_tokens": 5368064,
+   "cache_write_input_tokens": 0,
+   "output_tokens": 84271,
+   "reasoning_output_tokens": 65128
+  },
+  "commands": 55,
+  "commands_naming_other_data": [],
+  "validates": 0,
+  "renders": 27,
+  "last_validate_ok": null,
+  "final_source_was_validated": false
+ },
+ "model": "deepseek/deepseek-v4.1-flash",
+ "effort": "high",
+ "timeout": 1200,
+ "codex": "codex-cli 0.163.0-alpha.11",
+ "provider": "openrouter",
+ "cli": "codex",
+ "cli_version": "codex-cli 0.163.0-alpha.11",
+ "started": "2026-12-08 04:53",
+ "prompt_sha256": "ef83da1184d3bae713d12b98e7df13b81006d55a71aa40076a9d3be15d52d9c0",
+ "judge": {
+  "ok": true,
+  "pieces": 32,
+  "limit": 87,
+  "build_sha256": "f3faed82c36a09a39d1511777796d72567c113de941e5900094b25f5f8441d97",
+  "distinct_parts": 14,
+  "checks": [
+   {
+    "name": "build",
+    "passed": true,
+    "detail": null
+   },
+   {
+    "name": "pieces",
+    "passed": true,
+    "detail": "32 pieces, limit 87"
+   },
+   {
+    "name": "inventory",
+    "passed": true,
+    "detail": null
+   },
+   {
+    "name": "joins",
+    "passed": true,
+    "detail": null
+   },
+   {
+    "name": "collisions",
+    "passed": true,
+    "detail": null
+   },
+   {
+    "name": "stability",
+    "passed": true,
+    "detail": null
+   },
+   {
+    "name": "connected",
+    "passed": true,
+    "detail": null
+   }
+  ],
+  "seconds": 0.81
+ },
+ "rendered": true
+}

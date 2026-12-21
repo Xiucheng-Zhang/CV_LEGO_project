@@ -1,0 +1,13 @@
+{
+ "file": "21013-1",
+ "name": "Big Ben",
+ "kind": "landmark",
+ "n": 346,
+ "limits": {
+  "full": 346,
+  "three_quarters": 260,
+  "half": 173,
+  "quarter": 87,
+  "eighth": 44
+ }
+}

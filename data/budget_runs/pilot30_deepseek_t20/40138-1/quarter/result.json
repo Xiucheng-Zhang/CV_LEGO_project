@@ -1,0 +1,75 @@
+{
+ "file": "40138-1",
+ "level": "quarter",
+ "limit": 53,
+ "earlier": [],
+ "reference": false,
+ "plan": false,
+ "told_limit": true,
+ "agent": {
+  "status": "timeout",
+  "seconds": 1200,
+  "usage": null,
+  "commands": 120,
+  "commands_naming_other_data": [],
+  "validates": 0,
+  "renders": 0,
+  "last_validate_ok": null,
+  "final_source_was_validated": false
+ },
+ "model": "deepseek-flash",
+ "effort": "high",
+ "timeout": 1200,
+ "codex": "codex-cli 0.163.0-alpha.11",
+ "provider": "deepseek",
+ "cli": "codex",
+ "cli_version": "codex-cli 0.163.0-alpha.11",
+ "started": "2026-12-08 19:02",
+ "prompt_sha256": "0b7a58f4d9ccbd18fabd7827a58a67e772786f4254bcbf398939c6f6d6657d12",
+ "judge": {
+  "ok": false,
+  "pieces": 42,
+  "limit": 53,
+  "build_sha256": "7ff282470327ea2bd0342a0e7a0032991ca93c6b3337b0889a4c4ca181e56737",
+  "distinct_parts": 15,
+  "checks": [
+   {
+    "name": "build",
+    "passed": true,
+    "detail": null
+   },
+   {
+    "name": "pieces",
+    "passed": true,
+    "detail": "42 pieces, limit 53"
+   },
+   {
+    "name": "inventory",
+    "passed": true,
+    "detail": null
+   },
+   {
+    "name": "joins",
+    "passed": true,
+    "detail": null
+   },
+   {
+    "name": "collisions",
+    "passed": false,
+    "detail": "32 collision pairs\ncollision: #15 3710 in Christmas Train[15] at (-10.0, -24.0, 80.0) LDU; attached hole[0] to Christmas Train[4].stud[11] <> #19 3666 in Christmas Train[19] at (-10.0, -24.0, 0.0) LDU; attached hole[0] to Christmas Train[4].stud[1]; bounds overlap 20 x 12 x 20 LDU\ncollision: #16 3710 in Christmas Train[16] at (10.0, -24.0, 80.0) LDU; attached hole[0] to Christmas Train[4].stud[10] <> #20 3666 in Christmas Train[20] at (10.0, -24.0, 0.0) LDU; attached hole[0] to Christmas Train[4].stud[0]; bounds overlap 20 x 12 x 20 LDU\ncollision: #19 3666 in Christmas Train[19] at (-10.0, -24.0, 0.0) LDU; attached hole[0] to Christmas Train[4].stud[1] <> #21 61409b in Christmas Train[21] at (-20.0, -16.0, -50.0) LDU; attached hole[0] to Christmas Train[4].stud[1]; bounds overlap 20 x 12 x 20 LDU\ncollision: #19 3666 in Christmas Train[19] at (-10.0, -24.0, 0.0) LDU; attached hole[0] to Christmas Train[4].stud[1] <> #22 61409b in Christmas Train[22] at (0.0, -16.0, -50.0) LDU; attached hole[0] to Christmas Train[4].stud[0]; bounds overlap 20 x 12 x 20 LDU\ncollision: #20 3666 in Christmas Train[20] at (10.0, -24.0, 0.0) LDU; attached hole[0] to Christmas Train[4].stud[0] <> #22 61409b in Christmas Train[22] at (0.0, -16.0, -50.0) LDU; attached hole[0] to Christmas Train[4].stud[0]; bounds overlap 20 x 12 x 20 LDU\ncollision: #21 61409b in Christmas Train[21] at (-20.0, -16.0, -50.0) LDU; attached hole[0] to Christmas Train[4].stud[1] <> #22 61409b in Christmas Train[22] at (0.0, -16.0, -50.0) LDU; attached hole[0] to Christmas Train[4].stud[0]; bounds overlap 20 x 16.214 x 20 LDU\ncollision: #4 3795 in Christmas Train[4] at (0.0, -16.0, 0.0) LDU; attached hole[5] to Christmas Train[3].stud[0] <> #23 4740 in Christmas Train[23] at (10.0, -24.0, -50.0) LDU; attached tube[0] to Christmas Train[4].stud[0]; bounds overlap 30 x 4 x 30 LDU\ncollision: #19 3666 in Christmas Train[19] at (-10.0, -24.0, 0.0) LDU; attached hole[0] to Christmas Train[4].stud[1] <> #23 4740 in Christmas Train[23] at (10.0, -24.0, -50.0) LDU; attached tube[0] to Christmas Train[4].stud[0]; bounds overlap 10 x 12 x 30 LDU\ncollision: #20 3666 in Christmas Train[20] at (10.0, -24.0, 0.0) LDU; attached hole[0] to Christmas Train[4].stud[0] <> #23 4740 in Christmas Train[23] at (10.0, -24.0, -50.0) LDU; attached tube[0] to Christmas Train[4].stud[0]; bounds overlap 20 x 12 x 30 LDU\ncollision: #21 61409b in Christmas Train[21] at (-20.0, -16.0, -50.0) LDU; attached hole[0] to Christmas Train[4].stud[1] <> #23 4740 in Christmas Train[23] at (10.0, -24.0, -50.0) LDU; attached tube[0] to Christmas Train[4].stud[0]; bounds overlap 10 x 12 x 20 LDU\ncollision: #22 61409b in Christmas Train[22] at (0.0, -16.0, -50.0) LDU; attached hole[0] to Christmas Train[4].stud[0] <> #23 4740 in Christmas Train[23] at (10.0, -24.0, -50.0) LDU; attached tube[0] to Christmas Train[4].stud[0]; bounds overlap 30 x 12 x 20 LDU\ncollision: #19 3666 in Christmas Train[19] at (-10.0, -24.0, 0.0) LDU; attached hole[0] to Christmas Train[4].stud[1] <> #24 6143 in Christmas Train[24] at (0.0, -40.0, 0.0) LDU; attached hole[0] to Christmas Train[4].stud[4]; bounds overlap 20 x 12 x 40.001 LDU\npairs by part: 60592c01 <> 88930 x4, 3666 <> 61409b x3, 3666 <> 3710 x2, 3666 <> 4740 x2, 4740 <> 61409b x2, 3666 <> 6143 x2, 3710 <> 60592c01 x2, 3666 <> 60592c01 x2, 3062b <> 3710 x2, 61409b <> 61409b x1, 3795 <> 4740 x1, 3062b <> 3666 x1, 3062b <> 4740 x1, 3666 <> 6141 x1, 4740 <> 6141 x1, 3062b <> 6141 x1, 15068 <> 3710 x1, 15068 <> 15068 x1, 15068 <> 3062b x1, 6141 <> 6141 x1; clashes(model) lists every pair"
+   },
+   {
+    "name": "stability",
+    "passed": null,
+    "detail": "not simulated until the collisions are resolved"
+   },
+   {
+    "name": "connected",
+    "passed": true,
+    "detail": null
+   }
+  ],
+  "seconds": 0.63
+ },
+ "rendered": true
+}

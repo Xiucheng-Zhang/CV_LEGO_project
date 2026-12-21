@@ -1,0 +1,149 @@
+{
+ "file": "3442-1",
+ "level": "half",
+ "limit": 50,
+ "earlier": [],
+ "reference": false,
+ "plan": false,
+ "agent": {
+  "status": "ok",
+  "seconds": 293,
+  "cli_model": "claude-opus-5-5",
+  "cli_tools": [
+   "Bash",
+   "Edit",
+   "Glob",
+   "Grep",
+   "Read",
+   "Write"
+  ],
+  "cli_loaded": {
+   "plugins": [
+    {
+     "name": "cc-plugin-agents-md",
+     "path": "builtin",
+     "source": "cc-plugin-agents-md@builtin"
+    },
+    {
+     "name": "cc-plugin-telemetry",
+     "path": "builtin",
+     "source": "cc-plugin-telemetry@builtin"
+    },
+    {
+     "name": "cc-plugin-privacy",
+     "path": "builtin",
+     "source": "cc-plugin-privacy@builtin"
+    },
+    {
+     "name": "cc-plugin-plugin-authoring",
+     "path": "builtin",
+     "source": "cc-plugin-plugin-authoring@builtin"
+    },
+    {
+     "name": "cc-plugin-verbs",
+     "path": "builtin",
+     "source": "cc-plugin-verbs@builtin"
+    }
+   ]
+  },
+  "cli_error": false,
+  "cost_usd": 1.2824544000000004,
+  "turns": 21,
+  "denials": 0,
+  "usage": {
+   "input_tokens": 40,
+   "cache_creation_input_tokens": 68456,
+   "cache_read_input_tokens": 1094332,
+   "output_tokens": 25789,
+   "output_tokens_details": {
+    "thinking_tokens": 18967
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 68456,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 677,
+     "cache_read_input_tokens": 74624,
+     "cache_creation_input_tokens": 380,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 380
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "commands": 20,
+  "commands_naming_other_data": [],
+  "validates": 2,
+  "renders": 2,
+  "last_validate_ok": true,
+  "final_source_was_validated": true
+ },
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "timeout": 2700,
+ "codex": "codex-cli 0.163.0-alpha.11",
+ "provider": "anthropic",
+ "cli": "claude",
+ "cli_version": "2.1.335 (Claude Code)",
+ "started": "2026-12-08 07:16",
+ "prompt_sha256": "28492d2f9805550c85cf79cb8ecf64941c5f3667a0d74e82b0a9d5f0dc04e78d",
+ "judge": {
+  "ok": true,
+  "pieces": 50,
+  "limit": 50,
+  "build_sha256": "2acbd5d7eaaa7f8ed161ca21e85e07dcc1419acae6e7638c9200747377843551",
+  "distinct_parts": 27,
+  "checks": [
+   {
+    "name": "build",
+    "passed": true,
+    "detail": null
+   },
+   {
+    "name": "pieces",
+    "passed": true,
+    "detail": "50 pieces, limit 50"
+   },
+   {
+    "name": "inventory",
+    "passed": true,
+    "detail": null
+   },
+   {
+    "name": "joins",
+    "passed": true,
+    "detail": null
+   },
+   {
+    "name": "collisions",
+    "passed": true,
+    "detail": null
+   },
+   {
+    "name": "stability",
+    "passed": true,
+    "detail": null
+   },
+   {
+    "name": "connected",
+    "passed": true,
+    "detail": null
+   }
+  ],
+  "seconds": 0.83
+ },
+ "rendered": true
+}

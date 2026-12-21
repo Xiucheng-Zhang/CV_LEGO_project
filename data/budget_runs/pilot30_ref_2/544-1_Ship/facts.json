@@ -1,0 +1,13 @@
+{
+ "file": "544-1_Ship",
+ "name": "Basic Set",
+ "kind": "boat",
+ "n": 109,
+ "limits": {
+  "full": 109,
+  "three_quarters": 82,
+  "half": 55,
+  "quarter": 28,
+  "eighth": 14
+ }
+}

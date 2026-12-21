@@ -1,0 +1,13 @@
+{
+ "file": "6886-1",
+ "name": "Galactic Peace Keeper",
+ "kind": "spaceship",
+ "n": 113,
+ "limits": {
+  "full": 113,
+  "three_quarters": 85,
+  "half": 57,
+  "quarter": 29,
+  "eighth": 15
+ }
+}

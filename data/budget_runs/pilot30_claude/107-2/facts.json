@@ -1,0 +1,13 @@
+{
+ "file": "107-2",
+ "name": "Canada Post Mail Truck",
+ "kind": "truck",
+ "n": 133,
+ "limits": {
+  "full": 133,
+  "three_quarters": 100,
+  "half": 67,
+  "quarter": 34,
+  "eighth": 17
+ }
+}

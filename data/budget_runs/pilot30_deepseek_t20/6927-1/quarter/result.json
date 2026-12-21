@@ -1,0 +1,81 @@
+{
+ "file": "6927-1",
+ "level": "quarter",
+ "limit": 41,
+ "earlier": [],
+ "reference": false,
+ "plan": false,
+ "told_limit": true,
+ "agent": {
+  "status": "ok",
+  "seconds": 913,
+  "usage": {
+   "input_tokens": 21233303,
+   "cached_input_tokens": 20803712,
+   "cache_write_input_tokens": 0,
+   "output_tokens": 154422,
+   "reasoning_output_tokens": 112700
+  },
+  "commands": 104,
+  "commands_naming_other_data": [],
+  "validates": 2,
+  "renders": 28,
+  "last_validate_ok": true,
+  "final_source_was_validated": true
+ },
+ "model": "deepseek-flash",
+ "effort": "high",
+ "timeout": 1200,
+ "codex": "codex-cli 0.163.0-alpha.11",
+ "provider": "deepseek",
+ "cli": "codex",
+ "cli_version": "codex-cli 0.163.0-alpha.11",
+ "started": "2026-12-08 17:43",
+ "prompt_sha256": "a210d068a3d94558d451c0ea53f2b47a0ca0bd9341cd0854094c59325e818c1b",
+ "judge": {
+  "ok": true,
+  "pieces": 41,
+  "limit": 41,
+  "build_sha256": "254c138a4a313ee4bf953016b5a24497e2300a80b581c6dd9d2c829e9cd172ac",
+  "distinct_parts": 16,
+  "checks": [
+   {
+    "name": "build",
+    "passed": true,
+    "detail": null
+   },
+   {
+    "name": "pieces",
+    "passed": true,
+    "detail": "41 pieces, limit 41"
+   },
+   {
+    "name": "inventory",
+    "passed": true,
+    "detail": null
+   },
+   {
+    "name": "joins",
+    "passed": true,
+    "detail": null
+   },
+   {
+    "name": "collisions",
+    "passed": true,
+    "detail": null
+   },
+   {
+    "name": "stability",
+    "passed": true,
+    "detail": null
+   },
+   {
+    "name": "connected",
+    "passed": true,
+    "detail": null
+   }
+  ],
+  "seconds": 0.9
+ },
+ "rendered": true
+}

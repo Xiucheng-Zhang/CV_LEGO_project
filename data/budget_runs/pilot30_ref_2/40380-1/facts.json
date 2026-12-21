@@ -1,0 +1,13 @@
+{
+ "file": "40380-1",
+ "name": "Sheep",
+ "kind": "figure",
+ "n": 192,
+ "limits": {
+  "full": 192,
+  "three_quarters": 144,
+  "half": 96,
+  "quarter": 48,
+  "eighth": 24
+ }
+}

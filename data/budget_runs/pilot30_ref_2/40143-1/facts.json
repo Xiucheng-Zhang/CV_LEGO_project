@@ -1,0 +1,13 @@
+{
+ "file": "40143-1",
+ "name": "Bricktober Bakery",
+ "kind": "building",
+ "n": 206,
+ "limits": {
+  "full": 206,
+  "three_quarters": 155,
+  "half": 103,
+  "quarter": 52,
+  "eighth": 26
+ }
+}

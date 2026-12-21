@@ -1,0 +1,13 @@
+{
+ "file": "3179-1",
+ "name": "Repair Truck",
+ "kind": "truck",
+ "n": 104,
+ "limits": {
+  "full": 104,
+  "three_quarters": 78,
+  "half": 52,
+  "quarter": 26,
+  "eighth": 13
+ }
+}

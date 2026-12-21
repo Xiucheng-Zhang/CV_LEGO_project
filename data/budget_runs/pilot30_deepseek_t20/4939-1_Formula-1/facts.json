@@ -1,0 +1,13 @@
+{
+ "file": "4939-1_Formula-1",
+ "name": "Cool Cars",
+ "kind": "car",
+ "n": 131,
+ "limits": {
+  "full": 131,
+  "three_quarters": 99,
+  "half": 66,
+  "quarter": 33,
+  "eighth": 17
+ }
+}

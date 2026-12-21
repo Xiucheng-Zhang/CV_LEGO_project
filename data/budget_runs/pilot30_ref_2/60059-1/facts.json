@@ -1,0 +1,13 @@
+{
+ "file": "60059-1",
+ "name": "Logging Truck",
+ "kind": "truck",
+ "n": 182,
+ "limits": {
+  "full": 182,
+  "three_quarters": 137,
+  "half": 91,
+  "quarter": 46,
+  "eighth": 23
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "file": "6695-1",
+ "name": "Shell Tanker",
+ "kind": "truck",
+ "n": 101,
+ "limits": {
+  "full": 101,
+  "three_quarters": 76,
+  "half": 51,
+  "quarter": 26,
+  "eighth": 13
+ }
+}

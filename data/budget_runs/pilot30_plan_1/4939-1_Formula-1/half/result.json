@@ -1,0 +1,77 @@
+{
+ "file": "4939-1_Formula-1",
+ "level": "half",
+ "limit": 66,
+ "earlier": [],
+ "reference": false,
+ "plan": true,
+ "agent": {
+  "status": "ok",
+  "seconds": 611,
+  "usage": {
+   "input_tokens": 725672,
+   "cached_input_tokens": 688128,
+   "cache_write_input_tokens": 0,
+   "output_tokens": 11755,
+   "reasoning_output_tokens": 6228
+  },
+  "commands": 14,
+  "commands_naming_other_data": [],
+  "validates": 4,
+  "renders": 2,
+  "last_validate_ok": true,
+  "final_source_was_validated": true
+ },
+ "model": "gpt-6-astra",
+ "effort": "high",
+ "timeout": 2700,
+ "codex": "codex-cli 0.163.0-alpha.11",
+ "started": "2026-12-01 01:50",
+ "prompt_sha256": "7acde0fbc753b8416f847a024b78b24b5056d4fa2edb39c16cf7761212c5b1fa",
+ "judge": {
+  "ok": true,
+  "pieces": 66,
+  "limit": 66,
+  "build_sha256": "877518e4f432262e86d644322f47f7aee7208c435deac402d8e77ae0c0d2ae6a",
+  "distinct_parts": 28,
+  "checks": [
+   {
+    "name": "build",
+    "passed": true,
+    "detail": null
+   },
+   {
+    "name": "pieces",
+    "passed": true,
+    "detail": "66 pieces, limit 66"
+   },
+   {
+    "name": "inventory",
+    "passed": true,
+    "detail": null
+   },
+   {
+    "name": "joins",
+    "passed": true,
+    "detail": null
+   },
+   {
+    "name": "collisions",
+    "passed": true,
+    "detail": null
+   },
+   {
+    "name": "stability",
+    "passed": true,
+    "detail": null
+   },
+   {
+    "name": "connected",
+    "passed": true,
+    "detail": null
+   }
+  ],
+  "seconds": 0.73
+ },
+ "rendered": true
+}

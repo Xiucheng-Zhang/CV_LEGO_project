@@ -1,0 +1,75 @@
+{
+ "file": "21013-1",
+ "level": "three_quarters",
+ "limit": 260,
+ "earlier": [],
+ "reference": false,
+ "plan": false,
+ "told_limit": true,
+ "agent": {
+  "status": "timeout",
+  "seconds": 1200,
+  "usage": null,
+  "commands": 51,
+  "commands_naming_other_data": [],
+  "validates": 0,
+  "renders": 0,
+  "last_validate_ok": null,
+  "final_source_was_validated": false
+ },
+ "model": "deepseek/deepseek-v4.1-flash",
+ "effort": "high",
+ "timeout": 1200,
+ "codex": "codex-cli 0.163.0-alpha.11",
+ "provider": "openrouter",
+ "cli": "codex",
+ "cli_version": "codex-cli 0.163.0-alpha.11",
+ "started": "2026-12-08 05:14",
+ "prompt_sha256": "fe3d8b7bcaa19fe63d38a1c537c44c20fac3f72ff5a845a1529b0f4050cf4ff0",
+ "judge": {
+  "ok": false,
+  "pieces": 211,
+  "limit": 260,
+  "build_sha256": "60f6868c3bb0914cace32609ea11a77342eec43920e2df795b37214a8d45e3f1",
+  "distinct_parts": 22,
+  "checks": [
+   {
+    "name": "build",
+    "passed": true,
+    "detail": null
+   },
+   {
+    "name": "pieces",
+    "passed": true,
+    "detail": "211 pieces, limit 260"
+   },
+   {
+    "name": "inventory",
+    "passed": true,
+    "detail": null
+   },
+   {
+    "name": "joins",
+    "passed": true,
+    "detail": null
+   },
+   {
+    "name": "collisions",
+    "passed": true,
+    "detail": null
+   },
+   {
+    "name": "stability",
+    "passed": false,
+    "detail": "ground y=0 is set by #209 3033 in model[209] at (-60.0, -8.0, 0.0) LDU; unstable and starting above it: 1\nunstable component top level: moved more than 3 LDU in two seconds; resting on #13 2412b in model[13] at (14.0, -164.0, -30.0) LDU without a connection; furthest point #5 3022 in model[5] at (40.0, -222.0, -68.0) LDU"
+   },
+   {
+    "name": "connected",
+    "passed": false,
+    "detail": "18 connected components, sizes [169, 13, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]\nseparate group of 13: #0 87087, #9 3021, #2 87087, #6 3022, #3 87087, #7 3022, ...\nseparate group of 2: #15 3044b, #27 3023b\nseparate group of 2: #45 3069b, #46 3023b\nseparate group of 2: #47 2412b, #48 3023b\nseparate group of 2: #49 3023b, #50 2412b\nseparate group of 2: #51 2412b, #52 3023b\n... 11 more groups"
+   }
+  ],
+  "seconds": 13.08
+ },
+ "rendered": true
+}

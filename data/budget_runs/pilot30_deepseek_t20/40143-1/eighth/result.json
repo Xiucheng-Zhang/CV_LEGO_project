@@ -1,0 +1,79 @@
+{
+ "file": "40143-1",
+ "level": "eighth",
+ "limit": 26,
+ "earlier": [],
+ "reference": false,
+ "plan": false,
+ "told_limit": true,
+ "agent": {
+  "status": "timeout",
+  "seconds": 1200,
+  "usage": null,
+  "commands": 82,
+  "commands_naming_other_data": [
+   "/bin/zsh -lc 'cd /Users/andy/Documents/cv/lego_omr/data/budget_runs/pilot30_deepseek_t20/40143-1/eighth/work && cat build.py; echo \"---CLIcheck---\"; ls /Users/andy/Documents/cv/lego_omr/ ; ls /Users/andy/Documents/cv/lego_omr/data/budget_runs/pilot30_deepseek_t20/40143-1/eighth/'",
+   "/bin/zsh -lc \"cd /Users/andy/Documents/cv/lego_omr/budget && BRICKAGENT_SET=/Users/andy/Documents/cv/lego_omr/data/originals/40143-1/inventory.json /Users/andy/Documents/cv/lego_omr/.venv-brick/bin/python -c \\\"\nimport sys; sys.path.insert(0,'.')\nimport reference as R\nimport task as T\nsrc=str(T.origi",
+   "/bin/zsh -lc 'ls /Users/andy/Documents/cv/lego_omr/data/budget_runs/reference/ 2>&1 | head; echo ---; cat /Users/andy/Documents/cv/lego_omr/data/budget_runs/pilot30_deepseek_t20/40143-1/eighth/*.json 2>&1 | head -40; echo ---; ls /Users/andy/Documents/cv/lego_omr/data/budget_runs/pilot30_deepseek_t2"
+  ],
+  "validates": 3,
+  "renders": 7,
+  "last_validate_ok": true,
+  "final_source_was_validated": true
+ },
+ "model": "deepseek/deepseek-v4.1-flash",
+ "effort": "high",
+ "timeout": 1200,
+ "codex": "codex-cli 0.163.0-alpha.11",
+ "provider": "openrouter",
+ "cli": "codex",
+ "cli_version": "codex-cli 0.163.0-alpha.11",
+ "started": "2026-12-08 02:12",
+ "prompt_sha256": "6796a61622f8c0227f8573639194034bbd88170baa2949d38e7a0c40fa756677",
+ "judge": {
+  "ok": true,
+  "pieces": 26,
+  "limit": 26,
+  "build_sha256": "d664dd947b6a6d305460bbfa9677a4c953e1328ebbcaa2057fda4389451e9b39",
+  "distinct_parts": 15,
+  "checks": [
+   {
+    "name": "build",
+    "passed": true,
+    "detail": null
+   },
+   {
+    "name": "pieces",
+    "passed": true,
+    "detail": "26 pieces, limit 26"
+   },
+   {
+    "name": "inventory",
+    "passed": true,
+    "detail": null
+   },
+   {
+    "name": "joins",
+    "passed": true,
+    "detail": null
+   },
+   {
+    "name": "collisions",
+    "passed": true,
+    "detail": null
+   },
+   {
+    "name": "stability",
+    "passed": true,
+    "detail": null
+   },
+   {
+    "name": "connected",
+    "passed": true,
+    "detail": null
+   }
+  ],
+  "seconds": 0.68
+ },
+ "rendered": true
+}

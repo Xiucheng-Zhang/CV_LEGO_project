@@ -1,0 +1,13 @@
+{
+ "file": "6912-1",
+ "name": "Super Soarer",
+ "kind": "plane",
+ "n": 127,
+ "limits": {
+  "full": 127,
+  "three_quarters": 96,
+  "half": 64,
+  "quarter": 32,
+  "eighth": 16
+ }
+}

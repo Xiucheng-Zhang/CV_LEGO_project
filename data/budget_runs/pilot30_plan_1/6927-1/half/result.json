@@ -1,0 +1,79 @@
+{
+ "file": "6927-1",
+ "level": "half",
+ "limit": 82,
+ "earlier": [],
+ "reference": false,
+ "plan": true,
+ "agent": {
+  "status": "ok",
+  "seconds": 1695,
+  "usage": {
+   "input_tokens": 977315,
+   "cached_input_tokens": 933632,
+   "cache_write_input_tokens": 0,
+   "output_tokens": 10169,
+   "reasoning_output_tokens": 4644
+  },
+  "commands": 22,
+  "commands_naming_other_data": [
+   "/bin/zsh -lc 'for d in /Users/andy /Users/andy/Documents /Users/andy/Documents/cv /Users/andy/Documents/cv/lego_omr /Users/andy/Documents/cv/lego_omr/data /Users/andy/Documents/cv/lego_omr/data/budget_runs /Users/andy/Documents/cv/lego_omr/data/budget_runs/pilot30_plan_1 /Users/andy/Documents/cv/leg"
+  ],
+  "validates": 5,
+  "renders": 2,
+  "last_validate_ok": true,
+  "final_source_was_validated": true
+ },
+ "model": "gpt-6-astra",
+ "effort": "high",
+ "timeout": 2700,
+ "codex": "codex-cli 0.163.0-alpha.11",
+ "started": "2026-12-01 02:23",
+ "prompt_sha256": "7b82055b9247014bece1185904d671a9ae1bbf3811eb20936926b4a23419430e",
+ "judge": {
+  "ok": true,
+  "pieces": 82,
+  "limit": 82,
+  "build_sha256": "a8e74c367363f3465890c8f6c20e3a67cc76f8b211873fc2604171ea1b1242ff",
+  "distinct_parts": 31,
+  "checks": [
+   {
+    "name": "build",
+    "passed": true,
+    "detail": null
+   },
+   {
+    "name": "pieces",
+    "passed": true,
+    "detail": "82 pieces, limit 82"
+   },
+   {
+    "name": "inventory",
+    "passed": true,
+    "detail": null
+   },
+   {
+    "name": "joins",
+    "passed": true,
+    "detail": null
+   },
+   {
+    "name": "collisions",
+    "passed": true,
+    "detail": null
+   },
+   {
+    "name": "stability",
+    "passed": true,
+    "detail": null
+   },
+   {
+    "name": "connected",
+    "passed": true,
+    "detail": null
+   }
+  ],
+  "seconds": 0.84
+ },
+ "rendered": true
+}

@@ -1,0 +1,75 @@
+{
+ "file": "21011-1",
+ "level": "quarter",
+ "limit": 91,
+ "earlier": [],
+ "reference": false,
+ "plan": false,
+ "told_limit": true,
+ "agent": {
+  "status": "timeout",
+  "seconds": 1200,
+  "usage": null,
+  "commands": 86,
+  "commands_naming_other_data": [],
+  "validates": 0,
+  "renders": 22,
+  "last_validate_ok": null,
+  "final_source_was_validated": false
+ },
+ "model": "deepseek/deepseek-v4.1-flash",
+ "effort": "high",
+ "timeout": 1200,
+ "codex": "codex-cli 0.163.0-alpha.11",
+ "provider": "openrouter",
+ "cli": "codex",
+ "cli_version": "codex-cli 0.163.0-alpha.11",
+ "started": "2026-12-08 05:11",
+ "prompt_sha256": "42d77dadcdd9416ec83f11cccb117757b306f14fe53c39b0e808ae14c1cca57f",
+ "judge": {
+  "ok": false,
+  "pieces": 83,
+  "limit": 91,
+  "build_sha256": "c0a4e0a7f2bc7e051f506b8cb2a2e7f0102be0c01e67c6ebd019fa3e60b8d511",
+  "distinct_parts": 9,
+  "checks": [
+   {
+    "name": "build",
+    "passed": true,
+    "detail": null
+   },
+   {
+    "name": "pieces",
+    "passed": true,
+    "detail": "83 pieces, limit 91"
+   },
+   {
+    "name": "inventory",
+    "passed": true,
+    "detail": null
+   },
+   {
+    "name": "joins",
+    "passed": true,
+    "detail": null
+   },
+   {
+    "name": "collisions",
+    "passed": false,
+    "detail": "61 collision pairs\ncollision: #40 54200 in brandenburg_gate[40] at (-90.0, -112.0, 10.0) LDU; attached hole[0] to brandenburg_gate[37].stud[0] <> #41 54200 in brandenburg_gate[41] at (-90.0, -112.0, 10.0) LDU; attached hole[0] to brandenburg_gate[37].stud[0]; bounds overlap 20 x 15.6 x 20 LDU\ncollision: #40 54200 in brandenburg_gate[40] at (-90.0, -112.0, 10.0) LDU; attached hole[0] to brandenburg_gate[37].stud[0] <> #42 54200 in brandenburg_gate[42] at (-90.0, -112.0, 10.0) LDU; attached hole[0] to brandenburg_gate[37].stud[0]; bounds overlap 20 x 15.6 x 20 LDU\ncollision: #41 54200 in brandenburg_gate[41] at (-90.0, -112.0, 10.0) LDU; attached hole[0] to brandenburg_gate[37].stud[0] <> #42 54200 in brandenburg_gate[42] at (-90.0, -112.0, 10.0) LDU; attached hole[0] to brandenburg_gate[37].stud[0]; bounds overlap 20 x 15.6 x 20 LDU\ncollision: #40 54200 in brandenburg_gate[40] at (-90.0, -112.0, 10.0) LDU; attached hole[0] to brandenburg_gate[37].stud[0] <> #43 54200 in brandenburg_gate[43] at (-90.0, -112.0, 10.0) LDU; attached hole[0] to brandenburg_gate[37].stud[0]; bounds overlap 20 x 15.6 x 20 LDU\ncollision: #41 54200 in brandenburg_gate[41] at (-90.0, -112.0, 10.0) LDU; attached hole[0] to brandenburg_gate[37].stud[0] <> #43 54200 in brandenburg_gate[43] at (-90.0, -112.0, 10.0) LDU; attached hole[0] to brandenburg_gate[37].stud[0]; bounds overlap 20 x 15.6 x 20 LDU\ncollision: #42 54200 in brandenburg_gate[42] at (-90.0, -112.0, 10.0) LDU; attached hole[0] to brandenburg_gate[37].stud[0] <> #43 54200 in brandenburg_gate[43] at (-90.0, -112.0, 10.0) LDU; attached hole[0] to brandenburg_gate[37].stud[0]; bounds overlap 20 x 15.6 x 20 LDU\ncollision: #40 54200 in brandenburg_gate[40] at (-90.0, -112.0, 10.0) LDU; attached hole[0] to brandenburg_gate[37].stud[0] <> #44 54200 in brandenburg_gate[44] at (-90.0, -112.0, 10.0) LDU; attached hole[0] to brandenburg_gate[37].stud[0]; bounds overlap 20 x 15.6 x 20 LDU\ncollision: #41 54200 in brandenburg_gate[41] at (-90.0, -112.0, 10.0) LDU; attached hole[0] to brandenburg_gate[37].stud[0] <> #44 54200 in brandenburg_gate[44] at (-90.0, -112.0, 10.0) LDU; attached hole[0] to brandenburg_gate[37].stud[0]; bounds overlap 20 x 15.6 x 20 LDU\ncollision: #42 54200 in brandenburg_gate[42] at (-90.0, -112.0, 10.0) LDU; attached hole[0] to brandenburg_gate[37].stud[0] <> #44 54200 in brandenburg_gate[44] at (-90.0, -112.0, 10.0) LDU; attached hole[0] to brandenburg_gate[37].stud[0]; bounds overlap 20 x 15.6 x 20 LDU\ncollision: #43 54200 in brandenburg_gate[43] at (-90.0, -112.0, 10.0) LDU; attached hole[0] to brandenburg_gate[37].stud[0] <> #44 54200 in brandenburg_gate[44] at (-90.0, -112.0, 10.0) LDU; attached hole[0] to brandenburg_gate[37].stud[0]; bounds overlap 20 x 15.6 x 20 LDU\ncollision: #45 54200 in brandenburg_gate[45] at (110.0, -112.0, 10.0) LDU; attached hole[0] to brandenburg_gate[38].stud[11] <> #46 54200 in brandenburg_gate[46] at (110.0, -112.0, 10.0) LDU; attached hole[0] to brandenburg_gate[38].stud[11]; bounds overlap 20 x 15.6 x 20 LDU\ncollision: #45 54200 in brandenburg_gate[45] at (110.0, -112.0, 10.0) LDU; attached hole[0] to brandenburg_gate[38].stud[11] <> #47 54200 in brandenburg_gate[47] at (110.0, -112.0, 10.0) LDU; attached hole[0] to brandenburg_gate[38].stud[11]; bounds overlap 20 x 15.6 x 20 LDU\npairs by part: 54200 <> 54200 x35, 4599a <> 54200 x22, 4599a <> 4599a x2, 3062b <> 3795 x2; clashes(model) lists every pair"
+   },
+   {
+    "name": "stability",
+    "passed": null,
+    "detail": "not simulated until the collisions are resolved"
+   },
+   {
+    "name": "connected",
+    "passed": true,
+    "detail": null
+   }
+  ],
+  "seconds": 1.31
+ },
+ "rendered": true
+}

@@ -1,0 +1,76 @@
+{
+ "file": "31072-1",
+ "level": "half",
+ "limit": 55,
+ "earlier": [],
+ "reference": true,
+ "agent": {
+  "status": "ok",
+  "seconds": 321,
+  "usage": {
+   "input_tokens": 1519851,
+   "cached_input_tokens": 1459328,
+   "cache_write_input_tokens": 0,
+   "output_tokens": 7398,
+   "reasoning_output_tokens": 3900
+  },
+  "commands": 19,
+  "commands_naming_other_data": [],
+  "validates": 5,
+  "renders": 3,
+  "last_validate_ok": true,
+  "final_source_was_validated": true
+ },
+ "model": "gpt-6-astra",
+ "effort": "high",
+ "timeout": 2700,
+ "codex": "codex-cli 0.163.0-alpha.11",
+ "started": "2026-11-30 20:34",
+ "prompt_sha256": "fb3e8091d75ec6b32b6d6eefb23df8954ebc596fdd20bc762a1f2fdfb3f183dd",
+ "judge": {
+  "ok": true,
+  "pieces": 55,
+  "limit": 55,
+  "build_sha256": "dca56e44367d5e9ac87efadb06f46f658f547fec6a267697e2b50e745775e0f6",
+  "distinct_parts": 34,
+  "checks": [
+   {
+    "name": "build",
+    "passed": true,
+    "detail": null
+   },
+   {
+    "name": "pieces",
+    "passed": true,
+    "detail": "55 pieces, limit 55"
+   },
+   {
+    "name": "inventory",
+    "passed": true,
+    "detail": null
+   },
+   {
+    "name": "joins",
+    "passed": true,
+    "detail": null
+   },
+   {
+    "name": "collisions",
+    "passed": true,
+    "detail": null
+   },
+   {
+    "name": "stability",
+    "passed": true,
+    "detail": null
+   },
+   {
+    "name": "connected",
+    "passed": true,
+    "detail": null
+   }
+  ],
+  "seconds": 3.94
+ },
+ "rendered": true
+}

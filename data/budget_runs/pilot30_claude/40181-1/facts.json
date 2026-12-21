@@ -1,0 +1,13 @@
+{
+ "file": "40181-1",
+ "name": "Bricktober Pizza Place",
+ "kind": "building",
+ "n": 107,
+ "limits": {
+  "full": 107,
+  "three_quarters": 81,
+  "half": 54,
+  "quarter": 27,
+  "eighth": 14
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "file": "40183-1",
+ "name": "Bricktober Town Hall",
+ "kind": "building",
+ "n": 150,
+ "limits": {
+  "full": 150,
+  "three_quarters": 113,
+  "half": 75,
+  "quarter": 38,
+  "eighth": 19
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "file": "722-1_Helicopter",
+ "name": "Universal Building Set",
+ "kind": "helicopter",
+ "n": 115,
+ "limits": {
+  "full": 115,
+  "three_quarters": 87,
+  "half": 58,
+  "quarter": 29,
+  "eighth": 15
+ }
+}

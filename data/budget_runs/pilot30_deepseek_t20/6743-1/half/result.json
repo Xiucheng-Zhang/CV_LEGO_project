@@ -1,0 +1,75 @@
+{
+ "file": "6743-1",
+ "level": "half",
+ "limit": 83,
+ "earlier": [],
+ "reference": false,
+ "plan": false,
+ "told_limit": true,
+ "agent": {
+  "status": "timeout",
+  "seconds": 1200,
+  "usage": null,
+  "commands": 54,
+  "commands_naming_other_data": [],
+  "validates": 4,
+  "renders": 13,
+  "last_validate_ok": true,
+  "final_source_was_validated": false
+ },
+ "model": "deepseek/deepseek-v4.1-flash",
+ "effort": "high",
+ "timeout": 1200,
+ "codex": "codex-cli 0.163.0-alpha.11",
+ "provider": "openrouter",
+ "cli": "codex",
+ "cli_version": "codex-cli 0.163.0-alpha.11",
+ "started": "2026-12-08 03:58",
+ "prompt_sha256": "f83f132df5081484b3ae4c10230b0d0f5c007248d1c14dc79add9a6beef4ee76",
+ "judge": {
+  "ok": false,
+  "pieces": 72,
+  "limit": 83,
+  "build_sha256": "fccd42fe1588d84568155e4d4b7b7b5d574f85cfd935030298dc3ce056a84cd2",
+  "distinct_parts": 20,
+  "checks": [
+   {
+    "name": "build",
+    "passed": true,
+    "detail": null
+   },
+   {
+    "name": "pieces",
+    "passed": true,
+    "detail": "72 pieces, limit 83"
+   },
+   {
+    "name": "inventory",
+    "passed": false,
+    "detail": "stock: 3666, color 2: used 2, available 0\nstock: 3710, color 2: used 4, available 0"
+   },
+   {
+    "name": "joins",
+    "passed": true,
+    "detail": null
+   },
+   {
+    "name": "collisions",
+    "passed": true,
+    "detail": null
+   },
+   {
+    "name": "stability",
+    "passed": true,
+    "detail": null
+   },
+   {
+    "name": "connected",
+    "passed": false,
+    "detail": "4 connected components, sizes [69, 1, 1, 1]\nseparate group of 1: #27 3069b\nseparate group of 1: #52 6141\nseparate group of 1: #54 6141"
+   }
+  ],
+  "seconds": 2.67
+ },
+ "rendered": true
+}

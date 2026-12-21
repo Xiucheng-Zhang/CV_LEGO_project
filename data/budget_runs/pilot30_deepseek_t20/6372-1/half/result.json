@@ -1,0 +1,76 @@
+{
+ "file": "6372-1",
+ "level": "half",
+ "limit": 109,
+ "earlier": [],
+ "reference": false,
+ "plan": false,
+ "told_limit": true,
+ "agent": {
+  "status": "timeout",
+  "seconds": 1200,
+  "usage": null,
+  "commands": 80,
+  "commands_naming_other_data": [
+   "/bin/zsh -lc 'ls /Users/andy/Documents/cv/lego_omr/data/features/ 2>/dev/null | head; echo ---; ls /Users/andy/Documents/cv/lego_omr/data/features/6372-1/ 2>/dev/null; echo ---; cat /Users/andy/Documents/cv/lego_omr/data/originals/6372-1/final.json 2>/dev/null | head -40'"
+  ],
+  "validates": 0,
+  "renders": 2,
+  "last_validate_ok": null,
+  "final_source_was_validated": false
+ },
+ "model": "deepseek/deepseek-v4.1-flash",
+ "effort": "high",
+ "timeout": 1200,
+ "codex": "codex-cli 0.163.0-alpha.11",
+ "provider": "openrouter",
+ "cli": "codex",
+ "cli_version": "codex-cli 0.163.0-alpha.11",
+ "started": "2026-12-08 02:44",
+ "prompt_sha256": "54817fedccb3728e1e6eae6076d5b9c6a4b76e9ca419e17b44d72d261f27c5e6",
+ "judge": {
+  "ok": false,
+  "pieces": null,
+  "limit": 109,
+  "build_sha256": "0c47872496e4f224bfd0a8a7168abd1e02fb2524b743c3e43f83325c5234bcaa",
+  "checks": [
+   {
+    "name": "build",
+    "passed": false,
+    "detail": "  File \"/Users/andy/Documents/cv/lego_omr/data/budget_runs/pilot30_deepseek_t20/6372-1/half/judge/ws/build.py\", line 59, in build\n    put(\"3081bc01\", 13, 4, 2, \"yellow\")          # 2 wide, 2 tall\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/andy/Documents/cv/lego_omr/data/budget_runs/pilot30_deepseek_t20/6372-1/half/judge/ws/build.py\", line 49, in put\n    occ = m.attach(part, to=top[(c, r, k - 1)], by=(\"hole\", 0), color=col, yaw=yaw)\n                            ~~~^^^^^^^^^^^^^^^\nKeyError: (13, 4, 1)"
+   },
+   {
+    "name": "pieces",
+    "passed": null,
+    "detail": null
+   },
+   {
+    "name": "inventory",
+    "passed": null,
+    "detail": null
+   },
+   {
+    "name": "joins",
+    "passed": null,
+    "detail": null
+   },
+   {
+    "name": "collisions",
+    "passed": null,
+    "detail": null
+   },
+   {
+    "name": "stability",
+    "passed": null,
+    "detail": null
+   },
+   {
+    "name": "connected",
+    "passed": null,
+    "detail": null
+   }
+  ],
+  "seconds": 2.7
+ },
+ "rendered": false
+}

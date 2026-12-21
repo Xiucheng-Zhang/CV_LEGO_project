@@ -1,0 +1,13 @@
+{
+ "file": "41605-1",
+ "name": "Thanos",
+ "kind": "figure",
+ "n": 105,
+ "limits": {
+  "full": 105,
+  "three_quarters": 79,
+  "half": 53,
+  "quarter": 27,
+  "eighth": 14
+ }
+}

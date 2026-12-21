@@ -1,0 +1,13 @@
+{
+ "file": "5935-1",
+ "name": "Island Hopper",
+ "kind": "plane",
+ "n": 190,
+ "limits": {
+  "full": 190,
+  "three_quarters": 143,
+  "half": 95,
+  "quarter": 48,
+  "eighth": 24
+ }
+}

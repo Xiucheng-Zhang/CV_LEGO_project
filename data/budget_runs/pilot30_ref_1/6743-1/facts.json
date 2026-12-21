@@ -1,0 +1,13 @@
+{
+ "file": "6743-1",
+ "name": "Street Speeder",
+ "kind": "car",
+ "n": 165,
+ "limits": {
+  "full": 165,
+  "three_quarters": 124,
+  "half": 83,
+  "quarter": 42,
+  "eighth": 21
+ }
+}

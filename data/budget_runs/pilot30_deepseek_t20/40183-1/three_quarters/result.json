@@ -1,0 +1,83 @@
+{
+ "file": "40183-1",
+ "level": "three_quarters",
+ "limit": 113,
+ "earlier": [],
+ "reference": false,
+ "plan": false,
+ "told_limit": true,
+ "agent": {
+  "status": "ok",
+  "seconds": 393,
+  "usage": {
+   "input_tokens": 9821042,
+   "cached_input_tokens": 9735296,
+   "cache_write_input_tokens": 0,
+   "output_tokens": 43798,
+   "reasoning_output_tokens": 33197
+  },
+  "commands": 42,
+  "commands_naming_other_data": [
+   "/bin/zsh -lc 'cat build.py; python3 -c \"import brickagent; print(brickagent.__file__)\"; ls /Users/andy/Documents/cv/lego_omr/data/budget_runs/pilot30_deepseek_t20/40183-1/three_quarters/'"
+  ],
+  "validates": 4,
+  "renders": 13,
+  "last_validate_ok": true,
+  "final_source_was_validated": true
+ },
+ "model": "deepseek/deepseek-v4.1-flash",
+ "effort": "high",
+ "timeout": 1200,
+ "codex": "codex-cli 0.163.0-alpha.11",
+ "provider": "openrouter",
+ "cli": "codex",
+ "cli_version": "codex-cli 0.163.0-alpha.11",
+ "started": "2026-12-08 03:04",
+ "prompt_sha256": "e69783c708a584ef7f513e9dfffb6a5c47068643ca53f1f8c1e70c37d1363fc3",
+ "judge": {
+  "ok": true,
+  "pieces": 113,
+  "limit": 113,
+  "build_sha256": "962edd394557aa94ec347eb9d1152640566376a752cb4a9493a36c9c7a15b422",
+  "distinct_parts": 29,
+  "checks": [
+   {
+    "name": "build",
+    "passed": true,
+    "detail": null
+   },
+   {
+    "name": "pieces",
+    "passed": true,
+    "detail": "113 pieces, limit 113"
+   },
+   {
+    "name": "inventory",
+    "passed": true,
+    "detail": null
+   },
+   {
+    "name": "joins",
+    "passed": true,
+    "detail": null
+   },
+   {
+    "name": "collisions",
+    "passed": true,
+    "detail": null
+   },
+   {
+    "name": "stability",
+    "passed": true,
+    "detail": null
+   },
+   {
+    "name": "connected",
+    "passed": true,
+    "detail": null
+   }
+  ],
+  "seconds": 1.8
+ },
+ "rendered": true
+}

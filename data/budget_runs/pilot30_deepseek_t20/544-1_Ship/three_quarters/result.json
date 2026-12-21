@@ -1,0 +1,83 @@
+{
+ "file": "544-1_Ship",
+ "level": "three_quarters",
+ "limit": 82,
+ "earlier": [],
+ "reference": false,
+ "plan": false,
+ "told_limit": true,
+ "agent": {
+  "status": "ok",
+  "seconds": 329,
+  "usage": {
+   "input_tokens": 2389693,
+   "cached_input_tokens": 2300928,
+   "cache_write_input_tokens": 0,
+   "output_tokens": 41744,
+   "reasoning_output_tokens": 30599
+  },
+  "commands": 36,
+  "commands_naming_other_data": [
+   "/bin/zsh -lc 'python -c \"import brickagent; print(brickagent.__file__)\"; echo \"---\"; which validate render; echo \"---\"; ls /Users/andy/Documents/cv/lego_omr/data/budget_runs/pilot30_deepseek_t20/544-1_Ship/three_quarters/'"
+  ],
+  "validates": 0,
+  "renders": 6,
+  "last_validate_ok": null,
+  "final_source_was_validated": false
+ },
+ "model": "deepseek/deepseek-v4.1-flash",
+ "effort": "high",
+ "timeout": 1200,
+ "codex": "codex-cli 0.163.0-alpha.11",
+ "provider": "openrouter",
+ "cli": "codex",
+ "cli_version": "codex-cli 0.163.0-alpha.11",
+ "started": "2026-12-08 01:47",
+ "prompt_sha256": "a525ed85614e713a1aa627914d0904fce8b45dff5837184f1193071ace190b9e",
+ "judge": {
+  "ok": true,
+  "pieces": 82,
+  "limit": 82,
+  "build_sha256": "43664f4e807afcbd396e467b637315034a7778f4e30d8948bae669611b826818",
+  "distinct_parts": 14,
+  "checks": [
+   {
+    "name": "build",
+    "passed": true,
+    "detail": null
+   },
+   {
+    "name": "pieces",
+    "passed": true,
+    "detail": "82 pieces, limit 82"
+   },
+   {
+    "name": "inventory",
+    "passed": true,
+    "detail": null
+   },
+   {
+    "name": "joins",
+    "passed": true,
+    "detail": null
+   },
+   {
+    "name": "collisions",
+    "passed": true,
+    "detail": null
+   },
+   {
+    "name": "stability",
+    "passed": true,
+    "detail": null
+   },
+   {
+    "name": "connected",
+    "passed": true,
+    "detail": null
+   }
+  ],
+  "seconds": 0.83
+ },
+ "rendered": true
+}

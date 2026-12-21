@@ -1,0 +1,76 @@
+{
+ "file": "4883-1_Advanced-Build-Truck-and-Trailer",
+ "level": "eighth",
+ "limit": 26,
+ "earlier": [],
+ "reference": true,
+ "agent": {
+  "status": "ok",
+  "seconds": 322,
+  "usage": {
+   "input_tokens": 786974,
+   "cached_input_tokens": 743296,
+   "cache_write_input_tokens": 0,
+   "output_tokens": 8584,
+   "reasoning_output_tokens": 5374
+  },
+  "commands": 15,
+  "commands_naming_other_data": [],
+  "validates": 5,
+  "renders": 4,
+  "last_validate_ok": true,
+  "final_source_was_validated": false
+ },
+ "model": "gpt-6-astra",
+ "effort": "high",
+ "timeout": 2700,
+ "codex": "codex-cli 0.163.0-alpha.11",
+ "started": "2026-11-30 21:45",
+ "prompt_sha256": "4783f9cb58e883a7a64732c4d366b7a872f1bcc2f88f7870c9d79dd524354508",
+ "judge": {
+  "ok": true,
+  "pieces": 26,
+  "limit": 26,
+  "build_sha256": "aa2dce6922afd64267713763c80f06afe857104e2484190eaada03f52f0ade2f",
+  "distinct_parts": 11,
+  "checks": [
+   {
+    "name": "build",
+    "passed": true,
+    "detail": null
+   },
+   {
+    "name": "pieces",
+    "passed": true,
+    "detail": "26 pieces, limit 26"
+   },
+   {
+    "name": "inventory",
+    "passed": true,
+    "detail": null
+   },
+   {
+    "name": "joins",
+    "passed": true,
+    "detail": null
+   },
+   {
+    "name": "collisions",
+    "passed": true,
+    "detail": null
+   },
+   {
+    "name": "stability",
+    "passed": true,
+    "detail": null
+   },
+   {
+    "name": "connected",
+    "passed": true,
+    "detail": null
+   }
+  ],
+  "seconds": 1.47
+ },
+ "rendered": true
+}

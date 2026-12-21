@@ -1,0 +1,13 @@
+{
+ "file": "40144-1",
+ "name": "Bricktober Toys R Us Store",
+ "kind": "building",
+ "n": 134,
+ "limits": {
+  "full": 134,
+  "three_quarters": 101,
+  "half": 67,
+  "quarter": 34,
+  "eighth": 17
+ }
+}

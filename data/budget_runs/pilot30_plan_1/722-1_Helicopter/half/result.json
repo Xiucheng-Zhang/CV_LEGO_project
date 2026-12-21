@@ -1,0 +1,77 @@
+{
+ "file": "722-1_Helicopter",
+ "level": "half",
+ "limit": 58,
+ "earlier": [],
+ "reference": false,
+ "plan": true,
+ "agent": {
+  "status": "ok",
+  "seconds": 661,
+  "usage": {
+   "input_tokens": 1354561,
+   "cached_input_tokens": 1305088,
+   "cache_write_input_tokens": 0,
+   "output_tokens": 13163,
+   "reasoning_output_tokens": 6556
+  },
+  "commands": 25,
+  "commands_naming_other_data": [],
+  "validates": 5,
+  "renders": 3,
+  "last_validate_ok": true,
+  "final_source_was_validated": true
+ },
+ "model": "gpt-6-astra",
+ "effort": "high",
+ "timeout": 2700,
+ "codex": "codex-cli 0.163.0-alpha.11",
+ "started": "2026-12-01 02:33",
+ "prompt_sha256": "58b07524534d9ac21e0685706c3c04d0178bcde717c7a42b3281931d2225a8cf",
+ "judge": {
+  "ok": true,
+  "pieces": 57,
+  "limit": 58,
+  "build_sha256": "d9f86a8e7a66eacf3fdd4414c75d89a17b72187a99c47371771572b037ae7f74",
+  "distinct_parts": 24,
+  "checks": [
+   {
+    "name": "build",
+    "passed": true,
+    "detail": null
+   },
+   {
+    "name": "pieces",
+    "passed": true,
+    "detail": "57 pieces, limit 58"
+   },
+   {
+    "name": "inventory",
+    "passed": true,
+    "detail": null
+   },
+   {
+    "name": "joins",
+    "passed": true,
+    "detail": null
+   },
+   {
+    "name": "collisions",
+    "passed": true,
+    "detail": null
+   },
+   {
+    "name": "stability",
+    "passed": true,
+    "detail": null
+   },
+   {
+    "name": "connected",
+    "passed": true,
+    "detail": null
+   }
+  ],
+  "seconds": 0.67
+ },
+ "rendered": true
+}

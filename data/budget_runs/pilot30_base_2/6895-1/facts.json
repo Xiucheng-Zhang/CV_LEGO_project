@@ -1,0 +1,13 @@
+{
+ "file": "6895-1",
+ "name": "Spy-Trak 1",
+ "kind": "space vehicle",
+ "n": 140,
+ "limits": {
+  "full": 140,
+  "three_quarters": 105,
+  "half": 70,
+  "quarter": 35,
+  "eighth": 18
+ }
+}

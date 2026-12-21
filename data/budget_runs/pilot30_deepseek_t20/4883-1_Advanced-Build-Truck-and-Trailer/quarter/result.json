@@ -1,0 +1,81 @@
+{
+ "file": "4883-1_Advanced-Build-Truck-and-Trailer",
+ "level": "quarter",
+ "limit": 51,
+ "earlier": [],
+ "reference": false,
+ "plan": false,
+ "told_limit": true,
+ "agent": {
+  "status": "ok",
+  "seconds": 661,
+  "usage": {
+   "input_tokens": 14833721,
+   "cached_input_tokens": 14653184,
+   "cache_write_input_tokens": 0,
+   "output_tokens": 82693,
+   "reasoning_output_tokens": 59235
+  },
+  "commands": 62,
+  "commands_naming_other_data": [],
+  "validates": 3,
+  "renders": 16,
+  "last_validate_ok": true,
+  "final_source_was_validated": true
+ },
+ "model": "deepseek-flash",
+ "effort": "high",
+ "timeout": 1200,
+ "codex": "codex-cli 0.163.0-alpha.11",
+ "provider": "deepseek",
+ "cli": "codex",
+ "cli_version": "codex-cli 0.163.0-alpha.11",
+ "started": "2026-12-08 19:42",
+ "prompt_sha256": "196959aebe43cd0fc008a9f38457e01566f5f0e1538b042f3aa4649d36d27ce7",
+ "judge": {
+  "ok": true,
+  "pieces": 51,
+  "limit": 51,
+  "build_sha256": "879109f28a57e0143197a13da9037203b4f4e7d92a2c4be8477b7dec5e515671",
+  "distinct_parts": 27,
+  "checks": [
+   {
+    "name": "build",
+    "passed": true,
+    "detail": null
+   },
+   {
+    "name": "pieces",
+    "passed": true,
+    "detail": "51 pieces, limit 51"
+   },
+   {
+    "name": "inventory",
+    "passed": true,
+    "detail": null
+   },
+   {
+    "name": "joins",
+    "passed": true,
+    "detail": null
+   },
+   {
+    "name": "collisions",
+    "passed": true,
+    "detail": null
+   },
+   {
+    "name": "stability",
+    "passed": true,
+    "detail": null
+   },
+   {
+    "name": "connected",
+    "passed": true,
+    "detail": null
+   }
+  ],
+  "seconds": 0.85
+ },
+ "rendered": true
+}
