@@ -51,7 +51,8 @@ settings (plain, with a reference picture, with a given order of work).
 
 | Path | What it is |
 | --- | --- |
-| `report/main.tex`, `main.pdf`, `figures/` | the report (ICML two-column format) |
+| `report/main.pdf` | the report as submitted |
+| `report/main.tex`, `figures/` | LaTeX source of an earlier draft of the report, and the figures; the text of `main.pdf` was revised after it |
 | `report/scripts/` | compute every number and figure of the report from the stored runs |
 | `data/budget_runs/pilot30_*/`, `pairs/` | the stored results of the reported runs (see "Reproducing the report") |
 
@@ -178,9 +179,8 @@ recompute the report's numbers without calling a model (run from `report/scripts
 ../../.venv-brick/bin/python stats.py           # every number quoted in the text and tables -> figures/stats.json
 ../../.venv-brick/bin/python stats2.py          # pairwise preference, the 30 originals, sizes -> figures/stats2.json
 ../../.venv-brick/bin/python make_images.py     # data files of the plots
-../../.venv-brick/bin/python make_table.py      # the appendix table of the originals
+../../.venv-brick/bin/python make_table.py      # a table of the 30 originals with their scores
 ../../.venv-brick/bin/python overview_rows.py   # the rows of the overview figure
-cd .. && latexmk -pdf main.tex                  # the report
 ```
 
 In the 15 `result.json` that record a command or an error message naming a folder of the machine the runs were
