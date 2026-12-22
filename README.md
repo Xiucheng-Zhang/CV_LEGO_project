@@ -52,7 +52,7 @@ settings (plain, with a reference picture, with a given order of work).
 | Path | What it is |
 | --- | --- |
 | `report/main.pdf` | the report as submitted |
-| `report/main.tex`, `figures/` | LaTeX source of an earlier draft of the report, and the figures; the text of `main.pdf` was revised after it |
+| `report/figures/` | the figures of the report, their sources, and the numbers the scripts compute |
 | `report/scripts/` | compute every number and figure of the report from the stored runs |
 | `data/budget_runs/pilot30_*/`, `pairs/` | the stored results of the reported runs (see "Reproducing the report") |
 

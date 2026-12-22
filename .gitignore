@@ -22,12 +22,3 @@ data/features/*/parts/*
 !data/features/*/parts/factors.json
 data/features_fake/
 data/blind_keys/
-# report: LaTeX build files
-report/*.aux
-report/*.bbl
-report/*.blg
-report/*.log
-report/*.out
-report/*.fls
-report/*.fdb_latexmk
-report/*.synctex.gz

@@ -20,5 +20,5 @@ with open(F / "originals_table.tex", "w") as fh:
     for kind, name, setno, n, lines, g, c, d in rows:
         name = name.replace("&", r"\&")
         fh.write(f"{kind} & {name} & {setno} & {n} & {lines} & {fmt(g)} & {fmt(c)} & {fmt(d)} \\\\\n")
-    fh.write("\\bottomrule\n")   # here, not in main.tex: a rule right after an \\input inside a tabular does not compile
+    fh.write("\\bottomrule\n")   # here, not in the document that includes the table: a rule right after an \\input inside a tabular does not compile
 print(open(F / "originals_table.tex").read())
